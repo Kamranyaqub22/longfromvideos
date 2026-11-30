@@ -176,11 +176,26 @@ rounded the way a person would say them (on screen can be exact).
 - Multi-part countries anchor oddly (Malaysia's anchor sits in Borneo): start routes from a compact
   country (Singapore) or name the countries in the `title` instead of labelling each one.
 
+### Shorts (discovery for a small channel)
+
+`shorts` in script.json: up to 3 `{title, from, to, cta}` runs of scenes (1-based, as numbered in `stills/`), 15–60 s
+each, ideally starting on a hook or a number. `render` writes `out/<slug>/short-N.mp4` (1080×1920: hook title,
+the scenes in a 16:9 box, big 3-word captions, CTA, progress bar; same audio). `npm run ep -- shorts <slug>` renders
+only those. Upload them over the days after the main video, each linking to it.
+
+### What the channel data says (first video, Nov 2026)
+
+152 impressions, 4.6% CTR, 36 views, ~1.5 min average view on an ~8.7-minute video (~17%). The problem was
+retention, not clicks: keep episodes ~5–7 min while the channel is small, intro ≤30 s, picture change every 4–6 s,
+topics people are searching for this week, plus Shorts. Voice: "George – Warm, Captivating Storyteller"
+(`JBFqnCBsd6RMkjVDRZzb`, style 0.3) replaced the flatter "Knox Dark" on tesla-spacex-merger.
+
 ## Episode log
 
 | slug | topic | status |
 |---|---|---|
 | `ai-chip-loophole` | US licence rule for AI chips to SE Asia + Brazil (Nov 2026) | script + mock build + QC pass; awaiting voice go-ahead (~7,800 chars) |
+| `tesla-spacex-merger` | Reported Tesla–SpaceX all-stock merger talks (Nov 30, 2026) | voiced (George), 5.7 min, 3D scenes, 3 Shorts |
 
 ## Adding a new scene template
 

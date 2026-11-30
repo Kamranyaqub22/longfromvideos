@@ -18,9 +18,10 @@
     "stock market"
   ],
   "voice": {
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
     "stability": 0.4,
     "similarity": 0.8,
-    "style": 0.2,
+    "style": 0.3,
     "speed": 1.05
   },
   "thumbnail": [
