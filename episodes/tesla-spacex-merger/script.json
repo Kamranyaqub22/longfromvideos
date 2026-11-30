@@ -70,7 +70,7 @@
     },
     {
       "type": "merge",
-      "narration": "According to the Wall Street Journal, the two are near an all-stock deal. SpaceX is valued at roughly one point eight trillion dollars, Tesla at one point six. Together, about three point four trillion. That would make it the largest merger ever.",
+      "narration": "According to the Wall Street Journal, the two are near an all-stock deal. SpaceX at about one point eight trillion dollars, Tesla at one point six. Together, about three point four trillion. The largest merger ever.",
       "facts": [
         "f16"
       ],
@@ -97,7 +97,7 @@
     },
     {
       "type": "hook",
-      "narration": "So why would a car company fold itself into a rocket company? Who actually gets to decide? And what would Tesla shareholders get for it?",
+      "narration": "So why would a car company fold into a rocket company? And who actually gets to decide?",
       "facts": [],
       "props": {
         "lines": [
@@ -122,7 +122,7 @@
     },
     {
       "type": "timeline",
-      "narration": "This has been building all year. In January, Bloomberg reported that SpaceX was considering a merger with Tesla. In February, SpaceX swallowed Musk's AI company, xAI. In June, SpaceX went public. Then in October, Musk said both companies had set up special committees to explore a deal.",
+      "narration": "This has been building all year. In January, Bloomberg reported SpaceX was considering a Tesla merger. In February, SpaceX swallowed Musk's AI company, xAI. In June, it went public. And in October, Musk said both companies had set up special committees to explore a deal.",
       "facts": [
         "f6",
         "f4",
@@ -157,26 +157,7 @@
     },
     {
       "type": "hero3d",
-      "narration": "That IPO matters. In June, SpaceX raised seventy-five billion dollars, the largest IPO on record. So unlike Musk's earlier deals, this one would combine two public companies, with outside shareholders on both sides.",
-      "facts": [
-        "f2",
-        "f117"
-      ],
-      "props": {
-        "object": "rocket",
-        "stat": {
-          "value": 75,
-          "prefix": "$",
-          "suffix": "B",
-          "label": "SpaceX IPO, June 2026: largest ever"
-        },
-        "note": "Listed on Nasdaq as SPCX",
-        "source": "CNBC, Fortune, WSJ"
-      }
-    },
-    {
-      "type": "hero3d",
-      "narration": "Musk says he can't take part himself, because he's a conflicted party. So independent directors are negotiating. Tesla's side is led by its chair, Robyn Denholm. SpaceX's side is two venture investors, Roelof Botha and Randy Glein.",
+      "narration": "Musk says he can't take part himself, because he's a conflicted party. So independent directors are negotiating, led on Tesla's side by its chair, Robyn Denholm.",
       "facts": [
         "f7",
         "f11"
@@ -193,7 +174,7 @@
     },
     {
       "type": "bignumber",
-      "narration": "According to the Journal, advisers think Tesla shareholders would need a premium of about twenty percent or more to say yes. The goal is an agreement by the end of this year, or shortly after.",
+      "narration": "According to the Journal, Tesla shareholders would need a premium of about twenty percent or more. The goal: an agreement by the end of the year.",
       "facts": [
         "f17",
         "f15"
@@ -209,7 +190,7 @@
     {
       "type": "chapter",
       "chapter": "Two companies, two directions",
-      "narration": "Part two. Which company actually needs the other? Look at the numbers, and you'll see they're heading in opposite directions.",
+      "narration": "Part two. Which company actually needs the other?",
       "facts": [],
       "props": {
         "number": 2,
@@ -219,7 +200,7 @@
     },
     {
       "type": "linechart",
-      "narration": "Start with Tesla. Its car deliveries peaked in twenty twenty-three, at about one point eight million. They've fallen two years in a row since, to about one point six million last year.",
+      "narration": "Start with Tesla. Its car deliveries peaked in twenty twenty-three, at about one point eight million. They've fallen two years in a row since.",
       "facts": [
         "f105"
       ],
@@ -263,57 +244,11 @@
       }
     },
     {
-      "type": "linechart",
-      "narration": "Revenue tells the same story. It tripled from twenty twenty to twenty twenty-three, to nearly ninety-seven billion dollars. Then it stalled. And in twenty twenty-five, it fell for the first time in the company's history, to about ninety-five billion.",
-      "facts": [
-        "f106"
-      ],
-      "props": {
-        "title": "Tesla revenue per year ($ billions)",
-        "prefix": "$",
-        "suffix": "B",
-        "decimals": 1,
-        "points": [
-          {
-            "label": "2020",
-            "value": 31.5
-          },
-          {
-            "label": "2021",
-            "value": 53.8
-          },
-          {
-            "label": "2022",
-            "value": 81.5
-          },
-          {
-            "label": "2023",
-            "value": 96.8
-          },
-          {
-            "label": "2024",
-            "value": 97.7
-          },
-          {
-            "label": "2025",
-            "value": 94.8
-          }
-        ],
-        "annotations": [
-          {
-            "index": 5,
-            "text": "First-ever decline"
-          }
-        ],
-        "source": "Tesla annual reports"
-      }
-    },
-    {
       "type": "hero3d",
-      "narration": "And margins have collapsed. In the third quarter, Tesla kept just two point six cents of operating profit from each dollar of sales. A year earlier, it was five point eight. Net income fell forty-three percent.",
+      "narration": "In twenty twenty-five, its revenue fell for the first time ever. And in the third quarter, Tesla kept just two point six cents of operating profit from each dollar of sales. A year earlier, it was five point eight.",
       "facts": [
-        "f103",
-        "f102"
+        "f106",
+        "f103"
       ],
       "props": {
         "object": "car",
@@ -329,24 +264,22 @@
     },
     {
       "type": "hero3d",
-      "narration": "Tesla's pitch is that cars are the past and robots are the future. It has started early production of its Optimus humanoid robot, but says outside customers won't get one until around the end of twenty twenty-seven. Musk's pay deal asks for a million of them.",
+      "narration": "Tesla's pitch is that robots are the future. Optimus is in early production, but Tesla says outside customers won't get one until around the end of twenty twenty-seven.",
       "facts": [
-        "f114",
-        "f112"
+        "f114"
       ],
       "props": {
         "object": "robot",
         "title": "Tesla's big bet",
         "callouts": [
           "Optimus: early production in Fremont",
-          "Customers: around end of 2027",
-          "Pay-deal goal: 1 million robots"
+          "Customers: around end of 2027"
         ]
       }
     },
     {
       "type": "bars3d",
-      "narration": "Now SpaceX. In the first quarter of this year, its revenue was about four point seven billion dollars. In the second, seven point eight billion. In the third, fourteen point six billion. It roughly tripled in six months.",
+      "narration": "Now SpaceX. Its quarterly revenue went from about four point seven billion dollars, to seven point eight, to fourteen point six. It roughly tripled in six months.",
       "facts": [
         "f121"
       ],
@@ -377,7 +310,7 @@
     },
     {
       "type": "bars3d",
-      "narration": "And it's profitable. SpaceX made four point four billion dollars in net income last quarter. Tesla made seven hundred and eighty-seven million. The rocket company out-earned the car company more than five to one.",
+      "narration": "And SpaceX made four point four billion dollars in profit last quarter. Tesla made seven hundred and eighty-seven million. More than five to one.",
       "facts": [
         "f122",
         "f102"
@@ -403,7 +336,7 @@
     },
     {
       "type": "hero3d",
-      "narration": "Part of that is Starlink, its satellite internet service, with thirteen point six million subscribers at the end of September. But the biggest piece of SpaceX is now something else entirely.",
+      "narration": "Starlink has thirteen point six million subscribers. But the biggest piece of SpaceX is now something else.",
       "facts": [
         "f124"
       ],
@@ -421,7 +354,7 @@
     },
     {
       "type": "bars3d",
-      "narration": "AI. Of that fourteen point six billion in revenue, seven point six came from the AI business it absorbed from xAI. More than half. Starlink brought in five point two. And the space business, the rockets SpaceX is famous for, one point eight.",
+      "narration": "AI. Seven point six billion of that revenue came from xAI. More than half. Starlink brought in five point two. Rockets, one point eight.",
       "facts": [
         "f123"
       ],
@@ -453,7 +386,7 @@
     {
       "type": "chapter",
       "chapter": "Why Musk wants it",
-      "narration": "Part three. If Tesla is the slower company, why would SpaceX want it at all? And what's in it for Musk?",
+      "narration": "Part three. If Tesla is the slower company, why would SpaceX want it? And what's in it for Musk?",
       "facts": [],
       "props": {
         "number": 3,
@@ -463,7 +396,7 @@
     },
     {
       "type": "hero3d",
-      "narration": "Musk's argument is that it's all becoming one business: artificial intelligence. xAI builds the software. SpaceX wants to put computing power in space. Tesla builds the machines that use it, cars and robots. The two companies already run a chip venture together, called Terafab.",
+      "narration": "Musk's argument: it's all becoming one AI business. xAI builds the software. SpaceX wants computing power in space. Tesla builds the machines that use it, cars and robots.",
       "facts": [
         "f21"
       ],
@@ -479,7 +412,7 @@
     },
     {
       "type": "bignumber",
-      "narration": "And there's Musk's own incentive. Last November, Tesla shareholders approved a pay package that could be worth up to about a trillion dollars. To earn all of it, Tesla has to reach a market value of eight and a half trillion, and hit goals like a million robots and a million robotaxis.",
+      "narration": "There's also Musk's own pay. Last November, Tesla shareholders approved a package that could be worth up to about a trillion dollars, if Tesla reaches an eight and a half trillion dollar market value.",
       "facts": [
         "f111",
         "f112"
@@ -495,7 +428,7 @@
     },
     {
       "type": "bullets",
-      "narration": "Critics see it differently. Analysts at William Blair said it's hard to find a gain that only a formal merger could deliver. And according to reports, that pay deal has change-of-control terms a merger could trigger. Musk said at the DealBook Summit that he should not receive those awards simply for merging.",
+      "narration": "Critics are skeptical. Analysts at William Blair said it's hard to find a gain only a formal merger could deliver. According to reports, Musk's pay deal has change-of-control terms a merger could trigger. Musk said he should not get those awards simply for merging.",
       "facts": [
         "f22",
         "f18",
@@ -511,44 +444,13 @@
       }
     },
     {
-      "type": "timeline",
-      "narration": "It's also a pattern. In twenty sixteen, Tesla bought SolarCity, a solar company chaired by Musk. In twenty twenty-five, xAI absorbed X, formerly Twitter. This February, SpaceX absorbed xAI. Each time, it was paid in stock, between companies Musk led.",
-      "facts": [
-        "f225",
-        "f209",
-        "f208",
-        "f206"
-      ],
-      "props": {
-        "title": "Musk has done this before",
-        "events": [
-          {
-            "date": "2016",
-            "text": "Tesla buys SolarCity"
-          },
-          {
-            "date": "Mar 2025",
-            "text": "xAI absorbs X (Twitter)"
-          },
-          {
-            "date": "Feb 2026",
-            "text": "SpaceX absorbs xAI"
-          },
-          {
-            "date": "Next?",
-            "text": "SpaceX + Tesla"
-          }
-        ]
-      }
-    },
-    {
       "type": "bignumber",
-      "narration": "SolarCity shows how these deals get tested. Shareholders sued, seeking about thirteen billion dollars. It took seven years, but Delaware's courts ruled the deal was entirely fair. Since then, Tesla has moved to Texas, where you now need to own three percent of the company to bring that kind of lawsuit.",
+      "narration": "And Musk has done this before. In twenty sixteen, Tesla bought SolarCity, a solar company Musk chaired. Shareholders sued, seeking about thirteen billion dollars. Seven years later, Delaware's courts ruled the deal entirely fair. Tesla has since moved to Texas, where suing is harder.",
       "facts": [
+        "f209",
         "f211",
         "f212",
-        "f214",
-        "f217"
+        "f214"
       ],
       "props": {
         "value": 13,
@@ -562,7 +464,7 @@
     {
       "type": "chapter",
       "chapter": "The vote that decides it",
-      "narration": "Part four. So who actually gets to decide? This is where it gets interesting.",
+      "narration": "Part four. So who actually decides? This is where it gets interesting.",
       "facts": [],
       "props": {
         "number": 4,
@@ -572,7 +474,7 @@
     },
     {
       "type": "bars3d",
-      "narration": "Musk controls more than eighty percent of the votes at SpaceX, so its approval is close to a formality. At Tesla, he has only about twenty percent. And according to a Bloomberg Law analysis, nothing stops him voting his own Tesla shares. So he needs roughly another thirty percent of all shares to vote yes.",
+      "narration": "Musk controls more than eighty percent of the votes at SpaceX. At Tesla, only about twenty. According to a Bloomberg Law analysis, he can vote his own Tesla shares. But that leaves about thirty percent more to win.",
       "facts": [
         "f9",
         "f221"
@@ -598,7 +500,7 @@
     },
     {
       "type": "quote",
-      "narration": "And the bar at Tesla is high. Musk himself said a deal would need a fifty percent vote of all shares, not just of those who show up to vote. He called it quite a high hurdle.",
+      "narration": "And Musk himself said a deal would need a fifty percent vote of all shares, not just of those who vote.",
       "facts": [
         "f8"
       ],
@@ -610,7 +512,7 @@
     },
     {
       "type": "barchart",
-      "narration": "We've already seen what that rule can do. Last year, Tesla shareholders voted on investing in xAI. More votes were cast for it than against. But more than four hundred and seventy million shares abstained, and because Tesla counts abstentions as no votes, Bloomberg reported it did not pass.",
+      "narration": "That rule has bitten before. Last year, Tesla shareholders voted on investing in xAI. More votes were for it than against. But over four hundred and seventy million shares abstained, abstentions count as no, and Bloomberg reported it did not pass.",
       "facts": [
         "f218"
       ],
@@ -641,7 +543,7 @@
     },
     {
       "type": "hero3d",
-      "narration": "Then there's the price. In an all-stock deal, no cash changes hands. Tesla shareholders would swap each share for a fixed number of SpaceX shares. That number, the exchange ratio, is the whole fight. Every extra point of premium for Tesla holders is paid for by SpaceX holders, which is why independent committees, not Musk, are haggling over it.",
+      "narration": "Then there's the price. In an all-stock deal, Tesla shares would be swapped for SpaceX shares at a fixed ratio. Every extra point of premium for Tesla holders is paid by SpaceX holders. That ratio is the whole fight.",
       "facts": [
         "f224"
       ],
@@ -650,66 +552,24 @@
         "title": "How an all-stock deal works",
         "callouts": [
           "No cash: shares swap at a fixed ratio",
-          "SolarCity: 0.110 Tesla shares each",
           "Premium: offer above market price"
         ]
       }
     },
     {
       "type": "chapter",
-      "chapter": "Biggest deal ever?",
-      "narration": "Part five. Would this really be the biggest deal ever? And do giant mergers actually work?",
+      "chapter": "What could go wrong",
+      "narration": "Part five. Even if shareholders say yes, what could go wrong?",
       "facts": [],
       "props": {
         "number": 5,
-        "title": "Biggest deal ever?",
+        "title": "What could go wrong",
         "visual": "globe"
       }
     },
     {
-      "type": "bars3d",
-      "narration": "Measured by the price paid, the record books include Verizon buying Vodafone's stake in Verizon Wireless, for a hundred and thirty billion dollars. AOL and Time Warner, at about a hundred and eighty. Vodafone and Mannesmann, at about a hundred and ninety. SpaceX's purchase of xAI this year, at two hundred and fifty billion, was reported as a record. Buying Tesla would be several times that.",
-      "facts": [
-        "f205",
-        "f202",
-        "f201",
-        "f206",
-        "f16"
-      ],
-      "props": {
-        "title": "Record takeovers ($ billions)",
-        "bars": [
-          {
-            "label": "Verizon Wireless",
-            "value": 130,
-            "display": "$130B",
-            "tone": "neutral"
-          },
-          {
-            "label": "AOL–Time Warner",
-            "value": 182,
-            "display": "$182B",
-            "tone": "neutral"
-          },
-          {
-            "label": "Mannesmann",
-            "value": 190,
-            "display": "~$190B",
-            "tone": "neutral"
-          },
-          {
-            "label": "xAI (2026)",
-            "value": 250,
-            "display": "$250B",
-            "tone": "accent"
-          }
-        ],
-        "source": "Reuters, NYT, Bloomberg, company statements"
-      }
-    },
-    {
       "type": "bignumber",
-      "narration": "But size isn't success. Two years after AOL and Time Warner combined, the company reported a loss of about ninety-nine billion dollars, mostly write-downs, reported as the largest annual loss in US corporate history. In twenty oh nine, the two split up again.",
+      "narration": "History has a warning. Two years after AOL and Time Warner merged, the company reported a loss of about ninety-nine billion dollars, the largest annual loss in US corporate history. By twenty oh nine, they had split up.",
       "facts": [
         "f203",
         "f204"
@@ -725,10 +585,9 @@
     },
     {
       "type": "hero3d",
-      "narration": "Then there are regulators. Both the Financial Times and the Wall Street Journal expect scrutiny in China and the European Union. And Bloomberg reported that ring-fencing Tesla's business in China is a major obstacle.",
+      "narration": "And regulators. The Financial Times and the Wall Street Journal both expect scrutiny in China and the European Union.",
       "facts": [
-        "f20",
-        "f14"
+        "f20"
       ],
       "props": {
         "object": "globe",
@@ -744,7 +603,7 @@
     {
       "type": "chapter",
       "chapter": "What to watch",
-      "narration": "Part six. So what happens next, and what should you watch for?",
+      "narration": "Part six. So what happens next?",
       "facts": [],
       "props": {
         "number": 6,
@@ -754,7 +613,7 @@
     },
     {
       "type": "timeline",
-      "narration": "First, December third: Tesla's annual meeting, where Robyn Denholm, the director leading Tesla's side of the talks, is up for re-election. Then the target, an agreement by the end of the year or shortly after. Any deal would then need its own shareholder vote, and sign-off from regulators.",
+      "narration": "December third: Tesla's annual meeting, where Robyn Denholm, who leads Tesla's side of the talks, is up for re-election. Then the target: a deal by year-end, or soon after. After that, a special shareholder vote, and regulators.",
       "facts": [
         "f25",
         "f15",
@@ -783,25 +642,8 @@
       }
     },
     {
-      "type": "bullets",
-      "narration": "Three things will tell you how it's going. The exchange ratio. Whether Tesla holders get the premium of twenty percent or more the Journal says they'll want. And turnout, because at Tesla, staying home counts as a no.",
-      "facts": [
-        "f17",
-        "f8",
-        "f221"
-      ],
-      "props": {
-        "title": "Three things to watch",
-        "items": [
-          "The exchange ratio",
-          "A premium of 20% or more?",
-          "Turnout: 50% of ALL shares"
-        ]
-      }
-    },
-    {
       "type": "hook",
-      "narration": "The short version: Tesla is slowing, SpaceX is surging, and Musk thinks the future is one AI company. But this time, he doesn't have the deciding vote. Tesla's shareholders do.",
+      "narration": "The short version: Tesla is slowing, SpaceX is surging, and Musk wants one AI company. But this time, he doesn't have the deciding vote. Tesla's shareholders do.",
       "facts": [
         "f102",
         "f122",
@@ -821,13 +663,33 @@
     {
       "type": "outro",
       "chapter": "Outro",
-      "narration": "Would you vote yes? Tell me in the comments. This isn't financial advice. Subscribe, and we'll break down the terms the moment they're announced.",
+      "narration": "Would you vote yes? Tell me in the comments. Not financial advice. Subscribe for the terms when they land.",
       "facts": [],
       "props": {
         "title": "Would you vote yes?",
         "cta": "Subscribe for the terms when they land",
         "visual": "rocket"
       }
+    }
+  ],
+  "shorts": [
+    {
+      "title": "Tesla + SpaceX: one company?",
+      "from": 1,
+      "to": 3,
+      "cta": "Full breakdown on the channel"
+    },
+    {
+      "title": "SpaceX now out-earns Tesla",
+      "from": 12,
+      "to": 15,
+      "cta": "Full breakdown on the channel"
+    },
+    {
+      "title": "The vote Musk can’t control",
+      "from": 22,
+      "to": 24,
+      "cta": "Full breakdown on the channel"
     }
   ]
 }

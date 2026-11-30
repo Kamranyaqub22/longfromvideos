@@ -5,7 +5,8 @@
  *   npm run ep -- check <slug>               schema + editorial lint (free)
  *   npm run ep -- voice <slug> [--mock] [--spend]   voice-over + timeline
  *   npm run ep -- stills <slug>              one review still per scene
- *   npm run ep -- render <slug>              render, master audio, thumbnail, description, subtitles
+ *   npm run ep -- render <slug>              render, master audio, thumbnail, description, subtitles, Shorts
+ *   npm run ep -- shorts <slug>              only the vertical Shorts (needs a timeline)
  *   npm run ep -- qc <slug> [--allow-mock]   automated quality control on finished files
  *   npm run ep -- build <slug> [--mock] [--spend]   all of the above, stopping at the first error
  */
@@ -19,7 +20,7 @@ import { lintEpisode } from "./lib/lint";
 import { loadEpisode } from "./lib/load";
 import { paths } from "./lib/paths";
 import { qcEpisode } from "./lib/qc";
-import { master, renderEpisode, renderSceneStills, renderThumbnails } from "./lib/render";
+import { master, renderEpisode, renderSceneStills, renderShorts, renderThumbnails } from "./lib/render";
 import { buildTimeline, checkTimeline } from "./lib/timeline";
 import { planVoice, voiceEpisode } from "./lib/voice";
 import { auditVisuals, formatVisualReport } from "./lib/visuals";
@@ -97,6 +98,10 @@ async function render(slug: string) {
     console.log(`render: description lists one source per fact; full list → ${p.sourcesComment} (pin it as a comment)`);
   } else rmSync(p.sourcesComment, { force: true });
   writeFileSync(p.upload, JSON.stringify(buildUploadMeta(script, description, comment), null, 2));
+  if (script.shorts.length) {
+    console.log(`render: ${script.shorts.length} Short(s)…`);
+    await renderShorts(slug, t, script.shorts);
+  }
   console.log(`render: done → ${p.outDir}`);
 }
 
@@ -138,6 +143,11 @@ async function main() {
     case "voice": return void (await voice(slug, flag("mock"), flag("spend")));
     case "stills": return stills(slug);
     case "render": return render(slug);
+    case "shorts": {
+      const { script } = check(slug);
+      await renderShorts(slug, loadTimeline(slug, script), script.shorts);
+      return;
+    }
     case "qc": return qc(slug, flag("allow-mock"));
     case "build":
       await voice(slug, flag("mock"), flag("spend"));

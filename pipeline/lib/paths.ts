@@ -25,6 +25,8 @@ export const paths = (slug: string) => {
     upload: path.join(ROOT, "out", slug, "upload.json"),
     /** Full source list to pin as a comment when the description had to be compacted. */
     sourcesComment: path.join(ROOT, "out", slug, "sources-comment.txt"),
+    /** Vertical Shorts: short-1.mp4 … (raw render goes to short-N-raw.mp4 before loudness mastering). */
+    short: (i: number, raw = false) => path.join(ROOT, "out", slug, `short-${i + 1}${raw ? "-raw" : ""}.mp4`),
     qcReport: path.join(ROOT, "out", slug, "qc-report.json"),
   };
 };

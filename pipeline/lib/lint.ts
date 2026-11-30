@@ -190,6 +190,17 @@ export function lintEpisode(slug: string, script: Script, research: Research, to
 
   // ---- what the viewer sees
   lintVisuals(script, issues);
+
+  // ---- vertical Shorts: a valid run of scenes, 15–60 s (YouTube's Shorts limit is 3 min, but under a minute performs best)
+  script.shorts.forEach((sh, i) => {
+    const w = `short ${i + 1}`;
+    if (sh.from > sh.to || sh.to > script.scenes.length) { issues.error(w, `scenes ${sh.from}–${sh.to} are not a valid range (episode has ${script.scenes.length})`); return; }
+    const secs = script.scenes.slice(sh.from - 1, sh.to).reduce((n, s) => n + estimateSeconds(s.narration, speed) + 0.4, 0);
+    if (secs > 60) issues.warn(w, `~${Math.round(secs)} s; keep Shorts under 60 s`);
+    if (secs < 15) issues.warn(w, `~${Math.round(secs)} s; too short to land a point`);
+    const first = script.scenes[sh.from - 1];
+    if (first.type === "chapter") issues.warn(w, "starts on a chapter card; start on the hook or the number instead");
+  });
   // ---- description: catch overflow before a 20-minute render, not after
   const fakeTimeline = { scenes: script.scenes.map((s, i) => ({ ...s, startFrame: i * 600, durationInFrames: 600, audio: "", words: [] })), durationInFrames: script.scenes.length * 600, fps: 30 } as unknown as Timeline;
   const description = buildDescription(script, research, fakeTimeline);

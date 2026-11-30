@@ -1,5 +1,5 @@
-import { useCurrentFrame, useVideoConfig } from "remotion";
-import { useSceneDuration } from "../components/SceneContext";
+import { useCurrentFrame } from "remotion";
+import { useFrameSize, useSceneDuration } from "../components/SceneContext";
 import { C } from "../theme";
 import { CameraSpec, Stage, Vec3, orbit } from "./Stage";
 import { Car3D, Globe3D, Orb, Robot3D, Rocket3D, seg } from "./models";
@@ -94,7 +94,7 @@ export const HeroModel: React.FC<{ object: HeroObject; frame: number; t: number;
 export const Hero3D: React.FC<{ object: HeroObject; shift?: number; sats?: number; t?: number }> = ({ object, shift = 0, sats, t: tOverride }) => {
   const frame = useCurrentFrame();
   const D = useSceneDuration();
-  const { width, height } = useVideoConfig();
+  const { width, height } = useFrameSize();
   const t = tOverride ?? Math.min(1, frame / D);
   return (
     <Stage width={width} height={height} cam={heroCamera(object, t, shift, width / height, frame)} floor={object !== "globe"} dust={frame}>

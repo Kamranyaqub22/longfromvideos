@@ -4,9 +4,9 @@
  "fps": 30,
  "width": 1920,
  "height": 1080,
- "durationInFrames": 15855,
+ "durationInFrames": 10195,
  "mock": true,
- "scriptHash": "37c52d46344e6c95",
+ "scriptHash": "440c11b5218b62af",
  "scenes": [
   {
    "type": "hook",
@@ -143,7 +143,7 @@
   },
   {
    "type": "merge",
-   "narration": "According to the Wall Street Journal, the two are near an all-stock deal. SpaceX is valued at roughly one point eight trillion dollars, Tesla at one point six. Together, about three point four trillion. That would make it the largest merger ever.",
+   "narration": "According to the Wall Street Journal, the two are near an all-stock deal. SpaceX at about one point eight trillion dollars, Tesla at one point six. Together, about three point four trillion. The largest merger ever.",
    "facts": [
     "f16"
    ],
@@ -169,7 +169,7 @@
    },
    "audio": "",
    "startFrame": 260,
-   "durationInFrames": 485,
+   "durationInFrames": 419,
    "words": [
     {
      "text": "According",
@@ -242,150 +242,120 @@
      "end": 5.2232600732600725
     },
     {
-     "text": "is",
+     "text": "at",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "valued",
+     "text": "about",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "at",
+     "text": "one",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "roughly",
+     "text": "point",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "one",
+     "text": "eight",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "point",
+     "text": "trillion",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "eight",
+     "text": "dollars,",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "trillion",
+     "text": "Tesla",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "dollars,",
+     "text": "at",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "Tesla",
+     "text": "one",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "at",
+     "text": "point",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "one",
+     "text": "six.",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "point",
+     "text": "Together,",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "six.",
+     "text": "about",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "Together,",
+     "text": "three",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "about",
+     "text": "point",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "three",
+     "text": "four",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "point",
+     "text": "trillion.",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "four",
+     "text": "The",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "trillion.",
+     "text": "largest",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "That",
+     "text": "merger",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "would",
+     "text": "ever.",
      "start": 12.970512820512818,
      "end": 13.28186813186813
-    },
-    {
-     "text": "make",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "it",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "the",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "largest",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "merger",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "ever.",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
     }
    ]
   },
   {
    "type": "hook",
-   "narration": "So why would a car company fold itself into a rocket company? Who actually gets to decide? And what would Tesla shareholders get for it?",
+   "narration": "So why would a car company fold into a rocket company? And who actually gets to decide?",
    "facts": [],
    "props": {
     "lines": [
@@ -397,8 +367,8 @@
     "visual": "car"
    },
    "audio": "",
-   "startFrame": 745,
-   "durationInFrames": 293,
+   "startFrame": 679,
+   "durationInFrames": 205,
    "words": [
     {
      "text": "So",
@@ -436,32 +406,32 @@
      "end": 2.659157509157508
     },
     {
-     "text": "itself",
+     "text": "into",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "into",
+     "text": "a",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "a",
+     "text": "rocket",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "rocket",
+     "text": "company?",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "company?",
+     "text": "And",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "Who",
+     "text": "who",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
@@ -484,46 +454,6 @@
      "text": "decide?",
      "start": 6.01080586080586,
      "end": 6.322161172161171
-    },
-    {
-     "text": "And",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "what",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "would",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "Tesla",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "shareholders",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "get",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "for",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "it?",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
     }
    ]
   },
@@ -538,7 +468,7 @@
     "visual": "globe"
    },
    "audio": "",
-   "startFrame": 1038,
+   "startFrame": 884,
    "durationInFrames": 176,
    "words": [
     {
@@ -610,7 +540,7 @@
   },
   {
    "type": "timeline",
-   "narration": "This has been building all year. In January, Bloomberg reported that SpaceX was considering a merger with Tesla. In February, SpaceX swallowed Musk's AI company, xAI. In June, SpaceX went public. Then in October, Musk said both companies had set up special committees to explore a deal.",
+   "narration": "This has been building all year. In January, Bloomberg reported SpaceX was considering a Tesla merger. In February, SpaceX swallowed Musk's AI company, xAI. In June, it went public. And in October, Musk said both companies had set up special committees to explore a deal.",
    "facts": [
     "f6",
     "f4",
@@ -643,8 +573,8 @@
     ]
    },
    "audio": "",
-   "startFrame": 1214,
-   "durationInFrames": 539,
+   "startFrame": 1060,
+   "durationInFrames": 518,
    "words": [
     {
      "text": "This",
@@ -697,386 +627,185 @@
      "end": 3.758058608058607
     },
     {
-     "text": "that",
+     "text": "SpaceX",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "SpaceX",
+     "text": "was",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "was",
+     "text": "considering",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "considering",
+     "text": "a",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "a",
+     "text": "Tesla",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "merger",
+     "text": "merger.",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "with",
+     "text": "In",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "Tesla.",
+     "text": "February,",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "In",
+     "text": "SpaceX",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "February,",
+     "text": "swallowed",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "SpaceX",
+     "text": "Musk's",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "swallowed",
+     "text": "AI",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "Musk's",
+     "text": "company,",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "AI",
+     "text": "xAI.",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "company,",
+     "text": "In",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "xAI.",
+     "text": "June,",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "In",
+     "text": "it",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "June,",
+     "text": "went",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "SpaceX",
+     "text": "public.",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "went",
+     "text": "And",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "public.",
+     "text": "in",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "Then",
+     "text": "October,",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "in",
+     "text": "Musk",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "October,",
+     "text": "said",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "Musk",
+     "text": "both",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "said",
+     "text": "companies",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "both",
+     "text": "had",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "companies",
+     "text": "set",
      "start": 13.70311355311355,
      "end": 14.014468864468862
     },
     {
-     "text": "had",
+     "text": "up",
      "start": 14.069413919413917,
      "end": 14.380769230769229
     },
     {
-     "text": "set",
+     "text": "special",
      "start": 14.435714285714283,
      "end": 14.747069597069595
     },
     {
-     "text": "up",
+     "text": "committees",
      "start": 14.80201465201465,
      "end": 15.113369963369962
     },
     {
-     "text": "special",
+     "text": "to",
      "start": 15.168315018315015,
      "end": 15.479670329670327
     },
     {
-     "text": "committees",
+     "text": "explore",
      "start": 15.534615384615382,
      "end": 15.845970695970694
     },
     {
-     "text": "to",
+     "text": "a",
      "start": 15.900915750915749,
      "end": 16.21227106227106
     },
     {
-     "text": "explore",
+     "text": "deal.",
      "start": 16.267216117216112,
      "end": 16.578571428571422
-    },
-    {
-     "text": "a",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "deal.",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "That IPO matters. In June, SpaceX raised seventy-five billion dollars, the largest IPO on record. So unlike Musk's earlier deals, this one would combine two public companies, with outside shareholders on both sides.",
-   "facts": [
-    "f2",
-    "f117"
-   ],
-   "props": {
-    "object": "rocket",
-    "stat": {
-     "value": 75,
-     "prefix": "$",
-     "suffix": "B",
-     "decimals": 0,
-     "label": "SpaceX IPO, June 2026: largest ever"
-    },
-    "callouts": [],
-    "note": "Listed on Nasdaq as SPCX",
-    "source": "CNBC, Fortune, WSJ"
-   },
-   "audio": "",
-   "startFrame": 1753,
-   "durationInFrames": 386,
-   "words": [
-    {
-     "text": "That",
-     "start": 0.15,
-     "end": 0.46135531135531127
-    },
-    {
-     "text": "IPO",
-     "start": 0.5163003663003662,
-     "end": 0.8276556776556776
-    },
-    {
-     "text": "matters.",
-     "start": 0.8826007326007325,
-     "end": 1.1939560439560437
-    },
-    {
-     "text": "In",
-     "start": 1.2489010989010985,
-     "end": 1.5602564102564098
-    },
-    {
-     "text": "June,",
-     "start": 1.6152014652014648,
-     "end": 1.9265567765567762
-    },
-    {
-     "text": "SpaceX",
-     "start": 1.9815018315018311,
-     "end": 2.2928571428571423
-    },
-    {
-     "text": "raised",
-     "start": 2.347802197802197,
-     "end": 2.659157509157508
-    },
-    {
-     "text": "seventy-five",
-     "start": 2.7141025641025633,
-     "end": 3.0254578754578745
-    },
-    {
-     "text": "billion",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "dollars,",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "the",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "largest",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "IPO",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "on",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "record.",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "So",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    },
-    {
-     "text": "unlike",
-     "start": 6.01080586080586,
-     "end": 6.322161172161171
-    },
-    {
-     "text": "Musk's",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "earlier",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "deals,",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "this",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "one",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "would",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "combine",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "two",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "public",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "companies,",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "with",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "outside",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "shareholders",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "on",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "both",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "sides.",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    }
-   ]
-  },
-  {
-   "type": "hero3d",
-   "narration": "Musk says he can't take part himself, because he's a conflicted party. So independent directors are negotiating. Tesla's side is led by its chair, Robyn Denholm. SpaceX's side is two venture investors, Roelof Botha and Randy Glein.",
+   "narration": "Musk says he can't take part himself, because he's a conflicted party. So independent directors are negotiating, led on Tesla's side by its chair, Robyn Denholm.",
    "facts": [
     "f7",
     "f11"
@@ -1091,8 +820,8 @@
     ]
    },
    "audio": "",
-   "startFrame": 2139,
-   "durationInFrames": 430,
+   "startFrame": 1578,
+   "durationInFrames": 309,
    "words": [
     {
      "text": "Musk",
@@ -1175,27 +904,27 @@
      "end": 5.955860805860805
     },
     {
-     "text": "negotiating.",
+     "text": "negotiating,",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "Tesla's",
+     "text": "led",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "side",
+     "text": "on",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "is",
+     "text": "Tesla's",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "led",
+     "text": "side",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
@@ -1223,67 +952,12 @@
      "text": "Denholm.",
      "start": 9.307509157509156,
      "end": 9.618864468864468
-    },
-    {
-     "text": "SpaceX's",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "side",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "is",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "two",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "venture",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "investors,",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "Roelof",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "Botha",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "and",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "Randy",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "Glein.",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
     }
    ]
   },
   {
    "type": "bignumber",
-   "narration": "According to the Journal, advisers think Tesla shareholders would need a premium of about twenty percent or more to say yes. The goal is an agreement by the end of this year, or shortly after.",
+   "narration": "According to the Journal, Tesla shareholders would need a premium of about twenty percent or more. The goal: an agreement by the end of the year.",
    "facts": [
     "f17",
     "f15"
@@ -1297,8 +971,8 @@
     "note": "Per the Wall Street Journal · target: agreement by year-end"
    },
    "audio": "",
-   "startFrame": 2569,
-   "durationInFrames": 408,
+   "startFrame": 1887,
+   "durationInFrames": 309,
    "words": [
     {
      "text": "According",
@@ -1321,165 +995,120 @@
      "end": 1.5602564102564098
     },
     {
-     "text": "advisers",
+     "text": "Tesla",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "think",
+     "text": "shareholders",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "Tesla",
+     "text": "would",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "shareholders",
+     "text": "need",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "would",
+     "text": "a",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "need",
+     "text": "premium",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "a",
+     "text": "of",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "premium",
+     "text": "about",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "of",
+     "text": "twenty",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "about",
+     "text": "percent",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "twenty",
+     "text": "or",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "percent",
+     "text": "more.",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "or",
+     "text": "The",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "more",
+     "text": "goal:",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "to",
+     "text": "an",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "say",
+     "text": "agreement",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "yes.",
+     "text": "by",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "The",
+     "text": "the",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "goal",
+     "text": "end",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "is",
+     "text": "of",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "an",
+     "text": "the",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "agreement",
+     "text": "year.",
      "start": 9.307509157509156,
      "end": 9.618864468864468
-    },
-    {
-     "text": "by",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "the",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "end",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "of",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "this",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "year,",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "or",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "shortly",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "after.",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
     }
    ]
   },
   {
    "type": "chapter",
-   "narration": "Part two. Which company actually needs the other? Look at the numbers, and you'll see they're heading in opposite directions.",
+   "narration": "Part two. Which company actually needs the other?",
    "facts": [],
    "chapter": "Two companies, two directions",
    "props": {
@@ -1488,8 +1117,8 @@
     "visual": "car"
    },
    "audio": "",
-   "startFrame": 2977,
-   "durationInFrames": 253,
+   "startFrame": 2196,
+   "durationInFrames": 121,
    "words": [
     {
      "text": "Part",
@@ -1530,72 +1159,12 @@
      "text": "other?",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
-    },
-    {
-     "text": "Look",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "at",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "the",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "numbers,",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "and",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "you'll",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "see",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "they're",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    },
-    {
-     "text": "heading",
-     "start": 6.01080586080586,
-     "end": 6.322161172161171
-    },
-    {
-     "text": "in",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "opposite",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "directions.",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
     }
    ]
   },
   {
    "type": "linechart",
-   "narration": "Start with Tesla. Its car deliveries peaked in twenty twenty-three, at about one point eight million. They've fallen two years in a row since, to about one point six million last year.",
+   "narration": "Start with Tesla. Its car deliveries peaked in twenty twenty-three, at about one point eight million. They've fallen two years in a row since.",
    "facts": [
     "f105"
    ],
@@ -1638,8 +1207,8 @@
     "source": "Tesla delivery reports"
    },
    "audio": "",
-   "startFrame": 3230,
-   "durationInFrames": 375,
+   "startFrame": 2317,
+   "durationInFrames": 287,
    "words": [
     {
      "text": "Start",
@@ -1757,304 +1326,18 @@
      "end": 8.519963369963369
     },
     {
-     "text": "since,",
+     "text": "since.",
      "start": 8.574908424908424,
      "end": 8.886263736263736
-    },
-    {
-     "text": "to",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "about",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "one",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "point",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "six",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "million",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "last",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "year.",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    }
-   ]
-  },
-  {
-   "type": "linechart",
-   "narration": "Revenue tells the same story. It tripled from twenty twenty to twenty twenty-three, to nearly ninety-seven billion dollars. Then it stalled. And in twenty twenty-five, it fell for the first time in the company's history, to about ninety-five billion.",
-   "facts": [
-    "f106"
-   ],
-   "props": {
-    "title": "Tesla revenue per year ($ billions)",
-    "prefix": "$",
-    "suffix": "B",
-    "decimals": 1,
-    "points": [
-     {
-      "label": "2020",
-      "value": 31.5
-     },
-     {
-      "label": "2021",
-      "value": 53.8
-     },
-     {
-      "label": "2022",
-      "value": 81.5
-     },
-     {
-      "label": "2023",
-      "value": 96.8
-     },
-     {
-      "label": "2024",
-      "value": 97.7
-     },
-     {
-      "label": "2025",
-      "value": 94.8
-     }
-    ],
-    "annotations": [
-     {
-      "index": 5,
-      "text": "First-ever decline"
-     }
-    ],
-    "source": "Tesla annual reports"
-   },
-   "audio": "",
-   "startFrame": 3605,
-   "durationInFrames": 452,
-   "words": [
-    {
-     "text": "Revenue",
-     "start": 0.15,
-     "end": 0.46135531135531127
-    },
-    {
-     "text": "tells",
-     "start": 0.5163003663003662,
-     "end": 0.8276556776556776
-    },
-    {
-     "text": "the",
-     "start": 0.8826007326007325,
-     "end": 1.1939560439560437
-    },
-    {
-     "text": "same",
-     "start": 1.2489010989010985,
-     "end": 1.5602564102564098
-    },
-    {
-     "text": "story.",
-     "start": 1.6152014652014648,
-     "end": 1.9265567765567762
-    },
-    {
-     "text": "It",
-     "start": 1.9815018315018311,
-     "end": 2.2928571428571423
-    },
-    {
-     "text": "tripled",
-     "start": 2.347802197802197,
-     "end": 2.659157509157508
-    },
-    {
-     "text": "from",
-     "start": 2.7141025641025633,
-     "end": 3.0254578754578745
-    },
-    {
-     "text": "twenty",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "twenty",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "to",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "twenty",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "twenty-three,",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "to",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "nearly",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "ninety-seven",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    },
-    {
-     "text": "billion",
-     "start": 6.01080586080586,
-     "end": 6.322161172161171
-    },
-    {
-     "text": "dollars.",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "Then",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "it",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "stalled.",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "And",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "in",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "twenty",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "twenty-five,",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "it",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "fell",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "for",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "the",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "first",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "time",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "in",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "the",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "company's",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "history,",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "to",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "about",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "ninety-five",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "billion.",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "And margins have collapsed. In the third quarter, Tesla kept just two point six cents of operating profit from each dollar of sales. A year earlier, it was five point eight. Net income fell forty-three percent.",
+   "narration": "In twenty twenty-five, its revenue fell for the first time ever. And in the third quarter, Tesla kept just two point six cents of operating profit from each dollar of sales. A year earlier, it was five point eight.",
    "facts": [
-    "f103",
-    "f102"
+    "f106",
+    "f103"
    ],
    "props": {
     "object": "car",
@@ -2069,210 +1352,223 @@
     "source": "Tesla Q3 2026 results"
    },
    "audio": "",
-   "startFrame": 4057,
-   "durationInFrames": 419,
+   "startFrame": 2604,
+   "durationInFrames": 452,
    "words": [
     {
-     "text": "And",
+     "text": "In",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "margins",
+     "text": "twenty",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "have",
+     "text": "twenty-five,",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "collapsed.",
+     "text": "its",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "In",
+     "text": "revenue",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "the",
+     "text": "fell",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "third",
+     "text": "for",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "quarter,",
+     "text": "the",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "Tesla",
+     "text": "first",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "kept",
+     "text": "time",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "just",
+     "text": "ever.",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "two",
+     "text": "And",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "point",
+     "text": "in",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "six",
+     "text": "the",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "cents",
+     "text": "third",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "of",
+     "text": "quarter,",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "operating",
+     "text": "Tesla",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "profit",
+     "text": "kept",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "from",
+     "text": "just",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "each",
+     "text": "two",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "dollar",
+     "text": "point",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "of",
+     "text": "six",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "sales.",
+     "text": "cents",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "A",
+     "text": "of",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "year",
+     "text": "operating",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "earlier,",
+     "text": "profit",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "it",
+     "text": "from",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "was",
+     "text": "each",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "five",
+     "text": "dollar",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "point",
+     "text": "of",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "eight.",
+     "text": "sales.",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "Net",
+     "text": "A",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "income",
+     "text": "year",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "fell",
+     "text": "earlier,",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "forty-three",
+     "text": "it",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "percent.",
+     "text": "was",
      "start": 12.970512820512818,
      "end": 13.28186813186813
+    },
+    {
+     "text": "five",
+     "start": 13.336813186813185,
+     "end": 13.648168498168497
+    },
+    {
+     "text": "point",
+     "start": 13.70311355311355,
+     "end": 14.014468864468862
+    },
+    {
+     "text": "eight.",
+     "start": 14.069413919413917,
+     "end": 14.380769230769229
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "Tesla's pitch is that cars are the past and robots are the future. It has started early production of its Optimus humanoid robot, but says outside customers won't get one until around the end of twenty twenty-seven. Musk's pay deal asks for a million of them.",
+   "narration": "Tesla's pitch is that robots are the future. Optimus is in early production, but Tesla says outside customers won't get one until around the end of twenty twenty-seven.",
    "facts": [
-    "f114",
-    "f112"
+    "f114"
    ],
    "props": {
     "object": "robot",
     "title": "Tesla's big bet",
     "callouts": [
      "Optimus: early production in Fremont",
-     "Customers: around end of 2027",
-     "Pay-deal goal: 1 million robots"
+     "Customers: around end of 2027"
     ]
    },
    "audio": "",
-   "startFrame": 4476,
-   "durationInFrames": 528,
+   "startFrame": 3056,
+   "durationInFrames": 331,
    "words": [
     {
      "text": "Tesla's",
@@ -2295,7 +1591,7 @@
      "end": 1.5602564102564098
     },
     {
-     "text": "cars",
+     "text": "robots",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
@@ -2310,205 +1606,115 @@
      "end": 2.659157509157508
     },
     {
-     "text": "past",
+     "text": "future.",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "and",
+     "text": "Optimus",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "robots",
+     "text": "is",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "are",
+     "text": "in",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "the",
+     "text": "early",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "future.",
+     "text": "production,",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "It",
+     "text": "but",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "has",
+     "text": "Tesla",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "started",
+     "text": "says",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "early",
+     "text": "outside",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "production",
+     "text": "customers",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "of",
+     "text": "won't",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "its",
+     "text": "get",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "Optimus",
+     "text": "one",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "humanoid",
+     "text": "until",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "robot,",
+     "text": "around",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "but",
+     "text": "the",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "says",
+     "text": "end",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "outside",
+     "text": "of",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "customers",
+     "text": "twenty",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "won't",
+     "text": "twenty-seven.",
      "start": 10.040109890109889,
      "end": 10.351465201465201
-    },
-    {
-     "text": "get",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "one",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "until",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "around",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "the",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "end",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "of",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "twenty",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "twenty-seven.",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "Musk's",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "pay",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "deal",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "asks",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "for",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "a",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "million",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "of",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "them.",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
     }
    ]
   },
   {
    "type": "bars3d",
-   "narration": "Now SpaceX. In the first quarter of this year, its revenue was about four point seven billion dollars. In the second, seven point eight billion. In the third, fourteen point six billion. It roughly tripled in six months.",
+   "narration": "Now SpaceX. Its quarterly revenue went from about four point seven billion dollars, to seven point eight, to fourteen point six. It roughly tripled in six months.",
    "facts": [
     "f121"
    ],
@@ -2537,8 +1743,8 @@
     "source": "SpaceX quarterly results"
    },
    "audio": "",
-   "startFrame": 5004,
-   "durationInFrames": 441,
+   "startFrame": 3387,
+   "durationInFrames": 320,
    "words": [
     {
      "text": "Now",
@@ -2551,190 +1757,135 @@
      "end": 0.8276556776556776
     },
     {
-     "text": "In",
+     "text": "Its",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "the",
+     "text": "quarterly",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "first",
+     "text": "revenue",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "quarter",
+     "text": "went",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "of",
+     "text": "from",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "this",
+     "text": "about",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "year,",
+     "text": "four",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "its",
+     "text": "point",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "revenue",
+     "text": "seven",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "was",
+     "text": "billion",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "about",
+     "text": "dollars,",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "four",
+     "text": "to",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "point",
+     "text": "seven",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "seven",
+     "text": "point",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "billion",
+     "text": "eight,",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "dollars.",
+     "text": "to",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "In",
+     "text": "fourteen",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "the",
+     "text": "point",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "second,",
+     "text": "six.",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "seven",
+     "text": "It",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "point",
+     "text": "roughly",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "eight",
+     "text": "tripled",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "billion.",
+     "text": "in",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "In",
+     "text": "six",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "the",
+     "text": "months.",
      "start": 9.673809523809522,
      "end": 9.985164835164834
-    },
-    {
-     "text": "third,",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "fourteen",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "point",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "six",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "billion.",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "It",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "roughly",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "tripled",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "in",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "six",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "months.",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
     }
    ]
   },
   {
    "type": "bars3d",
-   "narration": "And it's profitable. SpaceX made four point four billion dollars in net income last quarter. Tesla made seven hundred and eighty-seven million. The rocket company out-earned the car company more than five to one.",
+   "narration": "And SpaceX made four point four billion dollars in profit last quarter. Tesla made seven hundred and eighty-seven million. More than five to one.",
    "facts": [
     "f122",
     "f102"
@@ -2758,8 +1909,8 @@
     "source": "Company Q3 2026 results"
    },
    "audio": "",
-   "startFrame": 5445,
-   "durationInFrames": 397,
+   "startFrame": 3707,
+   "durationInFrames": 287,
    "words": [
     {
      "text": "And",
@@ -2767,22 +1918,22 @@
      "end": 0.46135531135531127
     },
     {
-     "text": "it's",
+     "text": "SpaceX",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "profitable.",
+     "text": "made",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "SpaceX",
+     "text": "four",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "made",
+     "text": "point",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
@@ -2792,150 +1943,100 @@
      "end": 2.2928571428571423
     },
     {
-     "text": "point",
+     "text": "billion",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "four",
+     "text": "dollars",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "billion",
+     "text": "in",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "dollars",
+     "text": "profit",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "in",
+     "text": "last",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "net",
+     "text": "quarter.",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "income",
+     "text": "Tesla",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "last",
+     "text": "made",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "quarter.",
+     "text": "seven",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "Tesla",
+     "text": "hundred",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "made",
+     "text": "and",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "seven",
+     "text": "eighty-seven",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "hundred",
+     "text": "million.",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "and",
+     "text": "More",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "eighty-seven",
+     "text": "than",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "million.",
+     "text": "five",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "The",
+     "text": "to",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "rocket",
+     "text": "one.",
      "start": 8.574908424908424,
      "end": 8.886263736263736
-    },
-    {
-     "text": "company",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "out-earned",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "the",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "car",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "company",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "more",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "than",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "five",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "to",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "one.",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "Part of that is Starlink, its satellite internet service, with thirteen point six million subscribers at the end of September. But the biggest piece of SpaceX is now something else entirely.",
+   "narration": "Starlink has thirteen point six million subscribers. But the biggest piece of SpaceX is now something else.",
    "facts": [
     "f124"
    ],
@@ -2952,169 +2053,99 @@
     "source": "SpaceX Q3 2026 results"
    },
    "audio": "",
-   "startFrame": 5842,
-   "durationInFrames": 364,
+   "startFrame": 3994,
+   "durationInFrames": 210,
    "words": [
     {
-     "text": "Part",
+     "text": "Starlink",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "of",
+     "text": "has",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "that",
+     "text": "thirteen",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "is",
+     "text": "point",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "Starlink,",
+     "text": "six",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "its",
+     "text": "million",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "satellite",
+     "text": "subscribers.",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "internet",
+     "text": "But",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "service,",
+     "text": "the",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "with",
+     "text": "biggest",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "thirteen",
+     "text": "piece",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "point",
+     "text": "of",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "six",
+     "text": "SpaceX",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "million",
+     "text": "is",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "subscribers",
+     "text": "now",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "at",
+     "text": "something",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "the",
+     "text": "else.",
      "start": 6.01080586080586,
      "end": 6.322161172161171
-    },
-    {
-     "text": "end",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "of",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "September.",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "But",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "the",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "biggest",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "piece",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "of",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "SpaceX",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "is",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "now",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "something",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "else",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "entirely.",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
     }
    ]
   },
   {
    "type": "bars3d",
-   "narration": "AI. Of that fourteen point six billion in revenue, seven point six came from the AI business it absorbed from xAI. More than half. Starlink brought in five point two. And the space business, the rockets SpaceX is famous for, one point eight.",
+   "narration": "AI. Seven point six billion of that revenue came from xAI. More than half. Starlink brought in five point two. Rockets, one point eight.",
    "facts": [
     "f123"
    ],
@@ -3143,8 +2174,8 @@
     "source": "SpaceX Q3 2026 results"
    },
    "audio": "",
-   "startFrame": 6206,
-   "durationInFrames": 496,
+   "startFrame": 4204,
+   "durationInFrames": 287,
    "words": [
     {
      "text": "AI.",
@@ -3152,220 +2183,125 @@
      "end": 0.46135531135531127
     },
     {
-     "text": "Of",
+     "text": "Seven",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "that",
+     "text": "point",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "fourteen",
+     "text": "six",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "point",
+     "text": "billion",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "six",
+     "text": "of",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "billion",
+     "text": "that",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "in",
+     "text": "revenue",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "revenue,",
+     "text": "came",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "seven",
+     "text": "from",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "point",
+     "text": "xAI.",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "six",
+     "text": "More",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "came",
+     "text": "than",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "from",
+     "text": "half.",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "the",
+     "text": "Starlink",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "AI",
+     "text": "brought",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "business",
+     "text": "in",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "it",
+     "text": "five",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "absorbed",
+     "text": "point",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "from",
+     "text": "two.",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "xAI.",
+     "text": "Rockets,",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "More",
+     "text": "one",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "than",
+     "text": "point",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "half.",
+     "text": "eight.",
      "start": 8.574908424908424,
      "end": 8.886263736263736
-    },
-    {
-     "text": "Starlink",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "brought",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "in",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "five",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "point",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "two.",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "And",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "the",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "space",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "business,",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "the",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "rockets",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "SpaceX",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "is",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "famous",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "for,",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "one",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "point",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "eight.",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
     }
    ]
   },
   {
    "type": "chapter",
-   "narration": "Part three. If Tesla is the slower company, why would SpaceX want it at all? And what's in it for Musk?",
+   "narration": "Part three. If Tesla is the slower company, why would SpaceX want it? And what's in it for Musk?",
    "facts": [],
    "chapter": "Why Musk wants it",
    "props": {
@@ -3374,8 +2310,8 @@
     "visual": "robot"
    },
    "audio": "",
-   "startFrame": 6702,
-   "durationInFrames": 264,
+   "startFrame": 4491,
+   "durationInFrames": 242,
    "words": [
     {
      "text": "Part",
@@ -3438,55 +2374,45 @@
      "end": 4.49065934065934
     },
     {
-     "text": "it",
+     "text": "it?",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "at",
+     "text": "And",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "all?",
+     "text": "what's",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "And",
+     "text": "in",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "what's",
+     "text": "it",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "in",
+     "text": "for",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "it",
+     "text": "Musk?",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
-    },
-    {
-     "text": "for",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "Musk?",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "Musk's argument is that it's all becoming one business: artificial intelligence. xAI builds the software. SpaceX wants to put computing power in space. Tesla builds the machines that use it, cars and robots. The two companies already run a chip venture together, called Terafab.",
+   "narration": "Musk's argument: it's all becoming one AI business. xAI builds the software. SpaceX wants computing power in space. Tesla builds the machines that use it, cars and robots.",
    "facts": [
     "f21"
    ],
@@ -3500,8 +2426,8 @@
     ]
    },
    "audio": "",
-   "startFrame": 6966,
-   "durationInFrames": 507,
+   "startFrame": 4733,
+   "durationInFrames": 331,
    "words": [
     {
      "text": "Musk's",
@@ -3509,225 +2435,145 @@
      "end": 0.46135531135531127
     },
     {
-     "text": "argument",
+     "text": "argument:",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "is",
+     "text": "it's",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "that",
+     "text": "all",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "it's",
+     "text": "becoming",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "all",
+     "text": "one",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "becoming",
+     "text": "AI",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "one",
+     "text": "business.",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "business:",
+     "text": "xAI",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "artificial",
+     "text": "builds",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "intelligence.",
+     "text": "the",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "xAI",
+     "text": "software.",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "builds",
+     "text": "SpaceX",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "the",
+     "text": "wants",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "software.",
+     "text": "computing",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "SpaceX",
+     "text": "power",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "wants",
+     "text": "in",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "to",
+     "text": "space.",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "put",
+     "text": "Tesla",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "computing",
+     "text": "builds",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "power",
+     "text": "the",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "in",
+     "text": "machines",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "space.",
+     "text": "that",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "Tesla",
+     "text": "use",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "builds",
+     "text": "it,",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "the",
+     "text": "cars",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "machines",
+     "text": "and",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "that",
+     "text": "robots.",
      "start": 10.040109890109889,
      "end": 10.351465201465201
-    },
-    {
-     "text": "use",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "it,",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "cars",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "and",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "robots.",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "The",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "two",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "companies",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "already",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "run",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "a",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "chip",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "venture",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "together,",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "called",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "Terafab.",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
     }
    ]
   },
   {
    "type": "bignumber",
-   "narration": "And there's Musk's own incentive. Last November, Tesla shareholders approved a pay package that could be worth up to about a trillion dollars. To earn all of it, Tesla has to reach a market value of eight and a half trillion, and hit goals like a million robots and a million robotaxis.",
+   "narration": "There's also Musk's own pay. Last November, Tesla shareholders approved a package that could be worth up to about a trillion dollars, if Tesla reaches an eight and a half trillion dollar market value.",
    "facts": [
     "f111",
     "f112"
@@ -3742,16 +2588,16 @@
     "note": "Top tranche needs an $8.5 trillion market value"
    },
    "audio": "",
-   "startFrame": 7473,
-   "durationInFrames": 594,
+   "startFrame": 5064,
+   "durationInFrames": 397,
    "words": [
     {
-     "text": "And",
+     "text": "There's",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "there's",
+     "text": "also",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
@@ -3766,7 +2612,7 @@
      "end": 1.5602564102564098
     },
     {
-     "text": "incentive.",
+     "text": "pay.",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
@@ -3801,215 +2647,125 @@
      "end": 4.124358974358974
     },
     {
-     "text": "pay",
+     "text": "package",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "package",
+     "text": "that",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "that",
+     "text": "could",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "could",
+     "text": "be",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "be",
+     "text": "worth",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "worth",
+     "text": "up",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "up",
+     "text": "to",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "to",
+     "text": "about",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "about",
+     "text": "a",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "a",
+     "text": "trillion",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "trillion",
+     "text": "dollars,",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "dollars.",
+     "text": "if",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "To",
+     "text": "Tesla",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "earn",
+     "text": "reaches",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "all",
+     "text": "an",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "of",
+     "text": "eight",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "it,",
+     "text": "and",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "Tesla",
+     "text": "a",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "has",
+     "text": "half",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "to",
+     "text": "trillion",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "reach",
+     "text": "dollar",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "a",
+     "text": "market",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "market",
+     "text": "value.",
      "start": 12.237912087912086,
      "end": 12.549267399267398
-    },
-    {
-     "text": "value",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "of",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "eight",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "and",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "a",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "half",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "trillion,",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "and",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "hit",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "goals",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "like",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "a",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "million",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "robots",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "and",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
-    },
-    {
-     "text": "a",
-     "start": 18.098717948717944,
-     "end": 18.410073260073254
-    },
-    {
-     "text": "million",
-     "start": 18.46501831501831,
-     "end": 18.77637362637362
-    },
-    {
-     "text": "robotaxis.",
-     "start": 18.831318681318677,
-     "end": 19.142673992673988
     }
    ]
   },
   {
    "type": "bullets",
-   "narration": "Critics see it differently. Analysts at William Blair said it's hard to find a gain that only a formal merger could deliver. And according to reports, that pay deal has change-of-control terms a merger could trigger. Musk said at the DealBook Summit that he should not receive those awards simply for merging.",
+   "narration": "Critics are skeptical. Analysts at William Blair said it's hard to find a gain only a formal merger could deliver. According to reports, Musk's pay deal has change-of-control terms a merger could trigger. Musk said he should not get those awards simply for merging.",
    "facts": [
     "f22",
     "f18",
@@ -4024,8 +2780,8 @@
     ]
    },
    "audio": "",
-   "startFrame": 8067,
-   "durationInFrames": 594,
+   "startFrame": 5461,
+   "durationInFrames": 507,
    "words": [
     {
      "text": "Critics",
@@ -4033,506 +2789,230 @@
      "end": 0.46135531135531127
     },
     {
-     "text": "see",
+     "text": "are",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "it",
+     "text": "skeptical.",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "differently.",
+     "text": "Analysts",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "Analysts",
+     "text": "at",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "at",
+     "text": "William",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "William",
+     "text": "Blair",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "Blair",
+     "text": "said",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "said",
+     "text": "it's",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "it's",
+     "text": "hard",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "hard",
+     "text": "to",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "to",
+     "text": "find",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "find",
+     "text": "a",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "a",
+     "text": "gain",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "gain",
+     "text": "only",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "that",
+     "text": "a",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "only",
+     "text": "formal",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "a",
+     "text": "merger",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "formal",
+     "text": "could",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "merger",
+     "text": "deliver.",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "could",
+     "text": "According",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "deliver.",
+     "text": "to",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "And",
+     "text": "reports,",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "according",
+     "text": "Musk's",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "to",
+     "text": "pay",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "reports,",
+     "text": "deal",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "that",
+     "text": "has",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "pay",
+     "text": "change-of-control",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "deal",
+     "text": "terms",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "has",
+     "text": "a",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "change-of-control",
+     "text": "merger",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "terms",
+     "text": "could",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "a",
+     "text": "trigger.",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "merger",
+     "text": "Musk",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "could",
+     "text": "said",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "trigger.",
+     "text": "he",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "Musk",
+     "text": "should",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "said",
+     "text": "not",
      "start": 13.70311355311355,
      "end": 14.014468864468862
     },
     {
-     "text": "at",
+     "text": "get",
      "start": 14.069413919413917,
      "end": 14.380769230769229
     },
     {
-     "text": "the",
+     "text": "those",
      "start": 14.435714285714283,
      "end": 14.747069597069595
     },
     {
-     "text": "DealBook",
+     "text": "awards",
      "start": 14.80201465201465,
      "end": 15.113369963369962
     },
     {
-     "text": "Summit",
+     "text": "simply",
      "start": 15.168315018315015,
      "end": 15.479670329670327
     },
     {
-     "text": "that",
+     "text": "for",
      "start": 15.534615384615382,
      "end": 15.845970695970694
     },
     {
-     "text": "he",
+     "text": "merging.",
      "start": 15.900915750915749,
      "end": 16.21227106227106
-    },
-    {
-     "text": "should",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "not",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "receive",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "those",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "awards",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
-    },
-    {
-     "text": "simply",
-     "start": 18.098717948717944,
-     "end": 18.410073260073254
-    },
-    {
-     "text": "for",
-     "start": 18.46501831501831,
-     "end": 18.77637362637362
-    },
-    {
-     "text": "merging.",
-     "start": 18.831318681318677,
-     "end": 19.142673992673988
-    }
-   ]
-  },
-  {
-   "type": "timeline",
-   "narration": "It's also a pattern. In twenty sixteen, Tesla bought SolarCity, a solar company chaired by Musk. In twenty twenty-five, xAI absorbed X, formerly Twitter. This February, SpaceX absorbed xAI. Each time, it was paid in stock, between companies Musk led.",
-   "facts": [
-    "f225",
-    "f209",
-    "f208",
-    "f206"
-   ],
-   "props": {
-    "title": "Musk has done this before",
-    "events": [
-     {
-      "date": "2016",
-      "text": "Tesla buys SolarCity"
-     },
-     {
-      "date": "Mar 2025",
-      "text": "xAI absorbs X (Twitter)"
-     },
-     {
-      "date": "Feb 2026",
-      "text": "SpaceX absorbs xAI"
-     },
-     {
-      "date": "Next?",
-      "text": "SpaceX + Tesla"
-     }
-    ]
-   },
-   "audio": "",
-   "startFrame": 8661,
-   "durationInFrames": 463,
-   "words": [
-    {
-     "text": "It's",
-     "start": 0.15,
-     "end": 0.46135531135531127
-    },
-    {
-     "text": "also",
-     "start": 0.5163003663003662,
-     "end": 0.8276556776556776
-    },
-    {
-     "text": "a",
-     "start": 0.8826007326007325,
-     "end": 1.1939560439560437
-    },
-    {
-     "text": "pattern.",
-     "start": 1.2489010989010985,
-     "end": 1.5602564102564098
-    },
-    {
-     "text": "In",
-     "start": 1.6152014652014648,
-     "end": 1.9265567765567762
-    },
-    {
-     "text": "twenty",
-     "start": 1.9815018315018311,
-     "end": 2.2928571428571423
-    },
-    {
-     "text": "sixteen,",
-     "start": 2.347802197802197,
-     "end": 2.659157509157508
-    },
-    {
-     "text": "Tesla",
-     "start": 2.7141025641025633,
-     "end": 3.0254578754578745
-    },
-    {
-     "text": "bought",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "SolarCity,",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "a",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "solar",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "company",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "chaired",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "by",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "Musk.",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    },
-    {
-     "text": "In",
-     "start": 6.01080586080586,
-     "end": 6.322161172161171
-    },
-    {
-     "text": "twenty",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "twenty-five,",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "xAI",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "absorbed",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "X,",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "formerly",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "Twitter.",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "This",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "February,",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "SpaceX",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "absorbed",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "xAI.",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "Each",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "time,",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "it",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "was",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "paid",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "in",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "stock,",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "between",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "companies",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "Musk",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "led.",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
     }
    ]
   },
   {
    "type": "bignumber",
-   "narration": "SolarCity shows how these deals get tested. Shareholders sued, seeking about thirteen billion dollars. It took seven years, but Delaware's courts ruled the deal was entirely fair. Since then, Tesla has moved to Texas, where you now need to own three percent of the company to bring that kind of lawsuit.",
+   "narration": "And Musk has done this before. In twenty sixteen, Tesla bought SolarCity, a solar company Musk chaired. Shareholders sued, seeking about thirteen billion dollars. Seven years later, Delaware's courts ruled the deal entirely fair. Tesla has since moved to Texas, where suing is harder.",
    "facts": [
+    "f209",
     "f211",
     "f212",
-    "f214",
-    "f217"
+    "f214"
    ],
    "props": {
     "value": 13,
@@ -4544,196 +3024,196 @@
     "note": "Courts ruled the deal 'entirely fair' (2022, upheld 2023)"
    },
    "audio": "",
-   "startFrame": 9124,
-   "durationInFrames": 583,
+   "startFrame": 5968,
+   "durationInFrames": 507,
    "words": [
     {
-     "text": "SolarCity",
+     "text": "And",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "shows",
+     "text": "Musk",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "how",
+     "text": "has",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "these",
+     "text": "done",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "deals",
+     "text": "this",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "get",
+     "text": "before.",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "tested.",
+     "text": "In",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "Shareholders",
+     "text": "twenty",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "sued,",
+     "text": "sixteen,",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "seeking",
+     "text": "Tesla",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "about",
+     "text": "bought",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "thirteen",
+     "text": "SolarCity,",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "billion",
+     "text": "a",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "dollars.",
+     "text": "solar",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "It",
+     "text": "company",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "took",
+     "text": "Musk",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "seven",
+     "text": "chaired.",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "years,",
+     "text": "Shareholders",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "but",
+     "text": "sued,",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "Delaware's",
+     "text": "seeking",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "courts",
+     "text": "about",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "ruled",
+     "text": "thirteen",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "the",
+     "text": "billion",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "deal",
+     "text": "dollars.",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "was",
+     "text": "Seven",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "entirely",
+     "text": "years",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "fair.",
+     "text": "later,",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "Since",
+     "text": "Delaware's",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "then,",
+     "text": "courts",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "Tesla",
+     "text": "ruled",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "has",
+     "text": "the",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "moved",
+     "text": "deal",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "to",
+     "text": "entirely",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "Texas,",
+     "text": "fair.",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "where",
+     "text": "Tesla",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "you",
+     "text": "has",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "now",
+     "text": "since",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "need",
+     "text": "moved",
      "start": 13.70311355311355,
      "end": 14.014468864468862
     },
@@ -4743,70 +3223,35 @@
      "end": 14.380769230769229
     },
     {
-     "text": "own",
+     "text": "Texas,",
      "start": 14.435714285714283,
      "end": 14.747069597069595
     },
     {
-     "text": "three",
+     "text": "where",
      "start": 14.80201465201465,
      "end": 15.113369963369962
     },
     {
-     "text": "percent",
+     "text": "suing",
      "start": 15.168315018315015,
      "end": 15.479670329670327
     },
     {
-     "text": "of",
+     "text": "is",
      "start": 15.534615384615382,
      "end": 15.845970695970694
     },
     {
-     "text": "the",
+     "text": "harder.",
      "start": 15.900915750915749,
      "end": 16.21227106227106
-    },
-    {
-     "text": "company",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "to",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "bring",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "that",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "kind",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
-    },
-    {
-     "text": "of",
-     "start": 18.098717948717944,
-     "end": 18.410073260073254
-    },
-    {
-     "text": "lawsuit.",
-     "start": 18.46501831501831,
-     "end": 18.77637362637362
     }
    ]
   },
   {
    "type": "chapter",
-   "narration": "Part four. So who actually gets to decide? This is where it gets interesting.",
+   "narration": "Part four. So who actually decides? This is where it gets interesting.",
    "facts": [],
    "chapter": "The vote that decides it",
    "props": {
@@ -4815,8 +3260,8 @@
     "visual": "car"
    },
    "audio": "",
-   "startFrame": 9707,
-   "durationInFrames": 187,
+   "startFrame": 6475,
+   "durationInFrames": 165,
    "words": [
     {
      "text": "Part",
@@ -4844,55 +3289,45 @@
      "end": 1.9265567765567762
     },
     {
-     "text": "gets",
+     "text": "decides?",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "to",
+     "text": "This",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "decide?",
+     "text": "is",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "This",
+     "text": "where",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "is",
+     "text": "it",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "where",
+     "text": "gets",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "it",
+     "text": "interesting.",
      "start": 4.179304029304029,
      "end": 4.49065934065934
-    },
-    {
-     "text": "gets",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "interesting.",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
     }
    ]
   },
   {
    "type": "bars3d",
-   "narration": "Musk controls more than eighty percent of the votes at SpaceX, so its approval is close to a formality. At Tesla, he has only about twenty percent. And according to a Bloomberg Law analysis, nothing stops him voting his own Tesla shares. So he needs roughly another thirty percent of all shares to vote yes.",
+   "narration": "Musk controls more than eighty percent of the votes at SpaceX. At Tesla, only about twenty. According to a Bloomberg Law analysis, he can vote his own Tesla shares. But that leaves about thirty percent more to win.",
    "facts": [
     "f9",
     "f221"
@@ -4916,8 +3351,8 @@
     "source": "Wall Street Journal; company filings"
    },
    "audio": "",
-   "startFrame": 9894,
-   "durationInFrames": 627,
+   "startFrame": 6640,
+   "durationInFrames": 441,
    "words": [
     {
      "text": "Musk",
@@ -4970,235 +3405,150 @@
      "end": 3.758058608058607
     },
     {
-     "text": "SpaceX,",
+     "text": "SpaceX.",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "so",
+     "text": "At",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "its",
+     "text": "Tesla,",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "approval",
+     "text": "only",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "is",
+     "text": "about",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "close",
+     "text": "twenty.",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "to",
+     "text": "According",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "a",
+     "text": "to",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "formality.",
+     "text": "a",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "At",
+     "text": "Bloomberg",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "Tesla,",
+     "text": "Law",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "he",
+     "text": "analysis,",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "has",
+     "text": "he",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "only",
+     "text": "can",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "about",
+     "text": "vote",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "twenty",
+     "text": "his",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "percent.",
+     "text": "own",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "And",
+     "text": "Tesla",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "according",
+     "text": "shares.",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "to",
+     "text": "But",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "a",
+     "text": "that",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "Bloomberg",
+     "text": "leaves",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "Law",
+     "text": "about",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "analysis,",
+     "text": "thirty",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "nothing",
+     "text": "percent",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "stops",
+     "text": "more",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "him",
+     "text": "to",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "voting",
+     "text": "win.",
      "start": 13.70311355311355,
      "end": 14.014468864468862
-    },
-    {
-     "text": "his",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "own",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "Tesla",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "shares.",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "So",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "he",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "needs",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "roughly",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "another",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "thirty",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "percent",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
-    },
-    {
-     "text": "of",
-     "start": 18.098717948717944,
-     "end": 18.410073260073254
-    },
-    {
-     "text": "all",
-     "start": 18.46501831501831,
-     "end": 18.77637362637362
-    },
-    {
-     "text": "shares",
-     "start": 18.831318681318677,
-     "end": 19.142673992673988
-    },
-    {
-     "text": "to",
-     "start": 19.197619047619042,
-     "end": 19.508974358974353
-    },
-    {
-     "text": "vote",
-     "start": 19.563919413919407,
-     "end": 19.875274725274718
-    },
-    {
-     "text": "yes.",
-     "start": 19.930219780219776,
-     "end": 20.241575091575086
     }
    ]
   },
   {
    "type": "quote",
-   "narration": "And the bar at Tesla is high. Musk himself said a deal would need a fifty percent vote of all shares, not just of those who show up to vote. He called it quite a high hurdle.",
+   "narration": "And Musk himself said a deal would need a fifty percent vote of all shares, not just of those who vote.",
    "facts": [
     "f8"
    ],
@@ -5208,8 +3558,8 @@
     "role": "On what a Tesla–SpaceX deal would need"
    },
    "audio": "",
-   "startFrame": 10521,
-   "durationInFrames": 430,
+   "startFrame": 7081,
+   "durationInFrames": 254,
    "words": [
     {
      "text": "And",
@@ -5217,190 +3567,110 @@
      "end": 0.46135531135531127
     },
     {
-     "text": "the",
+     "text": "Musk",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "bar",
+     "text": "himself",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "at",
+     "text": "said",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "Tesla",
+     "text": "a",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "is",
+     "text": "deal",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "high.",
+     "text": "would",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "Musk",
+     "text": "need",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "himself",
+     "text": "a",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "said",
+     "text": "fifty",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "a",
+     "text": "percent",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "deal",
+     "text": "vote",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "would",
+     "text": "of",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "need",
+     "text": "all",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "a",
+     "text": "shares,",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "fifty",
+     "text": "not",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "percent",
+     "text": "just",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "vote",
+     "text": "of",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "of",
+     "text": "those",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "all",
+     "text": "who",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "shares,",
+     "text": "vote.",
      "start": 7.476007326007325,
      "end": 7.787362637362636
-    },
-    {
-     "text": "not",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "just",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "of",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "those",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "who",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "show",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "up",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "to",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "vote.",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "He",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "called",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "it",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "quite",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "a",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "high",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "hurdle.",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
     }
    ]
   },
   {
    "type": "barchart",
-   "narration": "We've already seen what that rule can do. Last year, Tesla shareholders voted on investing in xAI. More votes were cast for it than against. But more than four hundred and seventy million shares abstained, and because Tesla counts abstentions as no votes, Bloomberg reported it did not pass.",
+   "narration": "That rule has bitten before. Last year, Tesla shareholders voted on investing in xAI. More votes were for it than against. But over four hundred and seventy million shares abstained, abstentions count as no, and Bloomberg reported it did not pass.",
    "facts": [
     "f218"
    ],
@@ -5429,259 +3699,219 @@
     "source": "Tesla; Bloomberg"
    },
    "audio": "",
-   "startFrame": 10951,
-   "durationInFrames": 561,
+   "startFrame": 7335,
+   "durationInFrames": 474,
    "words": [
     {
-     "text": "We've",
+     "text": "That",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "already",
+     "text": "rule",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "seen",
+     "text": "has",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "what",
+     "text": "bitten",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "that",
+     "text": "before.",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "rule",
+     "text": "Last",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "can",
+     "text": "year,",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "do.",
+     "text": "Tesla",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "Last",
+     "text": "shareholders",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "year,",
+     "text": "voted",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "Tesla",
+     "text": "on",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "shareholders",
+     "text": "investing",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "voted",
+     "text": "in",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "on",
+     "text": "xAI.",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "investing",
+     "text": "More",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "in",
+     "text": "votes",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "xAI.",
+     "text": "were",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "More",
+     "text": "for",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "votes",
+     "text": "it",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "were",
+     "text": "than",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "cast",
+     "text": "against.",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "for",
+     "text": "But",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "it",
+     "text": "over",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "than",
+     "text": "four",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "against.",
+     "text": "hundred",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "But",
+     "text": "and",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "more",
+     "text": "seventy",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "than",
+     "text": "million",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "four",
+     "text": "shares",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "hundred",
+     "text": "abstained,",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "and",
+     "text": "abstentions",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "seventy",
+     "text": "count",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "million",
+     "text": "as",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "shares",
+     "text": "no,",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "abstained,",
+     "text": "and",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "and",
+     "text": "Bloomberg",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "because",
+     "text": "reported",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "Tesla",
+     "text": "it",
      "start": 13.70311355311355,
      "end": 14.014468864468862
     },
     {
-     "text": "counts",
+     "text": "did",
      "start": 14.069413919413917,
      "end": 14.380769230769229
     },
     {
-     "text": "abstentions",
+     "text": "not",
      "start": 14.435714285714283,
      "end": 14.747069597069595
     },
     {
-     "text": "as",
+     "text": "pass.",
      "start": 14.80201465201465,
      "end": 15.113369963369962
-    },
-    {
-     "text": "no",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "votes,",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "Bloomberg",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "reported",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "it",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "did",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "not",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "pass.",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "Then there's the price. In an all-stock deal, no cash changes hands. Tesla shareholders would swap each share for a fixed number of SpaceX shares. That number, the exchange ratio, is the whole fight. Every extra point of premium for Tesla holders is paid for by SpaceX holders, which is why independent committees, not Musk, are haggling over it.",
+   "narration": "Then there's the price. In an all-stock deal, Tesla shares would be swapped for SpaceX shares at a fixed ratio. Every extra point of premium for Tesla holders is paid by SpaceX holders. That ratio is the whole fight.",
    "facts": [
     "f224"
    ],
@@ -5690,13 +3920,12 @@
     "title": "How an all-stock deal works",
     "callouts": [
      "No cash: shares swap at a fixed ratio",
-     "SolarCity: 0.110 Tesla shares each",
      "Premium: offer above market price"
     ]
    },
    "audio": "",
-   "startFrame": 11512,
-   "durationInFrames": 671,
+   "startFrame": 7809,
+   "durationInFrames": 452,
    "words": [
     {
      "text": "Then",
@@ -5739,275 +3968,175 @@
      "end": 3.0254578754578745
     },
     {
-     "text": "no",
+     "text": "Tesla",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "cash",
+     "text": "shares",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "changes",
+     "text": "would",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "hands.",
+     "text": "be",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "Tesla",
+     "text": "swapped",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "shareholders",
+     "text": "for",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "would",
+     "text": "SpaceX",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "swap",
+     "text": "shares",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "each",
+     "text": "at",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "share",
+     "text": "a",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "for",
+     "text": "fixed",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "a",
+     "text": "ratio.",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "fixed",
+     "text": "Every",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "number",
+     "text": "extra",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "of",
+     "text": "point",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "SpaceX",
+     "text": "of",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "shares.",
+     "text": "premium",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "That",
+     "text": "for",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "number,",
+     "text": "Tesla",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "the",
+     "text": "holders",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "exchange",
+     "text": "is",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "ratio,",
+     "text": "paid",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "is",
+     "text": "by",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "the",
+     "text": "SpaceX",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "whole",
+     "text": "holders.",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "fight.",
+     "text": "That",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "Every",
+     "text": "ratio",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "extra",
+     "text": "is",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "point",
+     "text": "the",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "of",
+     "text": "whole",
      "start": 13.70311355311355,
      "end": 14.014468864468862
     },
     {
-     "text": "premium",
+     "text": "fight.",
      "start": 14.069413919413917,
      "end": 14.380769230769229
-    },
-    {
-     "text": "for",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "Tesla",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "holders",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "is",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "paid",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "for",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "by",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "SpaceX",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "holders,",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "which",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
-    },
-    {
-     "text": "is",
-     "start": 18.098717948717944,
-     "end": 18.410073260073254
-    },
-    {
-     "text": "why",
-     "start": 18.46501831501831,
-     "end": 18.77637362637362
-    },
-    {
-     "text": "independent",
-     "start": 18.831318681318677,
-     "end": 19.142673992673988
-    },
-    {
-     "text": "committees,",
-     "start": 19.197619047619042,
-     "end": 19.508974358974353
-    },
-    {
-     "text": "not",
-     "start": 19.563919413919407,
-     "end": 19.875274725274718
-    },
-    {
-     "text": "Musk,",
-     "start": 19.930219780219776,
-     "end": 20.241575091575086
-    },
-    {
-     "text": "are",
-     "start": 20.29652014652014,
-     "end": 20.60787545787545
-    },
-    {
-     "text": "haggling",
-     "start": 20.662820512820506,
-     "end": 20.974175824175816
-    },
-    {
-     "text": "over",
-     "start": 21.029120879120875,
-     "end": 21.340476190476185
-    },
-    {
-     "text": "it.",
-     "start": 21.39542124542124,
-     "end": 21.70677655677655
     }
    ]
   },
   {
    "type": "chapter",
-   "narration": "Part five. Would this really be the biggest deal ever? And do giant mergers actually work?",
+   "narration": "Part five. Even if shareholders say yes, what could go wrong?",
    "facts": [],
-   "chapter": "Biggest deal ever?",
+   "chapter": "What could go wrong",
    "props": {
     "number": 5,
-    "title": "Biggest deal ever?",
+    "title": "What could go wrong",
     "visual": "globe"
    },
    "audio": "",
-   "startFrame": 12183,
-   "durationInFrames": 209,
+   "startFrame": 8261,
+   "durationInFrames": 154,
    "words": [
     {
      "text": "Part",
@@ -6020,456 +4149,55 @@
      "end": 0.8276556776556776
     },
     {
-     "text": "Would",
+     "text": "Even",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "this",
+     "text": "if",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "really",
+     "text": "shareholders",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "be",
+     "text": "say",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "the",
+     "text": "yes,",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "biggest",
+     "text": "what",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "deal",
+     "text": "could",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "ever?",
+     "text": "go",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "And",
+     "text": "wrong?",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
-    },
-    {
-     "text": "do",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "giant",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "mergers",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "actually",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "work?",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    }
-   ]
-  },
-  {
-   "type": "bars3d",
-   "narration": "Measured by the price paid, the record books include Verizon buying Vodafone's stake in Verizon Wireless, for a hundred and thirty billion dollars. AOL and Time Warner, at about a hundred and eighty. Vodafone and Mannesmann, at about a hundred and ninety. SpaceX's purchase of xAI this year, at two hundred and fifty billion, was reported as a record. Buying Tesla would be several times that.",
-   "facts": [
-    "f205",
-    "f202",
-    "f201",
-    "f206",
-    "f16"
-   ],
-   "props": {
-    "title": "Record takeovers ($ billions)",
-    "bars": [
-     {
-      "label": "Verizon Wireless",
-      "value": 130,
-      "display": "$130B",
-      "tone": "neutral"
-     },
-     {
-      "label": "AOL–Time Warner",
-      "value": 182,
-      "display": "$182B",
-      "tone": "neutral"
-     },
-     {
-      "label": "Mannesmann",
-      "value": 190,
-      "display": "~$190B",
-      "tone": "neutral"
-     },
-     {
-      "label": "xAI (2026)",
-      "value": 250,
-      "display": "$250B",
-      "tone": "accent"
-     }
-    ],
-    "source": "Reuters, NYT, Bloomberg, company statements"
-   },
-   "audio": "",
-   "startFrame": 12392,
-   "durationInFrames": 748,
-   "words": [
-    {
-     "text": "Measured",
-     "start": 0.15,
-     "end": 0.46135531135531127
-    },
-    {
-     "text": "by",
-     "start": 0.5163003663003662,
-     "end": 0.8276556776556776
-    },
-    {
-     "text": "the",
-     "start": 0.8826007326007325,
-     "end": 1.1939560439560437
-    },
-    {
-     "text": "price",
-     "start": 1.2489010989010985,
-     "end": 1.5602564102564098
-    },
-    {
-     "text": "paid,",
-     "start": 1.6152014652014648,
-     "end": 1.9265567765567762
-    },
-    {
-     "text": "the",
-     "start": 1.9815018315018311,
-     "end": 2.2928571428571423
-    },
-    {
-     "text": "record",
-     "start": 2.347802197802197,
-     "end": 2.659157509157508
-    },
-    {
-     "text": "books",
-     "start": 2.7141025641025633,
-     "end": 3.0254578754578745
-    },
-    {
-     "text": "include",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "Verizon",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "buying",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "Vodafone's",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "stake",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "in",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "Verizon",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "Wireless,",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    },
-    {
-     "text": "for",
-     "start": 6.01080586080586,
-     "end": 6.322161172161171
-    },
-    {
-     "text": "a",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "hundred",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "and",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "thirty",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "billion",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "dollars.",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "AOL",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "and",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "Time",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "Warner,",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "at",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "about",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "a",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "hundred",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "and",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "eighty.",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "Vodafone",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "and",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "Mannesmann,",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "at",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "about",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "a",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "hundred",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "and",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "ninety.",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "SpaceX's",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "purchase",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "of",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "xAI",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "this",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "year,",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    },
-    {
-     "text": "at",
-     "start": 17.732417582417575,
-     "end": 18.043772893772886
-    },
-    {
-     "text": "two",
-     "start": 18.098717948717944,
-     "end": 18.410073260073254
-    },
-    {
-     "text": "hundred",
-     "start": 18.46501831501831,
-     "end": 18.77637362637362
-    },
-    {
-     "text": "and",
-     "start": 18.831318681318677,
-     "end": 19.142673992673988
-    },
-    {
-     "text": "fifty",
-     "start": 19.197619047619042,
-     "end": 19.508974358974353
-    },
-    {
-     "text": "billion,",
-     "start": 19.563919413919407,
-     "end": 19.875274725274718
-    },
-    {
-     "text": "was",
-     "start": 19.930219780219776,
-     "end": 20.241575091575086
-    },
-    {
-     "text": "reported",
-     "start": 20.29652014652014,
-     "end": 20.60787545787545
-    },
-    {
-     "text": "as",
-     "start": 20.662820512820506,
-     "end": 20.974175824175816
-    },
-    {
-     "text": "a",
-     "start": 21.029120879120875,
-     "end": 21.340476190476185
-    },
-    {
-     "text": "record.",
-     "start": 21.39542124542124,
-     "end": 21.70677655677655
-    },
-    {
-     "text": "Buying",
-     "start": 21.761721611721605,
-     "end": 22.073076923076915
-    },
-    {
-     "text": "Tesla",
-     "start": 22.128021978021973,
-     "end": 22.439377289377283
-    },
-    {
-     "text": "would",
-     "start": 22.494322344322338,
-     "end": 22.80567765567765
-    },
-    {
-     "text": "be",
-     "start": 22.860622710622703,
-     "end": 23.171978021978013
-    },
-    {
-     "text": "several",
-     "start": 23.22692307692307,
-     "end": 23.538278388278382
-    },
-    {
-     "text": "times",
-     "start": 23.593223443223437,
-     "end": 23.904578754578747
-    },
-    {
-     "text": "that.",
-     "start": 23.9595238095238,
-     "end": 24.270879120879112
     }
    ]
   },
   {
    "type": "bignumber",
-   "narration": "But size isn't success. Two years after AOL and Time Warner combined, the company reported a loss of about ninety-nine billion dollars, mostly write-downs, reported as the largest annual loss in US corporate history. In twenty oh nine, the two split up again.",
+   "narration": "History has a warning. Two years after AOL and Time Warner merged, the company reported a loss of about ninety-nine billion dollars, the largest annual loss in US corporate history. By twenty oh nine, they had split up.",
    "facts": [
     "f203",
     "f204"
@@ -6484,26 +4212,26 @@
     "note": "Mostly write-downs · AOL spun off in 2009"
    },
    "audio": "",
-   "startFrame": 13140,
-   "durationInFrames": 496,
+   "startFrame": 8415,
+   "durationInFrames": 441,
    "words": [
     {
-     "text": "But",
+     "text": "History",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "size",
+     "text": "has",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "isn't",
+     "text": "a",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "success.",
+     "text": "warning.",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
@@ -6543,7 +4271,7 @@
      "end": 4.124358974358974
     },
     {
-     "text": "combined,",
+     "text": "merged,",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
@@ -6598,118 +4326,92 @@
      "end": 8.153663003663002
     },
     {
-     "text": "mostly",
+     "text": "the",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "write-downs,",
+     "text": "largest",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "reported",
+     "text": "annual",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "as",
+     "text": "loss",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "the",
+     "text": "in",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "largest",
+     "text": "US",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "annual",
+     "text": "corporate",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "loss",
+     "text": "history.",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "in",
+     "text": "By",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "US",
+     "text": "twenty",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "corporate",
+     "text": "oh",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "history.",
+     "text": "nine,",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "In",
+     "text": "they",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "twenty",
+     "text": "had",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "oh",
+     "text": "split",
      "start": 13.336813186813185,
      "end": 13.648168498168497
     },
     {
-     "text": "nine,",
+     "text": "up.",
      "start": 13.70311355311355,
      "end": 14.014468864468862
-    },
-    {
-     "text": "the",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "two",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "split",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "up",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "again.",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
     }
    ]
   },
   {
    "type": "hero3d",
-   "narration": "Then there are regulators. Both the Financial Times and the Wall Street Journal expect scrutiny in China and the European Union. And Bloomberg reported that ring-fencing Tesla's business in China is a major obstacle.",
+   "narration": "And regulators. The Financial Times and the Wall Street Journal both expect scrutiny in China and the European Union.",
    "facts": [
-    "f20",
-    "f14"
+    "f20"
    ],
    "props": {
     "object": "globe",
@@ -6722,184 +4424,109 @@
     "sats": 120
    },
    "audio": "",
-   "startFrame": 13636,
-   "durationInFrames": 397,
+   "startFrame": 8856,
+   "durationInFrames": 232,
    "words": [
     {
-     "text": "Then",
+     "text": "And",
      "start": 0.15,
      "end": 0.46135531135531127
     },
     {
-     "text": "there",
+     "text": "regulators.",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "are",
+     "text": "The",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "regulators.",
+     "text": "Financial",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "Both",
+     "text": "Times",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "the",
+     "text": "and",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "Financial",
+     "text": "the",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "Times",
+     "text": "Wall",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "and",
+     "text": "Street",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "the",
+     "text": "Journal",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "Wall",
+     "text": "both",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "Street",
+     "text": "expect",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "Journal",
+     "text": "scrutiny",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "expect",
+     "text": "in",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "scrutiny",
+     "text": "China",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "in",
+     "text": "and",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "China",
+     "text": "the",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "and",
+     "text": "European",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "the",
+     "text": "Union.",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
-    },
-    {
-     "text": "European",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "Union.",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "And",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "Bloomberg",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "reported",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "that",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "ring-fencing",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "Tesla's",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "business",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "in",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "China",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "is",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "a",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "major",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "obstacle.",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
     }
    ]
   },
   {
    "type": "chapter",
-   "narration": "Part six. So what happens next, and what should you watch for?",
+   "narration": "Part six. So what happens next?",
    "facts": [],
    "chapter": "What to watch",
    "props": {
@@ -6908,8 +4535,8 @@
     "visual": "rocket"
    },
    "audio": "",
-   "startFrame": 14033,
-   "durationInFrames": 165,
+   "startFrame": 9088,
+   "durationInFrames": 99,
    "words": [
     {
      "text": "Part",
@@ -6937,45 +4564,15 @@
      "end": 1.9265567765567762
     },
     {
-     "text": "next,",
+     "text": "next?",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
-    },
-    {
-     "text": "and",
-     "start": 2.347802197802197,
-     "end": 2.659157509157508
-    },
-    {
-     "text": "what",
-     "start": 2.7141025641025633,
-     "end": 3.0254578754578745
-    },
-    {
-     "text": "should",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "you",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "watch",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "for?",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
     }
    ]
   },
   {
    "type": "timeline",
-   "narration": "First, December third: Tesla's annual meeting, where Robyn Denholm, the director leading Tesla's side of the talks, is up for re-election. Then the target, an agreement by the end of the year or shortly after. Any deal would then need its own shareholder vote, and sign-off from regulators.",
+   "narration": "December third: Tesla's annual meeting, where Robyn Denholm, who leads Tesla's side of the talks, is up for re-election. Then the target: a deal by year-end, or soon after. After that, a special shareholder vote, and regulators.",
    "facts": [
     "f25",
     "f15",
@@ -7003,466 +4600,199 @@
     ]
    },
    "audio": "",
-   "startFrame": 14198,
-   "durationInFrames": 550,
+   "startFrame": 9187,
+   "durationInFrames": 430,
    "words": [
     {
-     "text": "First,",
+     "text": "December",
      "start": 0.15,
      "end": 0.46135531135531127
-    },
-    {
-     "text": "December",
-     "start": 0.5163003663003662,
-     "end": 0.8276556776556776
     },
     {
      "text": "third:",
-     "start": 0.8826007326007325,
-     "end": 1.1939560439560437
-    },
-    {
-     "text": "Tesla's",
-     "start": 1.2489010989010985,
-     "end": 1.5602564102564098
-    },
-    {
-     "text": "annual",
-     "start": 1.6152014652014648,
-     "end": 1.9265567765567762
-    },
-    {
-     "text": "meeting,",
-     "start": 1.9815018315018311,
-     "end": 2.2928571428571423
-    },
-    {
-     "text": "where",
-     "start": 2.347802197802197,
-     "end": 2.659157509157508
-    },
-    {
-     "text": "Robyn",
-     "start": 2.7141025641025633,
-     "end": 3.0254578754578745
-    },
-    {
-     "text": "Denholm,",
-     "start": 3.0804029304029297,
-     "end": 3.391758241758241
-    },
-    {
-     "text": "the",
-     "start": 3.446703296703296,
-     "end": 3.758058608058607
-    },
-    {
-     "text": "director",
-     "start": 3.8130036630036623,
-     "end": 4.124358974358974
-    },
-    {
-     "text": "leading",
-     "start": 4.179304029304029,
-     "end": 4.49065934065934
-    },
-    {
-     "text": "Tesla's",
-     "start": 4.5456043956043946,
-     "end": 4.856959706959706
-    },
-    {
-     "text": "side",
-     "start": 4.911904761904761,
-     "end": 5.2232600732600725
-    },
-    {
-     "text": "of",
-     "start": 5.278205128205127,
-     "end": 5.589560439560438
-    },
-    {
-     "text": "the",
-     "start": 5.644505494505494,
-     "end": 5.955860805860805
-    },
-    {
-     "text": "talks,",
-     "start": 6.01080586080586,
-     "end": 6.322161172161171
-    },
-    {
-     "text": "is",
-     "start": 6.377106227106226,
-     "end": 6.688461538461537
-    },
-    {
-     "text": "up",
-     "start": 6.7434065934065925,
-     "end": 7.054761904761904
-    },
-    {
-     "text": "for",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "re-election.",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "Then",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "the",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "target,",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
-    },
-    {
-     "text": "an",
-     "start": 8.941208791208789,
-     "end": 9.2525641025641
-    },
-    {
-     "text": "agreement",
-     "start": 9.307509157509156,
-     "end": 9.618864468864468
-    },
-    {
-     "text": "by",
-     "start": 9.673809523809522,
-     "end": 9.985164835164834
-    },
-    {
-     "text": "the",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "end",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "of",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
-    },
-    {
-     "text": "the",
-     "start": 11.139010989010988,
-     "end": 11.4503663003663
-    },
-    {
-     "text": "year",
-     "start": 11.505311355311353,
-     "end": 11.816666666666665
-    },
-    {
-     "text": "or",
-     "start": 11.87161172161172,
-     "end": 12.182967032967031
-    },
-    {
-     "text": "shortly",
-     "start": 12.237912087912086,
-     "end": 12.549267399267398
-    },
-    {
-     "text": "after.",
-     "start": 12.604212454212451,
-     "end": 12.915567765567763
-    },
-    {
-     "text": "Any",
-     "start": 12.970512820512818,
-     "end": 13.28186813186813
-    },
-    {
-     "text": "deal",
-     "start": 13.336813186813185,
-     "end": 13.648168498168497
-    },
-    {
-     "text": "would",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
-    },
-    {
-     "text": "then",
-     "start": 14.069413919413917,
-     "end": 14.380769230769229
-    },
-    {
-     "text": "need",
-     "start": 14.435714285714283,
-     "end": 14.747069597069595
-    },
-    {
-     "text": "its",
-     "start": 14.80201465201465,
-     "end": 15.113369963369962
-    },
-    {
-     "text": "own",
-     "start": 15.168315018315015,
-     "end": 15.479670329670327
-    },
-    {
-     "text": "shareholder",
-     "start": 15.534615384615382,
-     "end": 15.845970695970694
-    },
-    {
-     "text": "vote,",
-     "start": 15.900915750915749,
-     "end": 16.21227106227106
-    },
-    {
-     "text": "and",
-     "start": 16.267216117216112,
-     "end": 16.578571428571422
-    },
-    {
-     "text": "sign-off",
-     "start": 16.633516483516477,
-     "end": 16.944871794871787
-    },
-    {
-     "text": "from",
-     "start": 16.999816849816845,
-     "end": 17.311172161172156
-    },
-    {
-     "text": "regulators.",
-     "start": 17.36611721611721,
-     "end": 17.67747252747252
-    }
-   ]
-  },
-  {
-   "type": "bullets",
-   "narration": "Three things will tell you how it's going. The exchange ratio. Whether Tesla holders get the premium of twenty percent or more the Journal says they'll want. And turnout, because at Tesla, staying home counts as a no.",
-   "facts": [
-    "f17",
-    "f8",
-    "f221"
-   ],
-   "props": {
-    "title": "Three things to watch",
-    "items": [
-     "The exchange ratio",
-     "A premium of 20% or more?",
-     "Turnout: 50% of ALL shares"
-    ]
-   },
-   "audio": "",
-   "startFrame": 14748,
-   "durationInFrames": 441,
-   "words": [
-    {
-     "text": "Three",
-     "start": 0.15,
-     "end": 0.46135531135531127
-    },
-    {
-     "text": "things",
      "start": 0.5163003663003662,
      "end": 0.8276556776556776
     },
     {
-     "text": "will",
+     "text": "Tesla's",
      "start": 0.8826007326007325,
      "end": 1.1939560439560437
     },
     {
-     "text": "tell",
+     "text": "annual",
      "start": 1.2489010989010985,
      "end": 1.5602564102564098
     },
     {
-     "text": "you",
+     "text": "meeting,",
      "start": 1.6152014652014648,
      "end": 1.9265567765567762
     },
     {
-     "text": "how",
+     "text": "where",
      "start": 1.9815018315018311,
      "end": 2.2928571428571423
     },
     {
-     "text": "it's",
+     "text": "Robyn",
      "start": 2.347802197802197,
      "end": 2.659157509157508
     },
     {
-     "text": "going.",
+     "text": "Denholm,",
      "start": 2.7141025641025633,
      "end": 3.0254578754578745
     },
     {
-     "text": "The",
+     "text": "who",
      "start": 3.0804029304029297,
      "end": 3.391758241758241
     },
     {
-     "text": "exchange",
+     "text": "leads",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "ratio.",
+     "text": "Tesla's",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "Whether",
+     "text": "side",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "Tesla",
+     "text": "of",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "holders",
+     "text": "the",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "get",
+     "text": "talks,",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "the",
+     "text": "is",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "premium",
+     "text": "up",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "of",
+     "text": "for",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "twenty",
+     "text": "re-election.",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "percent",
+     "text": "Then",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "or",
+     "text": "the",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "more",
+     "text": "target:",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "the",
+     "text": "a",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "Journal",
+     "text": "deal",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "says",
+     "text": "by",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "they'll",
+     "text": "year-end,",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "want.",
+     "text": "or",
      "start": 9.673809523809522,
      "end": 9.985164835164834
     },
     {
-     "text": "And",
+     "text": "soon",
      "start": 10.040109890109889,
      "end": 10.351465201465201
     },
     {
-     "text": "turnout,",
+     "text": "after.",
      "start": 10.406410256410254,
      "end": 10.717765567765566
     },
     {
-     "text": "because",
+     "text": "After",
      "start": 10.77271062271062,
      "end": 11.084065934065933
     },
     {
-     "text": "at",
+     "text": "that,",
      "start": 11.139010989010988,
      "end": 11.4503663003663
     },
     {
-     "text": "Tesla,",
+     "text": "a",
      "start": 11.505311355311353,
      "end": 11.816666666666665
     },
     {
-     "text": "staying",
+     "text": "special",
      "start": 11.87161172161172,
      "end": 12.182967032967031
     },
     {
-     "text": "home",
+     "text": "shareholder",
      "start": 12.237912087912086,
      "end": 12.549267399267398
     },
     {
-     "text": "counts",
+     "text": "vote,",
      "start": 12.604212454212451,
      "end": 12.915567765567763
     },
     {
-     "text": "as",
+     "text": "and",
      "start": 12.970512820512818,
      "end": 13.28186813186813
     },
     {
-     "text": "a",
+     "text": "regulators.",
      "start": 13.336813186813185,
      "end": 13.648168498168497
-    },
-    {
-     "text": "no.",
-     "start": 13.70311355311355,
-     "end": 14.014468864468862
     }
    ]
   },
   {
    "type": "hook",
-   "narration": "The short version: Tesla is slowing, SpaceX is surging, and Musk thinks the future is one AI company. But this time, he doesn't have the deciding vote. Tesla's shareholders do.",
+   "narration": "The short version: Tesla is slowing, SpaceX is surging, and Musk wants one AI company. But this time, he doesn't have the deciding vote. Tesla's shareholders do.",
    "facts": [
     "f102",
     "f122",
@@ -7479,8 +4809,8 @@
     "visual": "globe"
    },
    "audio": "",
-   "startFrame": 15189,
-   "durationInFrames": 348,
+   "startFrame": 9617,
+   "durationInFrames": 315,
    "words": [
     {
      "text": "The",
@@ -7538,105 +4868,90 @@
      "end": 4.124358974358974
     },
     {
-     "text": "thinks",
+     "text": "wants",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "the",
+     "text": "one",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "future",
+     "text": "AI",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "is",
+     "text": "company.",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "one",
+     "text": "But",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "AI",
+     "text": "this",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "company.",
+     "text": "time,",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "But",
+     "text": "he",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
     },
     {
-     "text": "this",
+     "text": "doesn't",
      "start": 7.109706959706958,
      "end": 7.42106227106227
     },
     {
-     "text": "time,",
+     "text": "have",
      "start": 7.476007326007325,
      "end": 7.787362637362636
     },
     {
-     "text": "he",
+     "text": "the",
      "start": 7.842307692307691,
      "end": 8.153663003663002
     },
     {
-     "text": "doesn't",
+     "text": "deciding",
      "start": 8.208608058608057,
      "end": 8.519963369963369
     },
     {
-     "text": "have",
+     "text": "vote.",
      "start": 8.574908424908424,
      "end": 8.886263736263736
     },
     {
-     "text": "the",
+     "text": "Tesla's",
      "start": 8.941208791208789,
      "end": 9.2525641025641
     },
     {
-     "text": "deciding",
+     "text": "shareholders",
      "start": 9.307509157509156,
      "end": 9.618864468864468
     },
     {
-     "text": "vote.",
+     "text": "do.",
      "start": 9.673809523809522,
      "end": 9.985164835164834
-    },
-    {
-     "text": "Tesla's",
-     "start": 10.040109890109889,
-     "end": 10.351465201465201
-    },
-    {
-     "text": "shareholders",
-     "start": 10.406410256410254,
-     "end": 10.717765567765566
-    },
-    {
-     "text": "do.",
-     "start": 10.77271062271062,
-     "end": 11.084065934065933
     }
    ]
   },
   {
    "type": "outro",
-   "narration": "Would you vote yes? Tell me in the comments. This isn't financial advice. Subscribe, and we'll break down the terms the moment they're announced.",
+   "narration": "Would you vote yes? Tell me in the comments. Not financial advice. Subscribe for the terms when they land.",
    "facts": [],
    "chapter": "Outro",
    "props": {
@@ -7645,8 +4960,8 @@
     "visual": "rocket"
    },
    "audio": "",
-   "startFrame": 15537,
-   "durationInFrames": 318,
+   "startFrame": 9932,
+   "durationInFrames": 263,
    "words": [
     {
      "text": "Would",
@@ -7694,79 +5009,54 @@
      "end": 3.391758241758241
     },
     {
-     "text": "This",
+     "text": "Not",
      "start": 3.446703296703296,
      "end": 3.758058608058607
     },
     {
-     "text": "isn't",
+     "text": "financial",
      "start": 3.8130036630036623,
      "end": 4.124358974358974
     },
     {
-     "text": "financial",
+     "text": "advice.",
      "start": 4.179304029304029,
      "end": 4.49065934065934
     },
     {
-     "text": "advice.",
+     "text": "Subscribe",
      "start": 4.5456043956043946,
      "end": 4.856959706959706
     },
     {
-     "text": "Subscribe,",
+     "text": "for",
      "start": 4.911904761904761,
      "end": 5.2232600732600725
     },
     {
-     "text": "and",
+     "text": "the",
      "start": 5.278205128205127,
      "end": 5.589560439560438
     },
     {
-     "text": "we'll",
+     "text": "terms",
      "start": 5.644505494505494,
      "end": 5.955860805860805
     },
     {
-     "text": "break",
+     "text": "when",
      "start": 6.01080586080586,
      "end": 6.322161172161171
     },
     {
-     "text": "down",
+     "text": "they",
      "start": 6.377106227106226,
      "end": 6.688461538461537
     },
     {
-     "text": "the",
+     "text": "land.",
      "start": 6.7434065934065925,
      "end": 7.054761904761904
-    },
-    {
-     "text": "terms",
-     "start": 7.109706959706958,
-     "end": 7.42106227106227
-    },
-    {
-     "text": "the",
-     "start": 7.476007326007325,
-     "end": 7.787362637362636
-    },
-    {
-     "text": "moment",
-     "start": 7.842307692307691,
-     "end": 8.153663003663002
-    },
-    {
-     "text": "they're",
-     "start": 8.208608058608057,
-     "end": 8.519963369963369
-    },
-    {
-     "text": "announced.",
-     "start": 8.574908424908424,
-     "end": 8.886263736263736
     }
    ]
   }

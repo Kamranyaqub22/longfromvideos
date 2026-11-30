@@ -2,7 +2,8 @@ import { mkdirSync, rmSync } from "node:fs";
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
-import { thumbnailFrame, type ThumbnailProps, type Timeline } from "../../src/schema";
+import { thumbnailFrame, type ShortSpec, type ThumbnailProps, type Timeline } from "../../src/schema";
+import { shortTimeline } from "../../src/lib/shorts";
 import { ROOT, browserExecutable, paths } from "./paths";
 import { run } from "./proc";
 
@@ -81,4 +82,26 @@ export async function renderThumbnails(slug: string, variants: ThumbnailProps[])
     const composition = await selectComposition({ serveUrl, id: "Thumbnail", inputProps: props, ...common() });
     await renderStill({ serveUrl, composition, inputProps: props, frame: thumbnailFrame(props), output: p.thumbnail(i), imageFormat: "png", ...common() });
   }
+}
+
+/** Render each vertical Short from the episode's own timeline (same audio), then master loudness. */
+export async function renderShorts(slug: string, timeline: Timeline, specs: ShortSpec[]): Promise<string[]> {
+  const p = paths(slug);
+  mkdirSync(p.outDir, { recursive: true });
+  const serveUrl = await getBundle();
+  const out: string[] = [];
+  for (const [i, spec] of specs.entries()) {
+    const inputProps = { slug, timeline: shortTimeline(timeline, spec), title: spec.title, cta: spec.cta };
+    const composition = await selectComposition({ serveUrl, id: "Short", inputProps, ...common() });
+    await renderMedia({
+      serveUrl, composition, inputProps, codec: "h264", crf: 18, pixelFormat: "yuv420p", colorSpace: "bt709",
+      audioCodec: "aac", enforceAudioTrack: true, outputLocation: p.short(i, true),
+      concurrency: Number(process.env.RENDER_CONCURRENCY ?? 4), ...common(),
+    });
+    await run("ffmpeg", ["-y", "-v", "error", "-i", p.short(i, true), "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", p.short(i)]);
+    rmSync(p.short(i, true), { force: true });
+    console.log(`shorts: ${i + 1}/${specs.length} → ${p.short(i)}`);
+    out.push(p.short(i));
+  }
+  return out;
 }

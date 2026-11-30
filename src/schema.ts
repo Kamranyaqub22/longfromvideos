@@ -309,6 +309,17 @@ export const Voice = z.object({
 });
 export type Voice = z.infer<typeof Voice>;
 
+/** A vertical Short cut from a run of the episode's scenes (1-based, inclusive, as numbered in stills/). */
+export const ShortSpec = z.object({
+  /** Big hook text at the top of the frame for the whole Short (2–6 words). */
+  title: str(40),
+  from: z.number().int().min(1),
+  to: z.number().int().min(1),
+  /** Line at the bottom pointing to the full video. */
+  cta: str(40).default("Full breakdown on the channel"),
+});
+export type ShortSpec = z.infer<typeof ShortSpec>;
+
 export const Script = z.object({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, "slug must be kebab-case"),
   /** YouTube title hard limit is 100 characters. */
@@ -320,6 +331,8 @@ export const Script = z.object({
   /** One thumbnail, or up to 3 variants for YouTube's "Test & compare". The first is the default. */
   thumbnail: z.union([ThumbnailProps, z.array(ThumbnailProps).min(1).max(3)]).transform((t) => (Array.isArray(t) ? t : [t])),
   scenes: z.array(Scene).min(3),
+  /** Up to 3 vertical Shorts (15–60 s each) cut from the episode, for discovery. */
+  shorts: z.array(ShortSpec).max(3).default([]),
 });
 export type Script = z.infer<typeof Script>;
 

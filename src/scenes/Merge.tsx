@@ -1,6 +1,6 @@
-import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, useCurrentFrame } from "remotion";
 import type { SceneOf } from "../schema";
-import { useSceneDuration } from "../components/SceneContext";
+import { useFrameSize, useSceneDuration } from "../components/SceneContext";
 import { useEnter } from "../components/anim";
 import { Stage, orbit, project } from "../three/Stage";
 import { Burst, Orb, seg } from "../three/models";
@@ -14,7 +14,7 @@ import { SourceNote } from "./common";
 export const Merge: React.FC<{ scene: SceneOf<"merge"> }> = ({ scene }) => {
   const frame = useCurrentFrame();
   const D = useSceneDuration();
-  const { width, height } = useVideoConfig();
+  const { width, height } = useFrameSize();
   const t = Math.min(1, frame / D);
   const { title, left, right, combined, note, source } = scene.props;
   const total = left.value + right.value;

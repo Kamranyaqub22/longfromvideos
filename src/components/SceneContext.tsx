@@ -1,4 +1,5 @@
 import { createContext, useContext } from "react";
+import { useVideoConfig } from "remotion";
 
 /**
  * Length of the current scene in frames.
@@ -17,3 +18,15 @@ export function useSceneDuration(): number {
 const FirstScene = createContext(false);
 export const FirstSceneProvider = FirstScene.Provider;
 export const useIsFirstScene = () => useContext(FirstScene);
+
+/**
+ * Pixel size of the frame a scene is drawn into. Normally the composition size; a vertical Short draws
+ * 16:9 scenes into a 1920×1080 box, so 3D canvases and label projection must use that, not 1080×1920.
+ */
+const FrameSize = createContext<{ width: number; height: number } | null>(null);
+export const FrameSizeProvider = FrameSize.Provider;
+export function useFrameSize(): { width: number; height: number } {
+  const ctx = useContext(FrameSize);
+  const { width, height } = useVideoConfig();
+  return ctx ?? { width, height };
+}
