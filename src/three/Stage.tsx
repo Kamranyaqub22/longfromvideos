@@ -3,6 +3,7 @@ import { useThree } from "@react-three/fiber";
 import { useLayoutEffect } from "react";
 import * as THREE from "three";
 import { C } from "../theme";
+import { Dust, StudioEnvironment, glowTexture } from "./env";
 
 export type Vec3 = [number, number, number];
 export type CameraSpec = { pos: Vec3; target: Vec3; fov?: number };
@@ -50,25 +51,35 @@ export const Stage: React.FC<{
   cam: CameraSpec;
   floor?: boolean;
   fog?: [number, number];
+  /** Frame for the drifting dust (omit for none). */
+  dust?: number;
   children: React.ReactNode;
-}> = ({ width, height, cam, floor = true, fog = [18, 60], children }) => (
+}> = ({ width, height, cam, floor = true, fog = [22, 70], dust, children }) => (
   <ThreeCanvas width={width} height={height} gl={{ antialias: true, preserveDrawingBuffer: true }} style={{ position: "absolute", inset: 0 }}>
     <CameraRig cam={cam} />
+    <StudioEnvironment />
     <fog attach="fog" args={[C.bg, fog[0], fog[1]]} />
-    <ambientLight intensity={0.55} />
-    <hemisphereLight args={["#bcd6ff", "#0b0f1a", 0.7]} />
-    <directionalLight position={[6, 10, 8]} intensity={1.6} />
-    <directionalLight position={[-8, 4, -6]} intensity={0.7} color={C.neutral} />
-    <pointLight position={[0, 3, 6]} intensity={12} distance={20} color={C.accent} />
+    <ambientLight intensity={0.25} />
+    <hemisphereLight args={["#bcd6ff", "#0b0f1a", 0.45]} />
+    {/* key, cool rim from behind, warm fill */}
+    <directionalLight position={[6, 10, 8]} intensity={2.2} />
+    <directionalLight position={[-6, 5, -9]} intensity={2.4} color={C.neutral} />
+    <pointLight position={[-4, 2.5, 7]} intensity={10} distance={22} color={C.accent} />
     {floor ? (
       <group>
         <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.001, 0]}>
           <planeGeometry args={[200, 200]} />
-          <meshStandardMaterial color="#0e1626" metalness={0.6} roughness={0.35} />
+          <meshStandardMaterial color="#03060c" metalness={0} roughness={0.92} envMapIntensity={0} />
         </mesh>
         <gridHelper args={[200, 100, "#2c4a78", "#1a2a44"]} position={[0, 0.002, 0]} />
+        {/* spotlight pool on the floor under the subject */}
+        <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.004, 0]}>
+          <planeGeometry args={[14, 14]} />
+          <meshBasicMaterial map={glowTexture()} color="#2a5596" transparent opacity={0.45} depthWrite={false} />
+        </mesh>
       </group>
     ) : null}
+    {dust !== undefined ? <Dust frame={dust} /> : null}
     {children}
   </ThreeCanvas>
 );

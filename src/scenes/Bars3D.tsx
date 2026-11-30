@@ -25,10 +25,10 @@ export const Bars3D: React.FC<{ scene: SceneOf<"bars3d"> }> = ({ scene }) => {
   return (
     <>
       <AbsoluteFill>
-        <Stage width={width} height={height} cam={cam}>
+        <Stage width={width} height={height} cam={cam} dust={frame}>
           {bars.map((b, i) => {
             const grow = seg(t, 0.05 + (i / n) * 0.35, 0.25 + (i / n) * 0.35);
-            return <Column key={i} x={xs[i]} h={(b.value / max) * H} color={toneColor(b.tone ?? "neutral")} grow={grow} w={1.3} />;
+            return <Column key={i} x={xs[i]} h={(b.value / max) * H} color={toneColor(b.tone ?? "neutral")} grow={grow} w={1.3} frame={frame} />;
           })}
         </Stage>
         {bars.map((b, i) => {

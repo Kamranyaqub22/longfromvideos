@@ -39,7 +39,7 @@ export const Merge: React.FC<{ scene: SceneOf<"merge"> }> = ({ scene }) => {
   return (
     <>
       <AbsoluteFill>
-        <Stage width={width} height={height} cam={cam}>
+        <Stage width={width} height={height} cam={cam} dust={frame}>
           {fuse < 1 ? (
             <group scale={appear}>
               <Orb r={rl} color={lc} position={[lx, Y, 0]} opacity={1 - fuse} frame={frame} />
