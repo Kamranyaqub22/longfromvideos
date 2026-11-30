@@ -34,9 +34,9 @@ const SENSATIONAL = /\b(shocking|insane|destroyed|you won'?t believe|gone wrong|
 const ANGLE = /[<>]/; // YouTube rejects < and > in titles and descriptions
 
 /** Scenes that put numbers on screen must be backed by facts. */
-const DATA_SCENES: Scene["type"][] = ["bignumber", "barchart", "drop", "timeline", "headline", "quote", "map", "linechart"];
+const DATA_SCENES: Scene["type"][] = ["bignumber", "barchart", "drop", "timeline", "headline", "quote", "map", "linechart", "merge", "bars3d"];
 /** Illustrated scenes that put a figure on screen (counter, stat) must cite facts too; diagrams with callouts as well. */
-const FIGURE_SCENES: Scene["type"][] = ["globe", "launch", "diagram"];
+const FIGURE_SCENES: Scene["type"][] = ["globe", "launch", "diagram", "hero3d"];
 
 /** Every number written in a text, as values ("1,200" → 1200, "97.80" → 97.8). */
 export const numbersIn = (text: string) => (text.match(/\d[\d,]*(?:\.\d+)?/g) ?? []).map((n) => parseFloat(n.replace(/,/g, "")));
@@ -107,7 +107,8 @@ export function lintEpisode(slug: string, script: Script, research: Research, to
     const showsFigure =
       (s.type === "globe" && (s.props.satellites?.counter || s.props.satellites?.label || s.props.note)) ||
       (s.type === "launch" && (s.props.stat || s.props.note)) ||
-      (s.type === "diagram" && s.props.callouts.length > 0);
+      (s.type === "diagram" && s.props.callouts.length > 0) ||
+      (s.type === "hero3d" && (s.props.stat || s.props.callouts.length > 0 || s.props.note));
     if (FIGURE_SCENES.includes(s.type) && showsFigure && s.facts.length === 0)
       issues.error(w, `${s.type} scene shows figures or labels and must cite facts`);
 
@@ -123,10 +124,12 @@ export function lintEpisode(slug: string, script: Script, research: Research, to
     const onScreen: number[] =
       s.type === "bignumber" ? [s.props.value]
       : s.type === "drop" ? [s.props.pct]
-      : s.type === "barchart" ? s.props.bars.map((b) => b.value)
+      : s.type === "barchart" || s.type === "bars3d" ? s.props.bars.map((b) => b.value)
+      : s.type === "hero3d" && s.props.stat ? [s.props.stat.value]
       : s.type === "linechart" ? [s.props.points[0].value, s.props.points[s.props.points.length - 1].value]
       : s.type === "globe" && s.props.satellites?.counter ? [s.props.satellites.to]
       : s.type === "launch" && s.props.stat ? [s.props.stat.value]
+      : s.type === "merge" ? [s.props.left.value, s.props.right.value]
       : [];
     for (const n of onScreen)
       if (!containsNumber(claims, n))

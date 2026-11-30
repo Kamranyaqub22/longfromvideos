@@ -4,6 +4,7 @@ import type { DiagramKind } from "../schema";
 import { useSceneDuration } from "../components/SceneContext";
 import { C } from "../theme";
 import { Stars, rng, seg } from "./common";
+import { CAR_ANCHORS, CarArt, ROBOT_ANCHORS, RobotArt } from "./Machines";
 
 /** Diagram drawings live in a 1000×700 box. Each exports anchor points (in that box) for its labelled parts. */
 export const ART_W = 1000, ART_H = 700;
@@ -186,4 +187,6 @@ export const DIAGRAM_ART: Record<DiagramKind, { Art: React.FC<ArtProps>; anchors
   datacenter: { Art: DataCenterArt, anchors: DATACENTER_ANCHORS },
   heat: { Art: HeatArt, anchors: HEAT_ANCHORS },
   sunlight: { Art: SunlightArt, anchors: SUNLIGHT_ANCHORS },
+  car: { Art: CarArt, anchors: CAR_ANCHORS },
+  robot: { Art: RobotArt, anchors: ROBOT_ANCHORS },
 };

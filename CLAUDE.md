@@ -137,6 +137,14 @@ Swapping a scene's template keeps its narration, so the cached voice is reused (
 `sunlight`). Illustrations are generic code-drawn objects (`src/illustrations/`): no real vehicles' liveries, logos or
 people. To add a drawing, add it to `src/illustrations/Diagrams.tsx` with its anchor points and to `DIAGRAM_PARTS`.
 
+| `hero3d` | **3D** code-built object on a stage with a moving camera | `object` (`rocket`/`car`/`robot`/`globe`/`orbs`), `title`, `stat`, `callouts` (≤3), `sats` (globe) |
+| `bars3d` | **3D** columns comparing 2–7 values (same data rules as barchart) | `title`, `bars[{label,value,display,tone}]`, `source` |
+| `merge` | **3D** two companies (orbs, volume ∝ value) fusing into one | `left`/`right{label,value,display,tone}`, `combined{label,display}`, `source` |
+
+Prefer the 3D templates (`hero3d`, `bars3d`, `merge`) and 3D backdrops (`visual`: rocket/car/robot/globe on hook,
+chapter, outro and thumbnails): viewers respond to motion and depth, not text on cards. 3D models live in
+`src/three/` (generic objects only: no real vehicles' shapes or logos, no real people). 3D renders at ~5–6 fps here.
+
 Map notes: country names are checked by `check` (aliases like "USA", "UK", "UAE" work; typos get
 suggestions). The map centres itself on the story (US–Asia → Pacific), frames mainlands (France without
 French Guiana), and rings tiny countries (Singapore). Geometry is Natural Earth, bundled; no tiles, no API keys.

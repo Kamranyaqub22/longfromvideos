@@ -399,6 +399,127 @@
       }
     },
     {
+      "type": "merge",
+      "narration": "Put the old spending and the new spending side by side and the total is what the company plans to carry.",
+      "facts": [
+        "f2"
+      ],
+      "props": {
+        "title": "Old plus new spending",
+        "left": {
+          "label": "Last year",
+          "value": 410,
+          "display": "410B"
+        },
+        "right": {
+          "label": "This year",
+          "value": 730,
+          "display": "730B"
+        },
+        "combined": {
+          "label": "Two years combined",
+          "display": "1,140B"
+        },
+        "source": "Test fixture"
+      }
+    },
+    {
+      "type": "diagram",
+      "narration": "The test fleet also includes a car and a robot drawn by code, to check the new drawings.",
+      "facts": [
+        "f6"
+      ],
+      "props": {
+        "title": "Test machines",
+        "illustration": "car",
+        "callouts": [
+          {
+            "part": "battery",
+            "text": "Battery in the floor"
+          },
+          {
+            "part": "motor",
+            "text": "Electric motor"
+          },
+          {
+            "part": "sensors",
+            "text": "Cameras"
+          }
+        ]
+      }
+    },
+    {
+      "type": "bars3d",
+      "narration": "Here is the same spending as three-dimensional columns.",
+      "facts": [
+        "f2"
+      ],
+      "props": {
+        "title": "Spending in 3D",
+        "bars": [
+          {
+            "label": "Last year",
+            "value": 410,
+            "display": "410B"
+          },
+          {
+            "label": "This year",
+            "value": 730,
+            "display": "730B",
+            "tone": "accent"
+          }
+        ],
+        "source": "Test fixture"
+      }
+    },
+    {
+      "type": "diagram",
+      "narration": "And a test robot, labelled part by part.",
+      "facts": [
+        "f6"
+      ],
+      "props": {
+        "illustration": "robot",
+        "callouts": [
+          {
+            "part": "head",
+            "text": "Cameras in the head"
+          },
+          {
+            "part": "hands",
+            "text": "Hands that grip"
+          },
+          {
+            "part": "battery",
+            "text": "Battery in the chest"
+          }
+        ]
+      }
+    },
+    {
+      "type": "hero3d",
+      "narration": "A test robot built in three dimensions.",
+      "facts": [
+        "f6"
+      ],
+      "props": {
+        "object": "robot",
+        "title": "A 3D robot",
+        "callouts": [
+          "Cameras in the head",
+          "Battery in the chest"
+        ]
+      }
+    },
+    {
+      "type": "hero3d",
+      "narration": "And a test car, with no labels at all.",
+      "facts": [],
+      "props": {
+        "object": "car"
+      }
+    },
+    {
       "type": "bullets",
       "chapter": "What to watch",
       "facts": [],

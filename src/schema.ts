@@ -38,7 +38,7 @@ export type Research = z.infer<typeof Research>;
 // ---------------------------------------------------------------- scenes
 
 /** Code-drawn illustrations (generic objects, never real people, logos or real-event footage). */
-export const Illustration = z.enum(["globe", "rocket", "satellite", "datacenter", "heat", "sunlight"]);
+export const Illustration = z.enum(["globe", "rocket", "satellite", "datacenter", "heat", "sunlight", "car", "robot"]);
 export type Illustration = z.infer<typeof Illustration>;
 /** Parts each diagram illustration can label (callout anchors). */
 export const DIAGRAM_PARTS = {
@@ -46,6 +46,8 @@ export const DIAGRAM_PARTS = {
   datacenter: ["building", "power", "cooling"],
   heat: ["chip", "radiator", "space"],
   sunlight: ["sun", "earth", "orbit"],
+  car: ["battery", "motor", "sensors", "factory"],
+  robot: ["head", "hands", "battery", "legs"],
 } as const;
 export type DiagramKind = keyof typeof DIAGRAM_PARTS;
 
@@ -207,7 +209,7 @@ export const DiagramScene = z.object({
   props: z
     .object({
       title: str(50).optional(),
-      illustration: z.enum(["satellite", "datacenter", "heat", "sunlight"]),
+      illustration: z.enum(["satellite", "datacenter", "heat", "sunlight", "car", "robot"]),
       callouts: z.array(z.object({ part: str(20), text: str(44) })).max(4).default([]),
       source: str(80).optional(),
     })
@@ -215,6 +217,45 @@ export const DiagramScene = z.object({
       (p) => p.callouts.every((c) => (DIAGRAM_PARTS[p.illustration] as readonly string[]).includes(c.part)),
       `callout part must belong to the illustration (${Object.entries(DIAGRAM_PARTS).map(([k, v]) => `${k}: ${v.join("/")}`).join("; ")})`,
     ),
+});
+
+const MergePart = z.object({ label: str(20), value: z.number().finite().positive(), display: str(10), tone: Tone.optional() });
+export const MergeScene = z.object({
+  type: z.literal("merge"),
+  ...sceneBase,
+  props: z.object({
+    title: str(50).optional(),
+    /** Circle areas are proportional to `value`; `display` is the text shown (e.g. "$1.8T"). */
+    left: MergePart,
+    right: MergePart,
+    combined: z.object({ label: str(30), display: str(10) }),
+    note: str(90).optional(),
+    source: str(80).optional(),
+  }),
+});
+
+/** A code-built 3D object (generic: no real vehicle's shape or logo) on a stage with a moving camera. */
+export const Hero3DScene = z.object({
+  type: z.literal("hero3d"),
+  ...sceneBase,
+  props: z.object({
+    object: z.enum(["rocket", "car", "robot", "globe", "orbs"]),
+    title: str(50).optional(),
+    stat: z
+      .object({ value: z.number().finite(), prefix: z.string().max(3).optional(), suffix: z.string().max(4).optional(), decimals: z.number().int().min(0).max(2).default(0), label: str(60) })
+      .optional(),
+    callouts: z.array(str(48)).max(3).default([]),
+    /** Globe only: how many satellites to draw (decorative density, capped at 400). */
+    sats: z.number().int().min(0).max(400).optional(),
+    note: str(90).optional(),
+    source: str(80).optional(),
+  }),
+});
+/** Bar chart drawn as 3D columns. Same data rules as `barchart`. */
+export const Bars3DScene = z.object({
+  type: z.literal("bars3d"),
+  ...sceneBase,
+  props: BarChartScene.shape.props,
 });
 
 export const Scene = z.discriminatedUnion("type", [
@@ -233,6 +274,9 @@ export const Scene = z.discriminatedUnion("type", [
   GlobeScene,
   LaunchScene,
   DiagramScene,
+  MergeScene,
+  Hero3DScene,
+  Bars3DScene,
 ]);
 export type Scene = z.infer<typeof Scene>;
 export type SceneType = Scene["type"];
@@ -252,7 +296,7 @@ export type ThumbnailProps = z.infer<typeof ThumbnailProps>;
 
 /** Thumbnail drawings are rendered from a nominal 10-second scene, at the frame where each looks most dramatic. */
 export const THUMB_SCENE_FRAMES = 300;
-export const THUMB_FRAMES: Record<Illustration, number> = { globe: 0, rocket: 150, satellite: 160, datacenter: 160, heat: 200, sunlight: 120 };
+export const THUMB_FRAMES: Record<Illustration, number> = { globe: 0, rocket: 150, satellite: 160, datacenter: 160, heat: 200, sunlight: 120, car: 200, robot: 150 };
 export const thumbnailFrame = (t: ThumbnailProps) => (t.visual ? THUMB_FRAMES[t.visual] : 0);
 
 export const Voice = z.object({

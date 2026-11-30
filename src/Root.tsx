@@ -1,6 +1,7 @@
 import { CalculateMetadataFunction, Composition, staticFile } from "remotion";
 import { Episode, EpisodeProps } from "./Episode";
 import { Thumbnail } from "./Thumbnail";
+import { Test3D } from "./three/Test3D";
 import { FPS, HEIGHT, THUMB_SCENE_FRAMES, WIDTH, type ThumbnailProps, type Timeline } from "./schema";
 
 /** The pipeline passes the timeline as input props; Studio falls back to fetching it by slug. */
@@ -33,5 +34,6 @@ export const Root: React.FC = () => (
     />
     {/* A short composition, not a <Still>: thumbnails with a drawing are rendered at a chosen frame (THUMB_FRAMES). */}
     <Composition id="Thumbnail" component={Thumbnail} width={1280} height={720} fps={FPS} durationInFrames={THUMB_SCENE_FRAMES} defaultProps={thumbDefaults} />
+    <Composition id="Test3D" component={Test3D} width={WIDTH} height={HEIGHT} fps={FPS} durationInFrames={150} defaultProps={{ which: "car" }} />
   </>
 );

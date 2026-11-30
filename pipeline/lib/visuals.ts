@@ -12,8 +12,8 @@ export type VisualKind = "illustration" | "data" | "text";
 /** Hook, chapter and outro count as illustrated only when they carry a `visual` backdrop. */
 export function visualKind(s: Scene): VisualKind {
   switch (s.type) {
-    case "globe": case "launch": case "diagram": case "map": return "illustration";
-    case "barchart": case "linechart": case "drop": case "bignumber": case "timeline": return "data";
+    case "globe": case "launch": case "diagram": case "map": case "hero3d": return "illustration";
+    case "barchart": case "linechart": case "merge": case "bars3d": case "drop": case "bignumber": case "timeline": return "data";
     case "hook": case "chapter": case "outro": return s.props.visual ? "illustration" : "text";
     case "headline": case "quote": case "bullets": return "text";
   }
@@ -26,6 +26,8 @@ export const VISUAL_CUES: { re: RegExp; suggest: string }[] = [
   { re: /\b(solar (panels?|power|array)|sunlight|the sun)\b/i, suggest: 'diagram "sunlight" or "satellite"' },
   { re: /\b(heat|cool(ing)?|radiators?|vacuum)\b/i, suggest: 'diagram "heat"' },
   { re: /\b(data cent(er|re)s?|servers?|racks?|electricity|power grid|grids?)\b/i, suggest: 'diagram "datacenter"' },
+  { re: /\b(cars?|vehicles?|electric vehicles?|EVs?|deliveries|robotaxis?|self-driving|autopilot|batter(y|ies))\b/i, suggest: 'diagram "car"' },
+  { re: /\b(robots?|humanoids?|optimus|robotics)\b/i, suggest: 'diagram "robot"' },
   { re: /\b(countr(y|ies)|exports?|imports?|trade routes?|shipping|border)\b/i, suggest: "map" },
 ];
 

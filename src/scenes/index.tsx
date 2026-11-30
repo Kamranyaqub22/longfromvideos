@@ -14,6 +14,9 @@ import { TimelineScene } from "./TimelineScene";
 import { GlobeScene } from "./GlobeScene";
 import { LaunchScene } from "./LaunchScene";
 import { DiagramScene } from "./DiagramScene";
+import { Merge } from "./Merge";
+import { Hero3DScene } from "./Hero3DScene";
+import { Bars3D } from "./Bars3D";
 
 /** Exhaustive switch: adding a scene type to the schema without a renderer is a type error. */
 export const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
@@ -33,6 +36,9 @@ export const SceneView: React.FC<{ scene: Scene }> = ({ scene }) => {
     case "globe": return <GlobeScene scene={scene} />;
     case "launch": return <LaunchScene scene={scene} />;
     case "diagram": return <DiagramScene scene={scene} />;
+    case "merge": return <Merge scene={scene} />;
+    case "hero3d": return <Hero3DScene scene={scene} />;
+    case "bars3d": return <Bars3D scene={scene} />;
     default: {
       const never: never = scene;
       throw new Error(`Unknown scene type: ${JSON.stringify(never)}`);

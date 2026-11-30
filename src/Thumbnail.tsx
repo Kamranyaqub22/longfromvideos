@@ -1,10 +1,9 @@
 import { AbsoluteFill } from "remotion";
+import { Hero3D } from "./three/Hero";
 import { THUMB_SCENE_FRAMES, type Illustration, type ThumbnailProps } from "./schema";
 import { Background } from "./components/Background";
 import { SceneDurationProvider } from "./components/SceneContext";
 import { DIAGRAM_ART, ART_H, ART_W } from "./illustrations/Diagrams";
-import { Globe } from "./illustrations/Globe";
-import { RocketArt } from "./illustrations/Rocket";
 import { Stars } from "./illustrations/common";
 import { C, display, toneColor } from "./theme";
 
@@ -19,28 +18,10 @@ export const Thumbnail: React.FC<ThumbnailProps> = (p) => (
 /** The drawing; the pipeline renders this composition at the frame in THUMB_FRAMES for each drawing. */
 const ThumbArt: React.FC<{ visual: Illustration }> = ({ visual }) => {
   let art: React.ReactNode;
-  if (visual === "globe") {
-    art = (
-      <svg viewBox="0 0 1280 720" width="100%" height="100%">
-        <defs>
-          <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-            <stop offset="55%" stopColor={C.accent} stopOpacity={0.35} />
-            <stop offset="100%" stopColor={C.accent} stopOpacity={0} />
-          </radialGradient>
-        </defs>
-        <Stars w={1280} h={720} n={120} />
-        <circle cx={890} cy={380} r={470} fill="url(#halo)" />
-        <Globe cx={890} cy={380} r={300} dots={1800} dotR={3.2} />
-      </svg>
-    );
-  } else if (visual === "rocket") {
-    art = (
-      <svg viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-        <g transform="translate(1400 380) scale(1.7) translate(-1400 -560)">
-          <RocketArt x={1400} />
-        </g>
-      </svg>
-    );
+  if (visual === "rocket" || visual === "car" || visual === "robot" || visual === "globe") {
+    // 3D models, frozen at a dramatic moment of their animation.
+    const at = { rocket: 0.45, car: 0.55, robot: 0.5, globe: 0.7 }[visual];
+    art = <Hero3D object={visual} shift={0.9} t={at} sats={visual === "globe" ? 300 : undefined} />;
   } else {
     const { Art } = DIAGRAM_ART[visual];
     const k = 1.05;

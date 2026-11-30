@@ -1,0 +1,1631 @@
+{
+  "topic": "The reported Tesla–SpaceX all-stock merger talks: what is known, why Musk wants it, the numbers behind both companies, the shareholder-vote hurdle, precedents, and what to watch",
+  "researchedAt": "2026-11-30",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "SpaceX went public on Nasdaq under the ticker SPCX: it priced its IPO at $135 a share on June 11, 2026, and began trading on June 12, 2026 (Nasdaq Global Select Market, with a second listing on Nasdaq Texas).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/06/12/spacex-ipo-trading-first-day-live-updates-elon-musk/",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/06/12/spacex-ipo-spcx-live-updates.html",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/business/business-news/spacex-ipo-trading-price-rcna349225",
+          "date": "2026-06-11"
+        }
+      ],
+      "notes": "Reuters (2026-05-15) reported the Nasdaq choice and June 11 pricing target: https://www.reuters.com/world/spacex-accelerates-ipo-timeline-targets-june-11-pricing-nasdaq-2026-05-15/ . Offering was 555.6 million shares (555,555,555)."
+    },
+    {
+      "id": "f2",
+      "claim": "The IPO valued SpaceX at about $1.77 trillion and raised $75 billion in the base deal, the largest IPO on record; with the over-allotment option the total was about $86 billion.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/06/12/spacex-ipo-trading-first-day-live-updates-elon-musk/",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/06/11/spacex-ipo-wall-street-analysts-stock-elon-musk/",
+          "date": "2026-06-11"
+        },
+        {
+          "outlet": "BBC",
+          "url": "https://www.bbc.com/news/articles/cgrk21wnvy9o",
+          "date": "2026-06-15"
+        }
+      ],
+      "notes": "Fortune: $75B base, $86.25B if 83.3M-share option exercised; BBC reported ~$86B raised. Pre-IPO Reuters reporting targeted ~$1.75T; say 'about $1.75-1.8 trillion' if in doubt. BBC link not fetched directly (cited via Wikipedia)."
+    },
+    {
+      "id": "f3",
+      "claim": "On its first trading day (June 12, 2026) SpaceX opened around $150 and closed at about $161, up roughly 19%, giving it a market value of about $2.1 trillion.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/06/12/spacex-ipo-trading-first-day-live-updates-elon-musk/",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/06/12/spacex-ipo-spcx-live-updates.html",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "Wall Street Journal",
+          "url": "https://www.wsj.com/livecoverage/spacex-ipo-stock-market-06-12-2026/card/spacex-is-already-the-sixth-most-valuable-public-company-passing-tesla-fgyp6UZXEYkTz2PJU9qM",
+          "date": "2026-06-12"
+        }
+      ],
+      "notes": "Close reported as $161.11 (Fortune) vs $160.95 (other summaries). Use 'about $161' / '+19%'. WSJ: sixth most valuable US-listed company, passing Tesla."
+    },
+    {
+      "id": "f4",
+      "claim": "SpaceX acquired Musk's AI company xAI in an all-stock deal announced February 2, 2026, valuing SpaceX at $1 trillion and xAI at $250 billion ($1.25 trillion combined).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Reuters (via KSL)",
+          "url": "https://www.ksl.com/article/51442147/spacex-acquires-xai-in-record-setting-deal-as-musk-looks-to-unify-ai-and-space-ambitions",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Bloomberg (via Bloomberg Law)",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/02/02/elon-musk-spacex-acquires-xai-data-centers-space-merger/",
+          "date": "2026-02-02"
+        }
+      ],
+      "notes": "Reuters: per-company split from 'a person familiar'; xAI holders got 0.1433 SpaceX shares per xAI share; per LSEG it beat Vodafone-Mannesmann ($203B, 2000) as largest M&A deal. Musk memo framed it around space-based data centers. Wikipedia's '$125B xAI' figure is an error."
+    },
+    {
+      "id": "f5",
+      "claim": "On May 6, 2026 Musk posted on X that xAI would be dissolved as a separate company and continue as 'SpaceXAI', the AI products of SpaceX.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "China Daily HK",
+          "url": "https://www.chinadailyhk.com/article/633142",
+          "date": "2026-05-07"
+        }
+      ],
+      "notes": "Widely repeated by secondary/aggregator sites; wording varies ('dissolved' vs 'spun off'). Find a Reuters/Bloomberg version before narrating; low priority for the script."
+    },
+    {
+      "id": "f6",
+      "claim": "Merger talk is not new: on January 30, 2026 Bloomberg reported SpaceX was considering a merger with Tesla, and Tesla shares jumped nearly 5% that day.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Reuters (via Spokesman-Review)",
+          "url": "https://www.spokesman.com/stories/2026/jan/30/tesla-climbs-as-spacex-merger-talks-fuel-musk-empi/",
+          "date": "2026-01-30"
+        },
+        {
+          "outlet": "Times LIVE (Reuters)",
+          "url": "https://www.timeslive.co.za/news/world/2026-01-30-tesla-jumps-as-spacex-merger-talks-fuel-musk-empire-consolidation-hopes/",
+          "date": "2026-01-30"
+        }
+      ],
+      "notes": "Reuters relays Bloomberg's scoop (two outlets: Bloomberg report + Reuters' own market story). Same week Tesla said it would invest $2B in xAI."
+    },
+    {
+      "id": "f7",
+      "claim": "On SpaceX's third-quarter earnings call on October 20, 2026, Musk disclosed that both SpaceX and Tesla had formed special committees of independent directors to explore a merger, said he thought it would be a good idea, and said he could not take part because he is 'a conflicted party'.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bloomberg (via Bloomberg Law)",
+          "url": "https://news.bloomberglaw.com/ip-law/musk-says-spacex-tesla-have-formed-committees-to-explore-merger",
+          "date": "2026-10-20"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html",
+          "date": "2026-10-23"
+        },
+        {
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2026/10/20/spacex-tesla-merger-talks",
+          "date": "2026-10-20"
+        }
+      ],
+      "notes": "Quotes: 'Do I think it would be a good idea? Yes.' (CNBC); 'I do think there's a lot of merit to combining the companies' and 'There's a lot to be gained from cooperating on developing superintelligence software' (Bloomberg; latter also CNBC 10/21); 'because I'm a conflicted party, I can't actually be in the discussions of the special committees'. Called commenting 'tap dancing through a minefield' (CNBC). Axios page not fetched (403); headline only."
+    },
+    {
+      "id": "f8",
+      "claim": "Musk said a deal would need 'a 50% vote of all shares — not just those who vote — but of all shareholders,' calling that 'quite a high hurdle'.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html",
+          "date": "2026-10-23"
+        },
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/10/20/tesla-and-spacex-take-first-step-towards-merger-would-dilute-all-shareholders/",
+          "date": "2026-10-20"
+        }
+      ],
+      "notes": "This means abstentions and unvoted shares count as 'no'. 24/7 Wall St computed ~1.98 billion 'yes' votes needed (their math, not Musk's). Musk's own ~20% Tesla stake is not reported to be excluded from the count (Electrek 11/24). Approval would be at a separate special Tesla meeting, not the Dec 3 AGM."
+    },
+    {
+      "id": "f9",
+      "claim": "Musk controls more than 80% of SpaceX's voting power but only about 20% of Tesla's.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html",
+          "date": "2026-10-23"
+        },
+        {
+          "outlet": "Electrek (citing SpaceX S-1)",
+          "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+          "date": "2026-11-12"
+        }
+      ],
+      "notes": "Exact figures vary: SpaceX voting 'nearly 80%' (CNBC), '>80%' (WSJ), ~84% (Electrek 11/24), ~85% per S-1 (Electrek 11/12). SpaceX has 10-to-1 supervoting shares and is a Nasdaq 'controlled company'. Tesla stake: 19.8% per latest proxy (CNBC), ~20% (WSJ), ~22% (Electrek 10/20). Safe narration: 'more than 80%' and 'about a fifth'."
+    },
+    {
+      "id": "f10",
+      "claim": "SpaceX's quarterly filing (10-Q, around October 22, 2026) says any combination with Tesla would be subject to further approval by its special committee, its board of directors and 'our controlling shareholder' — Musk — and that no determination had been made.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "SpaceX Form 10-Q (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
+          "date": "2026-10-22"
+        },
+        {
+          "outlet": "Proactive (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-merger-talks-advance-152100432.html",
+          "date": "2026-11-13"
+        }
+      ],
+      "notes": "Our fetch of the 10-Q only showed the forward-looking line 'the evaluation of a potential combination with Tesla, Inc., including whether and when any discussions will continue'; the 'controlling shareholder' wording is quoted by Proactive and Decrypt. Read the full 10-Q before quoting on screen. Tesla's Q3 filing reportedly says a committee of disinterested directors was formed and there is 'no assurance that a transaction would proceed' (Proactive only)."
+    },
+    {
+      "id": "f11",
+      "claim": "Tesla's special committee is Robyn Denholm (chair), Kathleen Wilson-Thompson and Jack Hartung; SpaceX's is Roelof Botha (ex-Sequoia) and Randy Glein (DFJ Growth).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Financial Times (via Electrek)",
+          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+          "date": "2026-11-24"
+        },
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "Governance angle: Denholm and Wilson-Thompson were the two-person committee that designed Musk's 2025 CEO pay package (Electrek/FT). Ira Ehrenpreis chairs Tesla's comp/governance committees and has sat on SpaceX's board since February 2026, but is not on the special committee (FT via Electrek). Bloomberg (10/27) headline: 'SpaceX and Tesla Turn to Boards Cozy With Musk to Mull a Merger' (paywalled)."
+    },
+    {
+      "id": "f12",
+      "claim": "Evercore advises Tesla's special committee; Goldman Sachs and Morgan Stanley advise SpaceX's.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Financial Times (via Electrek)",
+          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+          "date": "2026-11-24"
+        },
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "Goldman and Morgan Stanley also led SpaceX's June IPO (Electrek)."
+    },
+    {
+      "id": "f13",
+      "claim": "According to the Financial Times, Texas governance rules keep Musk out of the negotiations, but both committees can consult senior executives, who report to him.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Financial Times (via Electrek)",
+          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+          "date": "2026-11-24"
+        }
+      ],
+      "notes": "Attribute to the FT."
+    },
+    {
+      "id": "f14",
+      "claim": "Bloomberg reported on November 12, 2026 that a deal could be announced as soon as December, with early 2027 also possible, and that ring-fencing Tesla's China business was a major obstacle.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Bloomberg (via Electrek)",
+          "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+          "date": "2026-11-12"
+        },
+        {
+          "outlet": "Proactive (via Yahoo Finance), relaying Bloomberg",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-merger-talks-advance-152100432.html",
+          "date": "2026-11-13"
+        }
+      ],
+      "notes": "Both are relays of one Bloomberg report. JPMorgan analyst quoted: SpaceX's defense work and Tesla's China footprint are 'key dynamics that are at odds with each other'."
+    },
+    {
+      "id": "f15",
+      "claim": "The talks are aiming for an agreement by the end of 2026 or shortly after: the FT reported a year-end deadline (Nov 24) and the Wall Street Journal reported (Nov 29) that a deal could be agreed by year-end or shortly after.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Financial Times (via Electrek)",
+          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+          "date": "2026-11-24"
+        },
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "No terms announced, nothing signed. FT also said people familiar did not think an agreement was close. Most relays date the WSJ story Sunday Nov 29, 2026. WSJ: some participants had hoped to agree terms before Tesla's Dec 3 annual meeting."
+    },
+    {
+      "id": "f16",
+      "claim": "The Wall Street Journal valued SpaceX at roughly $1.8 trillion and Tesla at roughly $1.6 trillion, about $3.4 trillion combined — which would make it the largest merger ever.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "These are market values and move daily. Other figures: ~$3.5T combined (FT via Electrek; CNBC 10/21); SpaceX >$1.9T and Tesla ~$1.5T (Bloomberg 11/12); SpaceX ~$2T, Tesla ~$1.5T (CNBC 10/23). On screen use 'about $3.4-3.5 trillion' with WSJ attribution and date. 'Largest merger ever' is consistent across WSJ, Bloomberg, FT, CNBC."
+    },
+    {
+      "id": "f17",
+      "claim": "Per the WSJ, investors and advisers believe Tesla shareholders would need a premium of about 20% or more; the exchange ratio (SpaceX shares per Tesla share) is the key open term.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        },
+        {
+          "outlet": "Benzinga (relaying WSJ)",
+          "url": "https://www.benzinga.com/markets/tech/26/11/63691673/spacex-tesla-merger-20-percent-premium-shay-boloor-tesla-stock",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "Attribute to the WSJ. Structure points to SpaceX as acquirer, issuing new shares to Tesla holders (Bloomberg, CNBC). Secondary calc (not WSJ): at Friday Nov 27 closes, a 20% premium is about 3.6 SpaceX shares per Tesla share — our own arithmetic if used; double-check prices. Other analyst benchmarks: Bloomberg noted a $2T Tesla value would be ~33% premium; HSBC's Michael Tyndall modelled 33%; CLSA's Christopher Richter estimated ~35% assuming 4 SpaceX shares per Tesla share and called it 'almost inevitable' (TipRanks/Stocktwits only)."
+    },
+    {
+      "id": "f18",
+      "claim": "Musk's 2025 Tesla pay award has change-in-control terms under which operational milestones fall away and earned shares can vest on market value alone — so a merger could unlock it.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+          "date": "2026-11-24"
+        },
+        {
+          "outlet": "Yahoo Finance (TIKR analysis)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-won-t-stock-awards-150601233.html",
+          "date": "2026-11-20"
+        }
+      ],
+      "notes": "Needs confirmation from Tesla's proxy (DEF 14A for the 2025 award) before stating as fact; otherwise attribute. Tesla filings describe the 2025 package as 423.7 million shares of performance-based restricted stock (per Stocktwits summary). Electrek also says 286M restricted shares from the 2018 package would accelerate — unconfirmed."
+    },
+    {
+      "id": "f19",
+      "claim": "At the New York Times DealBook Summit on November 18, 2026, Musk said the companies would 'probably' be better together, and that 'I should not receive those stock option awards simply for merging with SpaceX.'",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance (TIKR analysis)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/musk-won-t-stock-awards-150601233.html",
+          "date": "2026-11-20"
+        },
+        {
+          "outlet": "Benzinga (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-spacex-tesla-143007086.html",
+          "date": "2026-11-20"
+        }
+      ],
+      "notes": "Public on-stage remarks reported by several secondary outlets (Benzinga, 24/7 Wall St, Stocktwits); no major-outlet copy fetched. Fuller quote: 'You don't need them to be together, but would they be better together? I mean, probably, yes.' and 'There are so many areas of convergence that didn't exist in years before...'. He also said Tesla shareholders could vote it down. Confirm wording against the NYT DealBook video before quoting on screen; it is 'a statement, not a deal term'."
+    },
+    {
+      "id": "f20",
+      "claim": "Regulators beyond the US are expected to scrutinize the deal, notably China and the European Union; the FT also cited the UK, and the WSJ cited state attorneys general.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Financial Times (via Electrek)",
+          "url": "https://electrek.co/2026/11/24/tesla-spacex-merger-year-end-deadline-new-congress/",
+          "date": "2026-11-24"
+        },
+        {
+          "outlet": "Wall Street Journal (via Benzinga/relays)",
+          "url": "https://www.benzinga.com/markets/tech/26/11/63694184/what-is-going-on-with-tesla-stock-on-monday",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html",
+          "date": "2026-10-23"
+        }
+      ],
+      "notes": "Core tension: SpaceX does significant US military/government work (rockets, Starlink) while Tesla depends on China (FT: Giga Shanghai builds more than half of Tesla's cars; CNBC: China was 22% of Tesla's 2025 revenue — check Tesla 10-K). Columbia's Eric Talley (CNBC) expects China's national-security regulator to take interest. US antitrust review would be DOJ/FTC. CFIUS: no outlet we found named CFIUS specifically — do not claim it. Texas's incoming attorney general told Bloomberg the merger 'warrants tremendous scrutiny' (Bloomberg via Electrek only)."
+    },
+    {
+      "id": "f21",
+      "claim": "The rationale Musk and bulls give is AI convergence: 'superintelligence' software, compute in space (the stated reason for the xAI deal), robotics, and the companies' existing chip joint venture, Terafab.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/21/futures-orbit-around-spacex-as-tesla-merger-talk-cheers-investors.html",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "Bloomberg (via Bloomberg Law)",
+          "url": "https://news.bloomberglaw.com/ip-law/musk-says-spacex-tesla-have-formed-committees-to-explore-merger",
+          "date": "2026-10-20"
+        },
+        {
+          "outlet": "Proactive (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-merger-talks-advance-152100432.html",
+          "date": "2026-11-13"
+        }
+      ],
+      "notes": "Terafab targets one terawatt/year of compute (CNBC). Musk on call: 'we are pretty much in the superintelligence singularity' (Electrek 10/20). Bull: Deepwater's Gene Munster called it a 'slam dunk' if approved (CNBC). Capital-needs caveat: MoffettNathanson's Julie Zhu flagged 'enormous calls on capital' (CNBC). Tesla bear context: auto revenue declining, Optimus not in volume production (CNBC 10/23)."
+    },
+    {
+      "id": "f22",
+      "claim": "Critics say the deal is more about Musk's control than business logic: William Blair said it is hard to find a gain only a formal combination could deliver.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html",
+          "date": "2026-10-23"
+        }
+      ],
+      "notes": "Related governance criticisms: committees chosen from boards seen as close to Musk (Bloomberg 10/27 headline); Electrek argues it would dilute all shareholders except Musk; critics cite Tesla's 2016 SolarCity deal as precedent (SolarCity: Tesla S-4 filings 2016 on SEC). A REX Financial estimate that Musk would hold ~57% of combined votes appears only in Decrypt (crypto outlet) — do not use without a better source."
+    },
+    {
+      "id": "f23",
+      "claim": "Markets were mixed after Musk's October 20 comments: SpaceX shares jumped initially, then on October 22 SpaceX fell 9% (below its June first-trade price) and Tesla fell 3%.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/23/spacex-tesla-merger-chatter-takes-center-stage-after-earnings.html",
+          "date": "2026-10-23"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/10/21/futures-orbit-around-spacex-as-tesla-merger-talk-cheers-investors.html",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "CNN headline 10/20: 'SpaceX stock surges after Musk says a merger with Tesla would be a good idea' (page not readable). An 8% after-hours jump appears only on a weak site. Tesla was down 17% YTD as of Oct 22 (CNBC). SPCX ~$133.59 on Nov 27 (~1% below $135 IPO price) only from aggregators — do not use without checking a quote source."
+    },
+    {
+      "id": "f24",
+      "claim": "Tesla closed at $400.00 on Friday, November 27, 2026 and rose about 2% in premarket trading on Monday, November 30 after the WSJ report.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/11/63694184/what-is-going-on-with-tesla-stock-on-monday",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "Benzinga Pro: ~$409.88 premarket, +2.47%. Some relays say Friday's close was up 5.22%; one search result gave $426.60 for Nov 27 but that appears to be a 2025 price. Check the regular-session close on Nov 30 from a primary quote source before using."
+    },
+    {
+      "id": "f25",
+      "claim": "Tesla's annual shareholder meeting is on December 3, 2026, where Musk, chair Robyn Denholm (who leads the special committee) and JB Straubel are up for re-election; a merger vote itself would require a separate special meeting.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/11/12/spacex-tesla-merger-announcement-december-report/",
+          "date": "2026-11-12"
+        },
+        {
+          "outlet": "Wall Street Journal (via Seeking Alpha/TradingView)",
+          "url": "https://www.tradingview.com/news/seekingalpha:08f0a5c24094b:0-spacex-tesla-mega-merger-could-be-sealed-before-2026-ends-wsj/",
+          "date": "2026-11-29"
+        }
+      ],
+      "notes": "WSJ refers to 'Thursday' annual meeting = Dec 3. Separate special meeting for the merger: Electrek 11/24. Dates to watch: Dec 3 AGM; any announcement by Dec 31 (FT/WSJ target); Jan 3, 2027 new Congress sworn in (Electrek notes Democrats promised to probe Musk's companies; Sen. Ruben Gallego posted 'See you in January'); Bloomberg Government (10/22): push to announce by H1 2027 so it closes during Trump's administration."
+    },
+    {
+      "id": "f101",
+      "claim": "Tesla's Q3 2026 total revenue was about $28.05 billion, roughly flat versus $28.1 billion in Q3 2025.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "electrive",
+          "url": "https://electrive.com/2026/10/22/tesla-q3-results-full-order-books-but-declining-figures",
+          "date": "2026-10-22"
+        }
+      ],
+      "notes": "Q3 2025 revenue of $28.1B per Reuters coverage at the time (finance.yahoo.com/news/tesla-profit-falls-short-despite-213012315.html). electrive gives 'about $28 billion'."
+    },
+    {
+      "id": "f102",
+      "claim": "Tesla's Q3 2026 GAAP net income was $787 million ($0.22 per share), down 43% from a year earlier.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "electrive",
+          "url": "https://electrive.com/2026/10/22/tesla-q3-results-full-order-books-but-declining-figures",
+          "date": "2026-10-22"
+        }
+      ]
+    },
+    {
+      "id": "f103",
+      "claim": "Tesla's Q3 2026 operating margin was 2.6%, down from 5.8% in Q3 2025 (Q2 2026: 1.4%); operating income fell 56% to $718 million.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "electrive",
+          "url": "https://electrive.com/2026/10/22/tesla-q3-results-full-order-books-but-declining-figures",
+          "date": "2026-10-22"
+        }
+      ],
+      "notes": "electrive confirms 2.6% and 1.4%; the $718M figure and the 5.8% prior-year margin are from Electrek (5.8% for Q3 2025 also reported by WardsAuto in Oct 2025: wardsauto.com/news/tesla-reports-record-high-q3-deliveries-operating-profit-falls/803628). Driver: R&D up 69% to $2.76B (Electrek)."
+    },
+    {
+      "id": "f104",
+      "claim": "Tesla delivered 486,532 vehicles in Q3 2026 (produced 464,391), down about 2% from a year earlier.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Tesla, Form 8-K Exhibit 99.1 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm"
+        },
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Electrek gives -2.1% YoY (Q3 2025 was a record quarter boosted by the expiring US EV tax credit). [Tesla, Form 8-K Exhibit 99.1 (SEC) dated 2026-10]"
+    },
+    {
+      "id": "f105",
+      "claim": "Tesla's annual deliveries: about 500,000 in 2020, 936,000 in 2021, 1,313,851 in 2022, 1,808,581 in 2023, 1,789,226 in 2024 and 1,636,129 in 2025.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Tesla IR (Q4 2025 production & deliveries release)",
+          "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+          "date": "2026-01-02"
+        },
+        {
+          "outlet": "TechCrunch (2020)",
+          "url": "https://techcrunch.com/2021/01/02/tesla-delivers-nearly-500000-vehicles-in-2020/amp/",
+          "date": "2021-01-02"
+        },
+        {
+          "outlet": "Carscoops (2021)",
+          "url": "https://www.carscoops.com/2022/01/tesla-delivered-over-936000-vehicles-in-2021-up-nearly-90-percent-from-2020/"
+        },
+        {
+          "outlet": "The National (2022)",
+          "url": "https://www.thenationalnews.com/business/technology/2023/01/03/teslas-annual-deliveries-surge-40-in-2022-to-cross-a-million-for-the-first-time",
+          "date": "2023-01-03"
+        },
+        {
+          "outlet": "Assembly Magazine (2023)",
+          "url": "https://assemblymag.com/articles/98245-tesla-reported-a-total-of-18-million-deliveries-in-2023"
+        },
+        {
+          "outlet": "CBT News (2025, second annual decline)",
+          "url": "https://www.cbtnews.com/tesla-posts-second-consecutive-annual-delivery-decline-in-2025/"
+        }
+      ],
+      "notes": "Chart series. 2020: press release 499,550, later revised to 499,647; 2021: press release 936,172, 10-K 936,222. Use rounded values (0.50M, 0.94M) on screen. 2025 was the second straight annual decline (-8.6%). [Carscoops (2021) dated 2022-01] [Assembly Magazine (2023) dated 2024-01] [CBT News (2025, second annual decline) dated 2026-01]"
+    },
+    {
+      "id": "f106",
+      "claim": "Tesla's annual revenue: $31.5B (2020), $53.8B (2021), $81.5B (2022), $96.8B (2023), $97.7B (2024), $94.8B (2025) — 2025 was its first-ever annual revenue decline.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/1/29/elon-musks-tesla-reports-first-ever-annual-decline-in-revenue",
+          "date": "2026-01-29"
+        },
+        {
+          "outlet": "The Register",
+          "url": "https://www.theregister.com/2026/01/29/tesla_revenue_drop/",
+          "date": "2026-01-29"
+        },
+        {
+          "outlet": "Yahoo Finance (financials table, from 10-K)",
+          "url": "https://au.finance.yahoo.com/quote/TSLA/financials"
+        },
+        {
+          "outlet": "StockAnalysis (SEC filings)",
+          "url": "https://www.stockanalysis.com/stocks/tsla/revenue/"
+        }
+      ],
+      "notes": "Chart series. Exact (millions): 31,536; 53,823; 81,462; 96,773; 97,690; 94,745. 2020–2023 figures are from 10-K data via financial data sites; cross-check against Tesla 10-Ks before final render if desired. [Yahoo Finance (financials table, from 10-K) dated 2026] [StockAnalysis (SEC filings) dated 2026]"
+    },
+    {
+      "id": "f107",
+      "claim": "Tesla's 2025 net income was $3.8 billion, down from $7.1 billion in 2024.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/1/29/elon-musks-tesla-reports-first-ever-annual-decline-in-revenue",
+          "date": "2026-01-29"
+        },
+        {
+          "outlet": "The Register",
+          "url": "https://www.theregister.com/2026/01/29/tesla_revenue_drop/",
+          "date": "2026-01-29"
+        }
+      ],
+      "notes": "Figures as summarised from search; Al Jazeera wording: profit for the year $3.8bn vs $7.1bn."
+    },
+    {
+      "id": "f108",
+      "claim": "Tesla's energy storage deployments were 46.7 GWh in 2025, up from 31.4 GWh in 2024; Q3 2026 deployments were 13.7 GWh.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Tesla IR (Q4 2025 release)",
+          "url": "https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments",
+          "date": "2026-01-02"
+        },
+        {
+          "outlet": "Tesla, Form 8-K Exhibit 99.1 (SEC)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026064366/exhibit991111111.htm"
+        },
+        {
+          "outlet": "Electrek",
+          "url": "https://electrek.co/2026/10/21/tesla-tsla-q3-2026-financial-results/",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Annual figures from search summary of Tesla release; Q3 2026 storage revenue fell 16% to $2.88B (Electrek). [Tesla, Form 8-K Exhibit 99.1 (SEC) dated 2026-10]"
+    },
+    {
+      "id": "f109",
+      "claim": "Tesla's market value was roughly $1.6 trillion in late November 2026.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "WSJ report as summarised by Particle / N Globe News",
+          "url": "https://nglobenews.com/en/article/us-spacex-tesla-near-all-stock-merger-2026-11-30",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "TIKR (share count x Nov 12 close)",
+          "url": "https://www.tikr.com/blog/tesla-spacex-merger-talks-progress-gary-black-sees-little-windfall-for-tesla-holders"
+        }
+      ],
+      "notes": "Secondary/aggregator sources only; confirm with a live quote on the day of scripting. Attribute ('around $1.6 trillion, per the Journal's reporting'). [TIKR (Nov 12 close $397.45 x 3,952,757,946 shares = ~$1.571T) dated 2026-11] [source: TIKR (Nov 12 close $397.45 x 3,952,757,946 shares = ~$1.571T)]"
+    },
+    {
+      "id": "f110",
+      "claim": "Elon Musk beneficially owns about 19.9% of Tesla (699,580,882 shares) per a 2026 Schedule 13G/A.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "SEC Schedule 13G/A (Tesla)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000110465926075203/primary_doc.xml"
+        },
+        {
+          "outlet": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/08/08/elon-musk-owns-20-of-tesla-a-stake-worth-roughly-2/",
+          "date": "2026-08-08"
+        },
+        {
+          "outlet": "The Edge Malaysia (proxy coverage)",
+          "url": "https://theedgemalaysia.com/node/822384",
+          "date": "2026-10-20"
+        }
+      ],
+      "notes": "Includes ~286M restricted shares from the 2025 award subject to a voting agreement. Older 2025 articles say ~13% (before the June 2026 exercise of 2018 options). Say 'about 20 percent'. [SEC Schedule 13G/A (Tesla) dated 2026]"
+    },
+    {
+      "id": "f111",
+      "claim": "Tesla shareholders approved a pay package for Musk potentially worth up to about $1 trillion on November 6, 2025, with over 75% of votes in favor.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/tech/elon-musk/tesla-elon-musk-shareholder-meeting-1-trillion-dollar-pay-package-rcna242223",
+          "date": "2025-11-06"
+        },
+        {
+          "outlet": "Axios",
+          "url": "https://www.axios.com/2025/11/06/elon-musk-pay-package-tesla-annual-meeting",
+          "date": "2025-11-06"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/amp/news/elon-musk-pay-package-trillion-dollar-vote-tesla-shareholders",
+          "date": "2025-11-06"
+        }
+      ]
+    },
+    {
+      "id": "f112",
+      "claim": "The 2025 award has 12 tranches tied to market-cap goals from $2 trillion up to $8.5 trillion and operational goals including 20 million vehicles delivered, 10 million FSD subscriptions, 1 million Optimus robots and 1 million robotaxis in operation.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2025/11/06/tesla-shareholders-approve-elon-musks-1t-pay-package",
+          "date": "2025-11-06"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/tech/elon-musk/tesla-elon-musk-shareholder-meeting-1-trillion-dollar-pay-package-rcna242223",
+          "date": "2025-11-06"
+        }
+      ],
+      "notes": "Full vesting would add ~12% to Musk's stake (to ~25%). ISS and Glass Lewis recommended against."
+    },
+    {
+      "id": "f113",
+      "claim": "Tesla's Robotaxi service is live without safety monitors in eight cities as of November 2026 (San Antonio became the eighth on November 9, 2026), and its two-seat Cybercab began public rides in Austin and then Dallas.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Tech Insider",
+          "url": "https://tech-insider.org/tesla-robotaxi-san-antonio-launch-eighth-city-2026/"
+        },
+        {
+          "outlet": "Teslarati",
+          "url": "https://teslarati.com/tesla-cybercab-without-steering-wheel-pedals-expands-public-rides-dallas"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/10/22/tesla-is-prepping-a-cybercab-onslaught/",
+          "date": "2026-10-22"
+        }
+      ],
+      "notes": "City count from fan/trade sites only; TechCrunch covers the Cybercab ramp. Fleet sizes are company claims. Electrek: ~2M cumulative unsupervised robotaxi miles by end of Q3; unsupervised FSD for customers pushed to Q2 2027. Keep narration general ('a handful of cities, mostly in Texas'). [Tech Insider dated 2026-11] [Teslarati dated 2026-11]"
+    },
+    {
+      "id": "f114",
+      "claim": "Tesla has started early Optimus humanoid robot production in Fremont, but says the first external customers won't receive robots until around the end of 2027.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "electrive",
+          "url": "https://electrive.com/2026/10/22/tesla-q3-results-full-order-books-but-declining-figures",
+          "date": "2026-10-22"
+        },
+        {
+          "outlet": "Nasdaq",
+          "url": "https://www.nasdaq.com/articles/tesla-optimus-humanoid-robot-key-takeaways-q3-earnings-call"
+        }
+      ],
+      "notes": "In Jan 2026 Musk acknowledged no Optimus robots were doing useful work in Tesla factories (Electrek, 2026-01-28). [Nasdaq dated 2026-10]"
+    },
+    {
+      "id": "f115",
+      "claim": "Tesla agreed in January 2026 to invest $2 billion in xAI; after SpaceX absorbed xAI, that stake became SpaceX shares — under 1% of SpaceX (18,990,195 Class A shares as of May 1, 2026).",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance (citing SpaceX S-1)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-2-billion-xai-bet-150014749.html",
+          "date": "2026-05-21"
+        },
+        {
+          "outlet": "Al Jazeera ($2B xAI investment announced with Q4 results)",
+          "url": "https://www.aljazeera.com/economy/2026/1/29/elon-musks-tesla-reports-first-ever-annual-decline-in-revenue",
+          "date": "2026-01-29"
+        }
+      ],
+      "notes": "The $2B investment itself is verified (2 outlets); the share count/conversion detail is single-source. Electrek reports a $142M unrealized loss on Tesla's SpaceX holding in Q3 2026."
+    },
+    {
+      "id": "f116",
+      "claim": "SpaceX acquired xAI on February 2, 2026, in a deal valuing SpaceX at $1 trillion and xAI at about $250 billion — $1.25 trillion combined, a record for an M&A deal.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "url": "https://axios.com/2026/02/02/elon-musk-spacex-xai",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/elon-musk-merges-spacex-artificial-233427458.html",
+          "date": "2026-02-02"
+        }
+      ],
+      "notes": "Reuters reported xAI holders got 0.1433 SpaceX shares per xAI share."
+    },
+    {
+      "id": "f117",
+      "claim": "SpaceX priced its IPO at $135 a share on June 11, 2026, raising $75 billion — the largest IPO in history — and began trading on Nasdaq under the ticker SPCX on June 12, 2026.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/06/11/nx-s1-5853199/spacex-is-poised-for-blastoff-with-an-ipo-likely-to-break-records",
+          "date": "2026-06-11"
+        },
+        {
+          "outlet": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/financial-accounting/elon-musks-spacex-set-to-make-history-with-record-breaking-ipo",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "Renaissance Capital",
+          "url": "https://www.renaissancecapital.com/IPO-Center/News/119775/SpaceX-prices-record-setting-75-billion-IPO-at-135-as-expected",
+          "date": "2026-06-11"
+        }
+      ],
+      "notes": "555.6M shares. Previous record: Saudi Aramco, $25.6B (2019). Dealroom cites $86.2B, likely including over-allotment — use $75B. IPO valuation ~$1.75–1.77T (sources vary)."
+    },
+    {
+      "id": "f118",
+      "claim": "SpaceX's market value was about $1.8–1.9 trillion in November 2026 (shares ~$140 in mid-November vs the $135 IPO price).",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "WSJ report as summarised by N Globe News",
+          "url": "https://nglobenews.com/en/article/us-spacex-tesla-near-all-stock-merger-2026-11-30",
+          "date": "2026-11-30"
+        },
+        {
+          "outlet": "TIKR (Nov 12 close $139.94)",
+          "url": "https://www.tikr.com/blog/tesla-spacex-merger-talks-progress-gary-black-sees-little-windfall-for-tesla-holders"
+        }
+      ],
+      "notes": "Secondary sources; confirm with a live quote. First-day close $160.95 (single-source). Combined with Tesla, ~$3.4T per WSJ coverage. [TIKR (Nov 12 close $139.94) dated 2026-11]"
+    },
+    {
+      "id": "f119",
+      "claim": "SpaceX's 2025 revenue was $18.67 billion, with a $2.59 billion operating loss, according to its S-1 filing.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/spacex-files-ipo-prospectus-offering-a-peek-into-its-finances-205406189.html",
+          "date": "2026-05-20"
+        },
+        {
+          "outlet": "Via Satellite (Satellite Today)",
+          "url": "https://www.satellitetoday.com/finance/2026/05/20/spacexs-ipo-filing-gives-first-look-into-companys-financials/",
+          "date": "2026-05-20"
+        }
+      ],
+      "notes": "Consolidated including xAI. Adjusted EBITDA $6.58B. Segments 2025: Connectivity (Starlink) $11.39B rev / $4.42B op. income; Space $4.09B rev / -$657M; AI $3.2B rev / -$6.36B op. loss."
+    },
+    {
+      "id": "f120",
+      "claim": "SpaceX's 2025 net loss was about $4.9 billion, driven by the AI (xAI) segment.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Via Satellite (Satellite Today)",
+          "url": "https://www.satellitetoday.com/finance/2026/05/20/spacexs-ipo-filing-gives-first-look-into-companys-financials/",
+          "date": "2026-05-20"
+        }
+      ],
+      "notes": "A Motley Fool piece cited a $791M 2025 net profit (possibly pre-xAI SpaceX standalone) — conflicting; attribute or prefer operating-loss figure (c19)."
+    },
+    {
+      "id": "f121",
+      "claim": "SpaceX's quarterly revenue rose from $4.69 billion in Q1 2026 to $7.8 billion in Q2 and $14.6 billion in Q3 2026.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance (Q1, S-1)",
+          "url": "https://finance.yahoo.com/markets/article/spacex-files-ipo-prospectus-offering-a-peek-into-its-finances-205406189.html",
+          "date": "2026-05-20"
+        },
+        {
+          "outlet": "Fortune (Q2)",
+          "url": "https://fortune.com/2026/08/04/spacex-revenue-surges-92-to-7-8-billion-blowing-past-wall-street-expectations-by-nearly-1-billion/",
+          "date": "2026-08-04"
+        },
+        {
+          "outlet": "NPR (Q2)",
+          "url": "https://npr.org/2026/08/04/nx-s1-5918536/spacex-first-earnings-report-since-ipo",
+          "date": "2026-08-04"
+        },
+        {
+          "outlet": "Light Reading (Q3)",
+          "url": "https://lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "The Motley Fool (Q3)",
+          "url": "https://www.fool.com/investing/2026/10/21/why-spacex-stock-popped-after-earnings",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Chart series (3 points; Q1 from S-1 only via Yahoo/Via Satellite). Exact Q3 $14.58B, up 161% YoY. Q2 net loss $541M (CBS/NPR/AP)."
+    },
+    {
+      "id": "f122",
+      "claim": "SpaceX reported Q3 2026 net income of $4.4 billion, versus a $1.1 billion net loss a year earlier.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Light Reading",
+          "url": "https://lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+          "date": "2026-10-20"
+        }
+      ],
+      "notes": "Both trade outlets; no wire copy found. EPS $0.35. Contrast with Tesla's $787M Q3 net income."
+    },
+    {
+      "id": "f123",
+      "claim": "SpaceX's AI unit ('Super Intelligence', i.e. xAI) generated $7.6 billion of Q3 2026 revenue — more than half the total — while Connectivity (Starlink) generated $5.2 billion (+69%) and Space $1.8 billion.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/10/21/why-spacex-stock-popped-after-earnings",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "Light Reading",
+          "url": "https://lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Exact: AI $7.56B, Connectivity $5.24B, Space $1.76B. Q3 capex $19.59B, of which $16.44B AI. Space segment posted a $7M operating loss."
+    },
+    {
+      "id": "f124",
+      "claim": "Starlink had 13.6 million consumer subscribers at September 30, 2026, up from 12.0 million at June 30.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Light Reading",
+          "url": "https://lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+          "date": "2026-10-21"
+        },
+        {
+          "outlet": "Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+          "date": "2026-10-20"
+        },
+        {
+          "outlet": "Fierce Network",
+          "url": "https://www.fierce-network.com/broadband/starlink-broadband-marches-onward-16m-new-global-subs-q3"
+        }
+      ],
+      "notes": "Excludes enterprise/aviation. Q3 adds (1.6M) missed the ~2.3M analysts expected. ARPU $69/month, down from $83 a year earlier. ~11,100 satellites, 174 countries/markets. [Fierce Network dated 2026-10]"
+    },
+    {
+      "id": "f125",
+      "claim": "Starlink subscribers grew from 2.3 million (end 2023) to 4.4 million (2024), 8.9 million (2025), 10.3 million (March 2026), 12.0 million (June 2026) and 13.6 million (September 2026).",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Via Satellite (Satellite Today), citing S-1",
+          "url": "https://www.satellitetoday.com/finance/2026/05/20/spacexs-ipo-filing-gives-first-look-into-companys-financials/",
+          "date": "2026-05-20"
+        },
+        {
+          "outlet": "Yahoo Finance (10.3M)",
+          "url": "https://finance.yahoo.com/markets/article/spacex-files-ipo-prospectus-offering-a-peek-into-its-finances-205406189.html",
+          "date": "2026-05-20"
+        },
+        {
+          "outlet": "Light Reading (12.0M, 13.6M)",
+          "url": "https://lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Chart series. 2026 points verified (see c24); 2023–2025 year-end points come from one outlet's reading of the S-1. Fine for a linechart with source 'SpaceX filings'; ideally check the S-1 directly."
+    },
+    {
+      "id": "f126",
+      "claim": "Musk owned about 42% of SpaceX's equity before the IPO but controlled a large majority of votes through 10-vote Class B shares (about 82% of voting power after the IPO, as reported).",
+      "status": "disputed",
+      "sources": [
+        {
+          "outlet": "Yahoo Finance (42% equity)",
+          "url": "https://finance.yahoo.com/markets/article/spacex-files-ipo-prospectus-offering-a-peek-into-its-finances-205406189.html",
+          "date": "2026-05-20"
+        },
+        {
+          "outlet": "Yahoo Finance / Reuters exclusive (voting control)",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/exclusive-musk-insiders-retain-voting-065827904.html"
+        },
+        {
+          "outlet": "The Star (Reuters, 82% post-IPO)",
+          "url": "https://www.thestar.com.my/news/world/2026/06/12/musk039s-spacex-prices-record-75-billion-ipo-at-135-a-share",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "investingLive (85.1% per S-1)",
+          "url": "https://investinglive.com/stocks/spacex-files-for-nasdaq-ipo-with-musk-retaining-851-voting-control-20260520/",
+          "date": "2026-05-20"
+        }
+      ],
+      "notes": "Voting figures conflict by timing: 85.1% (S-1, pre-IPO), ~79% (Reuters/TNW), ~82% (post-IPO). 42% equity is consistent. Narration: 'roughly 40 percent of the shares but around 80 percent of the votes'. Contrast: ~20% of Tesla with one vote per share. [Yahoo Finance / Reuters exclusive (voting control) dated 2026]"
+    },
+    {
+      "id": "f127",
+      "claim": "On Starship Flight 15 (November 14, 2026), SpaceX caught the Starship upper stage with its launch tower for the first time after orbital flight; the Super Heavy booster was lost over the Gulf of Mexico.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Space.com",
+          "url": "https://www.space.com/space-exploration/launches-spacecraft/relive-starships-historic-flight-15-with-our-best-photos-from-launch-and-mechazilla-tower-catch"
+        },
+        {
+          "outlet": "Interesting Engineering",
+          "url": "https://interestingengineering.com/space/spacex-starship-ship-42-first-upper-stage-catch"
+        },
+        {
+          "outlet": "CBS Austin (Sinclair)",
+          "url": "https://cbsaustin.com/news/nation-world/spacex-catches-starship-after-orbit-in-historic-first-as-booster-explodes-over-gulf"
+        }
+      ],
+      "notes": "One search summary said Nov 13 launch; most say catch on Nov 14. Use 'mid-November'. [Space.com dated 2026-11] [Interesting Engineering dated 2026-11] [CBS Austin (Sinclair) dated 2026-11]"
+    },
+    {
+      "id": "f128",
+      "claim": "SpaceX flew a record 165 Falcon 9 missions in 2025 and passed 100 missions in 2026 by late August (35 launches in Q3 2026 alone).",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Yahoo Tech (165 in 2025)",
+          "url": "https://tech.yahoo.com/science/articles/spacex-shatters-rocket-launch-record-140000809.html"
+        },
+        {
+          "outlet": "Space.com (100th mission of 2026)",
+          "url": "https://space.com/space-exploration/launches-spacecraft/spacex-100-launches-2026-starlink-group-17-50-launch"
+        },
+        {
+          "outlet": "Light Reading (35 in Q3)",
+          "url": "https://lightreading.com/satellite/spacex-eyes-full-starship-recovery-as-starlink-subs-miss-estimates",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Each sub-figure has one source; no 2026 year-to-date total found. Use loosely. [Yahoo Tech (165 in 2025) dated 2026-01] [Space.com (100th mission of 2026) dated 2026-08]"
+    },
+    {
+      "id": "f129",
+      "claim": "SpaceX guided to $33–37 billion of revenue for Q1 2027 alone, versus $18.67 billion for all of 2025.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Broadband Breakfast",
+          "url": "https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/",
+          "date": "2026-10-20"
+        },
+        {
+          "outlet": "Kaohoon / search summaries of Q3 call",
+          "url": "https://www.kaohooninternational.com/?p=593001",
+          "date": "2026-10-21"
+        }
+      ],
+      "notes": "Guidance, not results: say 'SpaceX says it expects'. Only one solid outlet (Broadband Breakfast); 2025 figure from c19. Q4 2026 capex guidance $35–40B."
+    },
+    {
+      "id": "f201",
+      "claim": "Vodafone AirTouch's takeover of Germany's Mannesmann, agreed on February 3, 2000 after a three-month hostile battle, was valued at roughly 185 to 192 billion US dollars (about 187 to 190 billion euros) and was called the world's biggest merger at the time.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/business/mannesmann-accepts-merger-with-vodafone-1.241416",
+          "date": "2000-02-04"
+        },
+        {
+          "outlet": "Computerworld",
+          "url": "https://www.computerworld.com/article/1368691/mannesmann-agrees-to-192b-vodafone-merger.html",
+          "date": "2000-02-03"
+        },
+        {
+          "outlet": "Goldman Sachs (adviser to Vodafone, firm history page)",
+          "url": "https://www.goldmansachs.com/our-firm/history/moments/2000-vodafone-mannesmann-merger"
+        }
+      ],
+      "notes": "Dollar values vary by date/exchange rate and whether debt is included: Irish Times ~$185B / EUR187B; Computerworld headline $192B (Mannesmann chairman Klaus Esser: 'some 190 billion euros'); Goldman 'more than US$190 billion'; CNN cited $183B and $198B on different days; other sources up to ~$203B incl. debt. Commonly quoted in sterling as GBP112bn. For a bar chart use a rounded '~$190B' with note 'value at announcement; estimates range $183-203B'. Not inflation-adjusted."
+    },
+    {
+      "id": "f202",
+      "claim": "On January 10, 2000, America Online announced it would acquire Time Warner in an all-stock deal valued at about 182 billion dollars in stock and debt (about 165 billion dollars for the equity), creating a company worth about 350 billion dollars; Time Warner holders got 1.5 shares of the new company per share and AOL holders ended up with about 55 percent.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "CNN Money",
+          "url": "https://money.cnn.com/2000/01/10/deals/aol_warner/",
+          "date": "2000-01-10"
+        },
+        {
+          "outlet": "History.com",
+          "url": "https://www.history.com/this-day-in-history/january-10/aol-time-warner-formed"
+        },
+        {
+          "outlet": "SEC filing: America Online Form 8-K (merger agreement)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000883780/000088378000000009/0000883780-00-000009.txt",
+          "date": "2000-01-14"
+        }
+      ],
+      "notes": "$182B (stock+debt) confirmed by CNN and History.com. The $164.75B equity figure appears in CNN's article (single outlet). 1.5 exchange ratio is from the merger agreement (SEC). 55/45 ownership split is from the joint press release and later coverage. Because AOL's shares fell before closing, AOL Time Warner's FY2000 10-K booked the purchase at about $147B. For charts use '~$182B incl. debt' or '~$165B equity' consistently with how other bars are measured."
+    },
+    {
+      "id": "f203",
+      "claim": "AOL Time Warner reported a 2002 net loss of about 99 billion dollars (98.7 billion), driven by goodwill write-downs including a 45.5 billion dollar fourth-quarter charge mostly on the AOL unit; it was reported as the largest annual loss in US corporate history.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "The Register",
+          "url": "https://www.theregister.com/2003/01/30/aol_tw_posts_record_99bn/",
+          "date": "2003-01-30"
+        },
+        {
+          "outlet": "The Irish Times",
+          "url": "https://www.irishtimes.com/news/aol-time-warner-posts-record-loss-of-100-billion-1.459157",
+          "date": "2003-01-31"
+        },
+        {
+          "outlet": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/549540-greatest-annual-loss-by-a-company-inflation-adjusted"
+        },
+        {
+          "outlet": "SEC filing: AOL Time Warner 10-K FY2002",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001105705/000095014403004064/g81332e10vk.htm"
+        }
+      ],
+      "notes": "Results announced January 30, 2003. The full-year loss combined a ~$54B charge taken early in 2002 (accounting change) and the ~$45.5B Q4 charge. Cautionary tale: a mega all-stock deal priced at bubble valuations. [SEC filing: AOL Time Warner 10-K FY2002 dated 2003]"
+    },
+    {
+      "id": "f204",
+      "claim": "Time Warner completed the spin-off of AOL in December 2009, unwinding the 2000 combination about a decade after it was announced.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "SEC filing: Time Warner Form 8-K / press release",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001105705/000095015709000979/ex99-1.htm",
+          "date": "2009-12-10"
+        },
+        {
+          "outlet": "Marketing Week",
+          "url": "https://www.marketingweek.com/2009/12/09/aol-complete-split-from-time-warner/",
+          "date": "2009-12-09"
+        },
+        {
+          "outlet": "History.com",
+          "url": "https://www.history.com/this-day-in-history/january-10/aol-time-warner-formed"
+        }
+      ],
+      "notes": "Distribution effective 11:59 p.m. December 9, 2009; one AOL share per 11 Time Warner shares."
+    },
+    {
+      "id": "f205",
+      "claim": "In September 2013 Verizon agreed to buy Vodafone's 45 percent stake in Verizon Wireless for 130 billion dollars in cash and stock, described at the time as the third-largest announced acquisition in corporate history.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2013/09/03/218455193/verizon-buys-out-vodafone-to-acquire-wireless-company",
+          "date": "2013-09-03"
+        },
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/id/wbna52910154",
+          "date": "2013-09-02"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2013/9/3/vodafone-sells-verizon-stake-for-130bn",
+          "date": "2013-09-03"
+        }
+      ],
+      "notes": "Useful third bar for a 'biggest deals ever' chart. Ranking ('third-largest') per Al Jazeera, and Reuters as cited by TechCrunch."
+    },
+    {
+      "id": "f206",
+      "claim": "On February 2, 2026, SpaceX announced it had acquired Musk's AI startup xAI in an all-stock deal that valued SpaceX at about 1 trillion dollars and xAI at about 250 billion dollars, for a combined value of about 1.25 trillion dollars; it was reported as a record-setting deal.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/news/musks-spacex-merge-xai-combined-212210116.html",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Bloomberg (via Bloomberg Law)",
+          "url": "https://news.bloomberglaw.com/tech-and-telecom-law/elon-musks-spacex-said-to-combine-with-xai-ahead-of-mega-ipo",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion",
+          "date": "2026-02-02"
+        }
+      ],
+      "notes": "Valuations were reported via people familiar / an employee memo (both companies were private then). xAI at $250B is now commonly cited as the largest acquisition price ever paid, above Vodafone-Mannesmann; a Tesla-SpaceX deal at ~$3.4T combined value would dwarf both. Careful with comparisons: $3.4T is a combined value of both companies, not a price paid for a target; the price for the target (Tesla's equity) would be the comparable figure."
+    },
+    {
+      "id": "f207",
+      "claim": "In the SpaceX-xAI deal, xAI investors were reported to receive 0.1433 SpaceX shares for each xAI share, with some executives offered cash at 75.46 dollars per xAI share.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/news/musks-spacex-merge-xai-combined-212210116.html",
+          "date": "2026-02-02"
+        }
+      ],
+      "notes": "Reuters attributed the ratio to one person familiar with the deal. Good concrete example of an exchange ratio, but narration must attribute: 'according to Reuters'."
+    },
+    {
+      "id": "f208",
+      "claim": "On March 28, 2025, Musk said xAI had acquired X (formerly Twitter) in an all-stock deal valuing xAI at 80 billion dollars and X at 33 billion dollars (45 billion including 12 billion dollars of debt).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Reuters (via Fidelity)",
+          "url": "https://fidelity.com/news/article/default/202503290125RTRSNEWSCOMBINED_L3N3QB1KK_1",
+          "date": "2025-03-29"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2025-03-28/musk-says-that-his-xai-startup-has-acquired-x-for-33-billion",
+          "date": "2025-03-28"
+        },
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2025/03/28/musk-xai-startup-bought-x-twitter-33-billion-valuation/",
+          "date": "2025-03-28"
+        }
+      ],
+      "notes": "Musk bought Twitter for $44B in 2022; the $33B equity value was set by Musk on both sides of a private-company deal. Pattern: X -> xAI (2025) -> SpaceX (2026) -> Tesla? (talks)."
+    },
+    {
+      "id": "f209",
+      "claim": "Tesla's 2016 all-stock acquisition of SolarCity, the solar company chaired by Musk and co-founded by his cousins, is commonly valued at about 2.6 billion dollars; at the time of the November 2016 shareholder vote, Reuters and Bloomberg put it at about 2 billion dollars because Tesla's stock had fallen.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Insurance Journal (Bloomberg)",
+          "url": "https://www.insurancejournal.com/news/national/2023/06/07/724344.htm",
+          "date": "2023-06-07"
+        },
+        {
+          "outlet": "Law360",
+          "url": "https://law360.com/articles/1685189",
+          "date": "2023-06-06"
+        },
+        {
+          "outlet": "Reuters (via Fortune)",
+          "url": "https://fortune.com/2016/11/17/tesla-solarcity-shareholders-deal/",
+          "date": "2016-11-17"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2016-11-17/tesla-seals-2-billion-solarcity-deal-set-to-test-musk-s-vision",
+          "date": "2016-11-17"
+        }
+      ],
+      "notes": "$2.6B = value at announcement (Aug 2016), used by courts/press in the litigation; ~$2B = value at closing. Use '$2.6 billion' with 'at announcement' if shown. Cousins detail (Lyndon and Peter Rive) is widely known but not confirmed in the sources gathered here; verify before narrating."
+    },
+    {
+      "id": "f210",
+      "claim": "Tesla shareholders approved the SolarCity deal on November 17, 2016; Tesla said about 85 percent of unaffiliated shares voted in favor, with Musk and other insiders recused, and SolarCity holders received 0.110 Tesla shares per SolarCity share.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Reuters (via Fortune)",
+          "url": "https://fortune.com/2016/11/17/tesla-solarcity-shareholders-deal/",
+          "date": "2016-11-17"
+        },
+        {
+          "outlet": "SEC filing: Tesla Form 8-K",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000119312516772291/d297885dex991.htm",
+          "date": "2016-11-17"
+        },
+        {
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/tesla-solarcity-shareholders-approve-merger",
+          "date": "2016-11-17"
+        }
+      ],
+      "notes": "Reuters also noted Tesla shares fell about 13% after Musk proposed the deal in June 2016. Precedent for a 'majority of the minority' style vote."
+    },
+    {
+      "id": "f211",
+      "claim": "In a shareholder lawsuit seeking about 13 billion dollars, Delaware Vice Chancellor Joseph Slights ruled on April 27, 2022 that Tesla's SolarCity purchase was 'entirely fair', while finding Musk was more involved in the process than he should have been.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2022-04-27/tesla-s-musk-defeats-investor-claims-solarcity-deal-was-improper",
+          "date": "2022-04-27"
+        },
+        {
+          "outlet": "Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/national/2022/04/28/664895.htm",
+          "date": "2022-04-28"
+        },
+        {
+          "outlet": "Law.com (The Recorder)",
+          "url": "https://law.com/therecorder/2022/04/28/slights-finds-teslas-solarcity-deal-was-fair-if-far-from-perfect-in-ruling-for-elon-musk-403-76396",
+          "date": "2022-04-28"
+        }
+      ],
+      "notes": "Plaintiffs (Tesla shareholders) alleged the deal was a bailout of a struggling company in which Musk had a large stake; the court rejected the claims. Opinion quote as reported: 'Tesla paid a fair price -- SolarCity was, at a minimum, worth what Tesla paid for it.' Check exact wording against the opinion (courts.delaware.gov id=332290) before putting on a quote card."
+    },
+    {
+      "id": "f212",
+      "claim": "On June 6, 2023 the Delaware Supreme Court unanimously affirmed that the SolarCity acquisition was entirely fair, ending about seven years of litigation in Musk's favor.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Insurance Journal (Bloomberg)",
+          "url": "https://www.insurancejournal.com/news/national/2023/06/07/724344.htm",
+          "date": "2023-06-07"
+        },
+        {
+          "outlet": "Law360",
+          "url": "https://law360.com/articles/1685189",
+          "date": "2023-06-06"
+        },
+        {
+          "outlet": "Dechert LLP (law firm analysis)",
+          "url": "https://dechert.com/knowledge/onpoint/2023/6/delaware-supreme-court-affirms-tesla-s-acquisition-of-solarcity-.html"
+        },
+        {
+          "outlet": "Bloomberg Law (column by Carliss Chatman)",
+          "url": "https://news.bloomberglaw.com/health-law-and-business/tesla-spacex-union-would-test-texas-business-code-merger-process",
+          "date": "2026-11-09"
+        }
+      ],
+      "notes": "Case: In re Tesla Motors, Inc. Stockholder Litigation, No. 181, 2022 (Del.), opinion by Justice Karen Valihura. The court said Chancery should not have relied on SolarCity's unaffected trading price but found no reversible error. Key point for the story: the SolarCity deal was judged under 'entire fairness' (the strictest standard) because Musk was treated as conflicted, and still survived. [Dechert LLP (law firm analysis) dated 2023-06]"
+    },
+    {
+      "id": "f213",
+      "claim": "On January 30, 2024, Delaware Chancellor Kathaleen McCormick voided Musk's 2018 Tesla pay package, then valued at about 56 billion dollars, calling it an 'unfathomable sum' and finding that Musk controlled Tesla and the approval process was 'deeply flawed'.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2024/01/30/elon-musks-56b-tesla-pay-deal-is-unfair-judge-rules/",
+          "date": "2024-01-30"
+        },
+        {
+          "outlet": "NBC (CNBC via NBC Washington)",
+          "url": "https://www.nbcwashington.com/news/business/money-report/tesla-shares-slide-after-judge-voids-elon-musks-56-billion-compensation/3530128/",
+          "date": "2024-01-30"
+        }
+      ],
+      "notes": "Case: Tornetta v. Musk; brought by a shareholder who reportedly held nine shares. The court held defendants bore the burden of proving fairness (entire fairness) and failed."
+    },
+    {
+      "id": "f214",
+      "claim": "At Tesla's June 13, 2024 annual meeting, shareholders voted to move the company's incorporation from Delaware to Texas and to re-approve Musk's 2018 pay package; Tesla filed to become a Texas corporation right after the vote.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2024-06-14/musk-officially-shifts-tesla-incorporation-to-texas-after-vote",
+          "date": "2024-06-14"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2024/06/13/tesla-approve-elon-musk-compensation-texas",
+          "date": "2024-06-13"
+        },
+        {
+          "outlet": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/tesla-shareholders-vote-reinstate-musks-56b-pay-package-relocate-texas",
+          "date": "2024-06-13"
+        }
+      ],
+      "notes": "Musk began pushing the move in January 2024 after the Tornetta ruling. In December 2024, McCormick ruled the June 2024 re-vote could not ratify the package and awarded plaintiff's lawyers $345M in fees (Fortune, Bloomberg Law)."
+    },
+    {
+      "id": "f215",
+      "claim": "On December 19, 2025, the Delaware Supreme Court reversed the order rescinding Musk's 2018 pay package, reinstating it (then valued at about 139 billion dollars), awarding 1 dollar in nominal damages and cutting the 345 million dollar fee award.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "url": "https://www.nbcnews.com/news/amp/rcna250165",
+          "date": "2025-12-19"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2025/12/19/musk-wins-us-appeal-to-restore-2018-tesla-pay-package",
+          "date": "2025-12-19"
+        },
+        {
+          "outlet": "Gibson Dunn (law firm analysis)",
+          "url": "https://gibsondunn.com/delaware-reinstates-musk-pay-package-slashes-345-million-fee-award/"
+        }
+      ],
+      "notes": "The court held rescission was the wrong remedy because it 'leaves Musk uncompensated for his time and efforts over a period of six years'; commentators describe the ruling as narrow (it did not fully endorse the board's process). Musk posted that he was 'vindicated'. Arc: Delaware courts ruled for Musk on SolarCity (2023) and ultimately on pay (2025), but Tesla had already left for Texas. [Gibson Dunn (law firm analysis) dated 2025-12]"
+    },
+    {
+      "id": "f216",
+      "claim": "Texas Governor Greg Abbott signed Senate Bill 29 on May 14, 2025, codifying a business judgment presumption for directors and letting public Texas companies require shareholders to own up to 3 percent of shares before filing derivative lawsuits.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Insurance Journal (Bloomberg)",
+          "url": "https://www.insurancejournal.com/news/southcentral/2025/05/16/823995.htm",
+          "date": "2025-05-16"
+        },
+        {
+          "outlet": "Bloomberg Law",
+          "url": "https://news.bgov.com/business-and-practice/musk-delaware-feud-spurs-new-texas-minority-shareholder-law"
+        },
+        {
+          "outlet": "Gibson Dunn (law firm analysis)",
+          "url": "https://www.gibsondunn.com/texas-overhauls-business-organizations-code-with-sb-29-key-changes-for-entity-governance-entity-administration-and-shareholder-rights/"
+        }
+      ],
+      "notes": "Threshold is up to 3% (statute: the lesser of 3% or $1 million of stock is the cap on what a company may require, per Bloomberg Law; verify phrasing before narrating detail). Abbott cited Musk's Delaware fight as a catalyst. Avoid editorializing; describe as 'makes it harder for small shareholders to sue on the company's behalf'. [Bloomberg Law dated 2025-05] [Gibson Dunn (law firm analysis) dated 2025]"
+    },
+    {
+      "id": "f217",
+      "claim": "Effective May 15, 2025, Tesla changed its bylaws to require a shareholder or group to own at least 3 percent of Tesla's shares to bring a derivative lawsuit; the Tornetta pay case had been brought by a holder of nine shares.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2025-05-16/tesla-moves-to-stymie-shareholder-lawsuits-after-musk-pay-saga",
+          "date": "2025-05-16"
+        },
+        {
+          "outlet": "CNBC (via NBC Chicago)",
+          "url": "https://www.nbcchicago.com/news/business/money-report/tesla-limits-investors-ability-to-sue-over-breach-of-fiduciary-duties/3748014/",
+          "date": "2025-05-16"
+        },
+        {
+          "outlet": "Business Standard (wire)",
+          "url": "https://www.business-standard.com/world-news/tesla-tightens-rules-to-limit-shareholder-suits-after-musk-pay-battle-125051700202_1.html",
+          "date": "2025-05-17"
+        }
+      ],
+      "notes": "CNBC noted a 3% stake was worth more than $30B at the time. At the November 6, 2025 meeting, shareholder proposals to curb Tesla's use of these Texas provisions (incl. one from the New York state comptroller's office) failed (Bloomberg Law, single outlet). Relevance: shareholders unhappy with a Tesla-SpaceX exchange ratio would face this hurdle."
+    },
+    {
+      "id": "f218",
+      "claim": "At Tesla’s November 6, 2025 annual meeting, a non-binding proposal to invest in xAI drew about 1.06 billion votes for, 916 million against and more than 473 million abstentions; Bloomberg reported it did not pass because Tesla’s bylaws count abstentions as votes against.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2025-11-07/tesla-shareholders-didn-t-approve-authorizing-investment-in-xai",
+          "date": "2025-11-07"
+        },
+        {
+          "outlet": "Business Insider (via AOL)",
+          "url": "https://www.aol.com/articles/tesla-examine-investment-elon-musks-231806160.html",
+          "date": "2025-11-07"
+        },
+        {
+          "outlet": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/news/tesla-shareholders-approve-878-billion-215844545.html",
+          "date": "2025-11-06"
+        }
+      ],
+      "notes": "Framing differs by outlet: Reuters/BI emphasise more votes for than against; Bloomberg emphasises it failed under the bylaws. Narrate neutrally: 'more shareholders voted for than against, but with abstentions counted as no votes, it did not formally pass.' Same meeting approved Musk's new pay plan, reported at up to about $1 trillion. Shows Tesla shareholders are split on tying Tesla to Musk's other companies. [full claim: At Tesla's November 6, 2025 annual meeting, a non-binding proposal for Tesla to invest in xAI drew about 1.06 billion votes for and 916 million against, with more than 473 million abstentions; Tesla said a majority of participating shareholders approved, but Bloomberg reported it did not pass because Tesla's bylaws count abstentions as votes against, and the board said it would 'examine the next steps'.]"
+    },
+    {
+      "id": "f219",
+      "claim": "SpaceX listed on Nasdaq on June 12, 2026 under the ticker SPCX after pricing its IPO at 135 dollars a share and raising about 75 billion dollars, the largest IPO on record; shares closed up about 19 percent on day one, valuing the company above 2 trillion dollars.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "url": "https://www.npr.org/2026/06/12/nx-s1-5855004/stock-ai-spacex-ipo-elon-musk",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/6/12/spacex-ipo-debuts-in-us-markets-musk-becomes-worlds-first-trillionaire",
+          "date": "2026-06-12"
+        },
+        {
+          "outlet": "TechCrunch",
+          "url": "https://techcrunch.com/2026/06/12/spacex-opens-at-150-an-11-pop-for-the-most-anticipated-debut-in-history",
+          "date": "2026-06-12"
+        }
+      ],
+      "notes": "Context: a Tesla-SpaceX deal would combine two PUBLIC companies Musk leads, unlike X/xAI/SpaceX (private at the time). IPO price implied ~$1.77T; Reuters put close at ~$2.1T. Only ~4% of shares floated (TechCrunch). Main researcher should confirm current market caps for the $3.4T figure."
+    },
+    {
+      "id": "f220",
+      "claim": "Musk has said both SpaceX and Tesla formed special committees of independent directors to evaluate a possible merger and that he cannot take part in those discussions because he is conflicted; no definitive agreement has been announced.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bloomberg Law (column by Carliss Chatman)",
+          "url": "https://news.bloomberglaw.com/health-law-and-business/tesla-spacex-union-would-test-texas-business-code-merger-process",
+          "date": "2026-11-09"
+        },
+        {
+          "outlet": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/tesla-spacex-potential-merger-independent-committees-1826902"
+        }
+      ],
+      "notes": "Statement reportedly made on SpaceX's Q3 earnings call. Main-story researchers should cross-check with Reuters/Bloomberg news and the WSJ report. Note: search results attribute the first report of advanced talks to Bloomberg (Nov 12, 2026), with a possible announcement as early as December; reconcile with the WSJ framing in the brief. [International Business Times UK dated 2026-11]"
+    },
+    {
+      "id": "f221",
+      "claim": "According to a Bloomberg Law analysis, Tesla’s charter requires a merger to win a majority of all outstanding shares, so abstentions count against it; nothing bars Musk from voting his own Tesla shares; and appraisal rights would likely not be available in an all-stock deal between listed companies.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Bloomberg Law (column by Carliss Chatman, SMU law professor)",
+          "url": "https://news.bloomberglaw.com/health-law-and-business/tesla-spacex-union-would-test-texas-business-code-merger-process",
+          "date": "2026-11-09"
+        }
+      ],
+      "notes": "Cites Texas Business Organizations Code sections 21.419 (business judgment presumption added by SB 29), 21.418 (interested transactions), 21.4161 (court ruling on committee independence; final if all facts presented), 10.354(b) and 10.368 (appraisal). The column notes a court independence ruling 'wouldn't establish that the exchange ratio is fair.' Also notes Tesla director Ira Ehrenpreis has sat on SpaceX's board since February. Opinion column: attribute ('according to a Bloomberg Law analysis'). [full claim: Under Texas law as described by Bloomberg Law, Tesla's charter requires a merger to win a majority of all outstanding shares (Texas's default is two-thirds), so abstentions count against it; nothing bars Musk from voting his own Tesla shares; a company can ask the Texas Business Court to rule that special-committee members are independent; and appraisal rights would likely not be available in an all-stock deal between listed companies.]"
+    },
+    {
+      "id": "f222",
+      "claim": "Under Delaware law, a deal with a controlling shareholder on both sides gets ‘entire fairness’ review (fair dealing and fair price) unless conditioned from the start on an independent special committee and an informed majority-of-the-minority vote (Kahn v. M&F Worldwide, 2014; In re Match Group, 2024).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Delaware Supreme Court (In re Match Group)",
+          "url": "https://courts.delaware.gov/Opinions/Download.aspx?id=362250",
+          "date": "2024-04-04"
+        },
+        {
+          "outlet": "Harvard Law School Forum on Corporate Governance",
+          "url": "https://corpgov.law.harvard.edu/2024/04/08/delaware-supreme-court-holds-entire-fairness-applicable-to-all-conflicted-controller-transactions/",
+          "date": "2024-04-08"
+        },
+        {
+          "outlet": "Jones Day (law firm analysis)",
+          "url": "https://www.jonesday.com/en/insights/2024/04/matchcoms-divorce-delaware-supreme-court-decides-standard-of-review-for-controlling-stockholder-transactions"
+        },
+        {
+          "outlet": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/litigation/match-com-ruling-stresses-investor-protections-in-insider-deals"
+        }
+      ],
+      "notes": "Using only one of the two protections (committee OR minority vote) shifts the burden of proof but keeps entire fairness review. Tesla and SpaceX are now Texas corporations (Bloomberg Law), so Delaware doctrine is the reference point/benchmark, not binding; Texas's SB 29 offers statutory safe harbours instead. Delaware also amended its statute in 2025 (SB 21) to ease controller deals; not researched here, verify before mentioning. Keep narration plain: 'judges look at both the process and the price'. [source: Delaware Supreme Court opinion, In re Match Group Derivative Litigation] [Jones Day (law firm analysis) dated 2024-04] [Bloomberg Law dated 2024-04] [full claim: Under Delaware law, a deal in which a controlling shareholder stands on both sides is reviewed under 'entire fairness', the strictest standard, requiring fair dealing and fair price; since Kahn v. M&F Worldwide (2014) the deal can get deferential business-judgment review only if conditioned from the start on approval by a fully independent special committee and an informed majority-of-the-minority vote, and in April 2024 (In re Match Group) the Delaware Supreme Court held this applies to all conflicted-controller transactions and that every committee member must be independent.]"
+    },
+    {
+      "id": "f223",
+      "claim": "Another precedent: Oracle's roughly 9.3 billion dollar 2016 purchase of NetSuite, in which Oracle co-founder Larry Ellison held a large stake, was challenged by shareholders who alleged Oracle overpaid; the Delaware courts ruled for Ellison, with the Delaware Supreme Court unanimously affirming on January 21, 2025 and agreeing he was not a controlling stockholder of Oracle.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Law360",
+          "url": "https://law360.com/articles/2286750",
+          "date": "2025-01-21"
+        },
+        {
+          "outlet": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/litigation/oracles-netsuite-purchase-win-secured-by-delaware-supreme-court",
+          "date": "2025-01-21"
+        },
+        {
+          "outlet": "Latham & Watkins (defense counsel)",
+          "url": "https://www.lw.com/en/news/2025/01/latham-secures-complete-appellate-win-larry-ellison-and-safra-catz-in-stockholder-challenge"
+        }
+      ],
+      "notes": "Deal size given as $9.3B (Law360) or $9.4B (Latham). Plaintiffs alleged Ellison personally netted about $4B (allegation only). Because he was found not to control Oracle, business judgment (not entire fairness) applied. Shows such suits take years (2017 to 2025). [Latham & Watkins (defense counsel) dated 2025-01]"
+    },
+    {
+      "id": "f224",
+      "claim": "In an all-stock merger no cash changes hands: target shareholders swap shares at a fixed exchange ratio (e.g. 0.110 Tesla shares per SolarCity share in 2016). A premium is how much more the offer is worth than the target’s pre-deal market price; with a fixed ratio, the value moves with the buyer’s share price until closing.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "FINRA (investor insights)",
+          "url": "https://www.finra.org/investors/insights/how-mergers-acquisitions-impact-investors",
+          "date": "2024-11-15"
+        },
+        {
+          "outlet": "SEC: IAC/InterActiveCorp Form S-4 (Ask Jeeves)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000891103/000104746905011447/a2156315zs-4.htm"
+        },
+        {
+          "outlet": "SEC filing: Tesla Form 8-K (SolarCity 0.110 ratio)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000119312516772291/d297885dex991.htm",
+          "date": "2016-11-17"
+        },
+        {
+          "outlet": "AccountingTools (definition, secondary)",
+          "url": "https://www.accountingtools.com/articles/exchange-ratio-definition"
+        }
+      ],
+      "notes": "Explainer content, not a news fact. FINRA confirms merger holders receive new-company shares on a pre-set formula and that share offers make holders dependent on the acquirer's future performance; premium definition illustrated by SEC S-4. AOL-Time Warner (1.5 ratio) shows the fixed-ratio risk: AOL shares fell before closing, so the deal's dollar value shrank (purchase booked ~$147B vs ~$165B equity at announcement). Do NOT state any Tesla-SpaceX ratio or premium unless the main research has a sourced figure (an RBC analyst estimate of 20-30% premium appeared only in aggregator coverage). [SEC filing: IAC/InterActiveCorp Form S-4 (Ask Jeeves merger: ratio 1.2668 = 16.5% premium to last close, 19.5% to 30-day average) dated 2005] [source: SEC filing: IAC/InterActiveCorp Form S-4 (Ask Jeeves merger: ratio 1.2668 = 16.5% premium to last close, 19.5% to 30-day average)] [full claim: In an all-stock merger, no cash changes hands: the target's shareholders swap their shares for the buyer's shares at a fixed 'exchange ratio' (for example, 0.110 Tesla shares per SolarCity share in 2016). A 'premium' is how much more the offer is worth than the target's market price before the deal, often measured against the last close or a 30-day average; with a fixed ratio, the dollar value received moves with the buyer's share price until closing.]"
+    },
+    {
+      "id": "f225",
+      "claim": "Musk's companies have repeatedly been combined with each other through all-stock deals: Tesla bought SolarCity (2016), xAI absorbed X (March 2025), and SpaceX absorbed xAI (February 2026).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Reuters (via Fortune)",
+          "url": "https://fortune.com/2016/11/17/tesla-solarcity-shareholders-deal/",
+          "date": "2016-11-17"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2025-03-28/musk-says-that-his-xai-startup-has-acquired-x-for-33-billion",
+          "date": "2025-03-28"
+        },
+        {
+          "outlet": "Reuters (via Yahoo Finance)",
+          "url": "https://finance.yahoo.com/news/musks-spacex-merge-xai-combined-212210116.html",
+          "date": "2026-02-02"
+        },
+        {
+          "outlet": "Fortune",
+          "url": "https://fortune.com/2026/02/02/elon-musk-spacex-xai-ipo-trillion",
+          "date": "2026-02-02"
+        }
+      ],
+      "notes": "Summary fact for a timeline scene (dates: 2016-11-17, 2025-03-28, 2026-02-02). Values: SolarCity ~$2.6B (announced), X $33B equity, xAI $250B."
+    }
+  ]
+}

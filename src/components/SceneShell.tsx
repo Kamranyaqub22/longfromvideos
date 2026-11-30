@@ -15,12 +15,14 @@ export const SceneShell: React.FC<{ durationInFrames: number; first?: boolean; c
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const push = interpolate(frame, [0, durationInFrames], [1, 1.04]);
+  const push = interpolate(frame, [0, durationInFrames], [1, 1.05]);
+  // A slow 3D camera drift: the card turns a few degrees as if the camera were circling it.
+  const turn = interpolate(frame, [0, durationInFrames], [-2.5, 2.5]);
   return (
     <AbsoluteFill
       style={{
         opacity: Math.min(enter, out),
-        transform: `translateY(${(1 - enter) * 40}px) scale(${push})`,
+        transform: `perspective(1800px) translateY(${(1 - enter) * 40}px) translateZ(${(1 - enter) * -200}px) rotateY(${turn}deg) rotateX(${(1 - enter) * 8}deg) scale(${push})`,
         padding: "110px 140px 220px",
         justifyContent: "center",
       }}
