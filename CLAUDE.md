@@ -183,6 +183,15 @@ each, ideally starting on a hook or a number. `render` writes `out/<slug>/short-
 the scenes in a 16:9 box, big 3-word captions, CTA, progress bar; same audio). `npm run ep -- shorts <slug>` renders
 only those. Upload them over the days after the main video, each linking to it.
 
+### Visual direction (user's reference, Nov 2026)
+
+The bar the user set: Shorts like youtube.com/shorts/zsc1heKwzzw ("How the Pentagon was designed"). Not detailed
+models, but simple low-poly toy-like worlds, sunlit and bright, where **every line is acted out literally** by generic
+faceless people (walking, queuing, guarding, voting) inside real places (halls, offices, doors, streets), with the
+camera inside the scene and 1–2-word centred captions. Our current 3D is product-style objects on a dark stage, which
+is more abstract. Any future visual work should move toward literal, populated dioramas. Drafts of a start
+(sunlit world + instanced crowd) were parked outside the repo, not built, at the user's request.
+
 ### What the channel data says (first video, Nov 2026)
 
 152 impressions, 4.6% CTR, 36 views, ~1.5 min average view on an ~8.7-minute video (~17%). The problem was
