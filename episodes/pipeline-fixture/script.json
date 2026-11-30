@@ -35,7 +35,7 @@
       "type": "hook",
       "chapter": "Intro",
       "facts": [],
-      "narration": "This is a test of the whole video pipeline. Every number you see is invented. Nothing here is real news.",
+      "narration": "This is a test of the whole video pipeline. Every number you see is invented. So does every scene still render?",
       "props": {
         "lines": [
           "Pipeline test",
@@ -147,7 +147,7 @@
       "type": "chapter",
       "chapter": "The spending",
       "facts": [],
-      "narration": "Part two. The spending.",
+      "narration": "Part two. The spending. Where did the money go?",
       "props": {
         "number": 2,
         "title": "The spending",
@@ -399,6 +399,20 @@
       }
     },
     {
+      "type": "bullets",
+      "chapter": "What to watch",
+      "facts": [],
+      "narration": "Bullet scenes list what to watch next. First, the earnings. Second, the guidance. Third, the reaction.",
+      "props": {
+        "title": "What to watch",
+        "items": [
+          "The next earnings report",
+          "Updated spending guidance",
+          "How investors react"
+        ]
+      }
+    },
+    {
       "type": "diagram",
       "facts": [
         "f6"
@@ -443,20 +457,6 @@
             "part": "orbit",
             "text": "Dawn-dusk orbit"
           }
-        ]
-      }
-    },
-    {
-      "type": "bullets",
-      "chapter": "What to watch",
-      "facts": [],
-      "narration": "Bullet scenes list what to watch next. First, the earnings. Second, the guidance. Third, the reaction.",
-      "props": {
-        "title": "What to watch",
-        "items": [
-          "The next earnings report",
-          "Updated spending guidance",
-          "How investors react"
         ]
       }
     },

@@ -23,6 +23,8 @@ export const paths = (slug: string) => {
     description: path.join(ROOT, "out", slug, "description.txt"),
     subtitles: path.join(ROOT, "out", slug, "subtitles.srt"),
     upload: path.join(ROOT, "out", slug, "upload.json"),
+    /** Full source list to pin as a comment when the description had to be compacted. */
+    sourcesComment: path.join(ROOT, "out", slug, "sources-comment.txt"),
     qcReport: path.join(ROOT, "out", slug, "qc-report.json"),
   };
 };
