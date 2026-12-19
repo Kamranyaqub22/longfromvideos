@@ -1,0 +1,759 @@
+{
+  "slug": "central-banks-hike-again",
+  "title": "Why the World's Central Banks Are Raising Rates Again",
+  "summary": "In nine days in December 2026, the US Federal Reserve, the European Central Bank and the Bank of Japan all raised interest rates, while the Bank of England held by a single vote. We explain the energy shock behind the hikes, why Britain held, why Japan's rate is at its highest since 1995, and the dates to watch in 2027. Not financial advice.",
+  "tags": [
+    "central banks",
+    "interest rates",
+    "inflation",
+    "Bank of Japan",
+    "ECB",
+    "Bank of England",
+    "Federal Reserve",
+    "economy",
+    "rate hike",
+    "energy prices"
+  ],
+  "thumbnail": [
+    {
+      "layout": "number",
+      "top": "Japan's interest rate",
+      "big": "1.5%",
+      "bottom": "Highest since 1995",
+      "tone": "up"
+    },
+    {
+      "layout": "statement",
+      "top": "Britain held by one vote",
+      "big": "5–4",
+      "bottom": "Bank of England",
+      "tone": "neutral"
+    },
+    {
+      "layout": "statement",
+      "top": "Why rates are rising again",
+      "big": "2.75%",
+      "bottom": "ECB's third hike of 2026",
+      "tone": "up"
+    }
+  ],
+  "scenes": [
+    {
+      "type": "hook",
+      "chapter": "Intro",
+      "facts": [
+        "f18",
+        "f7",
+        "f13",
+        "f1"
+      ],
+      "narration": "In nine days, three of the world's most powerful central banks raised interest rates. A fourth missed by one vote. The world is hiking again. Why?",
+      "props": {
+        "lines": [
+          "Three rate hikes",
+          "Nine days",
+          "One vote short"
+        ],
+        "accent": "One vote short"
+      }
+    },
+    {
+      "type": "timeline",
+      "facts": [
+        "f18",
+        "f7",
+        "f1",
+        "f13",
+        "f14"
+      ],
+      "narration": "It started in Washington. On December ninth, the Federal Reserve raised its rate range to four to four and a quarter percent. Eight days later, the European Central Bank raised again. The Bank of England held, but only just. And the next morning, the Bank of Japan pushed its rate to the highest level in three decades.",
+      "props": {
+        "title": "Nine days in December",
+        "events": [
+          {
+            "date": "9 Dec",
+            "text": "Federal Reserve hikes to 4.00–4.25%"
+          },
+          {
+            "date": "17 Dec",
+            "text": "ECB hikes, deposit rate 2.75%"
+          },
+          {
+            "date": "17 Dec",
+            "text": "Bank of England holds at 4%, vote 5–4"
+          },
+          {
+            "date": "18 Dec",
+            "text": "Bank of Japan hikes to 1.5%"
+          }
+        ]
+      }
+    },
+    {
+      "type": "headline",
+      "facts": [
+        "f18",
+        "f24"
+      ],
+      "narration": "The Fed's move was its second hike of twenty twenty-six. And it didn't sound finished. According to CNBC, the Fed signalled it could raise rates two more times next year. For a central bank that was cutting not long ago, that is a big change of direction.",
+      "props": {
+        "source": "Federal Reserve",
+        "date": "9 December 2026",
+        "headline": "Fed raises rates a quarter point to 4.00–4.25%, its second hike of 2026",
+        "dek": "CNBC: the Fed signalled two more rises are possible in 2027."
+      }
+    },
+    {
+      "type": "map",
+      "facts": [
+        "f18",
+        "f7",
+        "f1",
+        "f13"
+      ],
+      "narration": "Four central banks, on three continents, all fighting the same problem: prices that are not coming down fast enough. Each of them faced the same shock, but each one reached a slightly different answer. Those differences tell us a lot about where the global economy is heading.",
+      "props": {
+        "title": "Four central banks, one week",
+        "view": "world",
+        "highlights": [
+          {
+            "country": "United States",
+            "tone": "up",
+            "label": "Fed: hike"
+          },
+          {
+            "country": "Germany",
+            "tone": "up",
+            "label": "ECB: hike"
+          },
+          {
+            "country": "United Kingdom",
+            "tone": "neutral",
+            "label": "BoE: hold"
+          },
+          {
+            "country": "Japan",
+            "tone": "up",
+            "label": "BoJ: hike"
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [],
+      "narration": "So what changed, and what does it mean for your mortgage, your savings and the prices you pay? We'll answer four questions. What set off this new wave of hikes? Why did Britain blink at the last minute? Why might Japan's move matter most? And what should you watch next?",
+      "props": {
+        "title": "What we'll answer",
+        "items": [
+          "What set off the new hikes?",
+          "Why did Britain hold by one vote?",
+          "Why is Japan's move so big?",
+          "What happens next?"
+        ]
+      }
+    },
+    {
+      "type": "chapter",
+      "chapter": "The energy shock",
+      "facts": [],
+      "narration": "To understand December, you have to go back to the end of February.",
+      "props": {
+        "number": 1,
+        "title": "The energy shock"
+      }
+    },
+    {
+      "type": "map",
+      "facts": [
+        "f19"
+      ],
+      "narration": "On the twenty-eighth of February, the United States and Israel launched strikes on Iran. Shipping through the Strait of Hormuz, the narrow channel that a large share of the world's oil and gas passes through, was disrupted. Energy prices jumped almost immediately, and not just in the Middle East, but everywhere.",
+      "props": {
+        "title": "Where the shock began",
+        "highlights": [
+          {
+            "country": "Iran",
+            "tone": "down",
+            "label": "Strikes from 28 Feb"
+          },
+          {
+            "country": "Oman",
+            "tone": "neutral"
+          },
+          {
+            "country": "United Arab Emirates",
+            "tone": "neutral"
+          },
+          {
+            "country": "Saudi Arabia",
+            "tone": "neutral"
+          },
+          {
+            "country": "Qatar",
+            "tone": "neutral"
+          }
+        ],
+        "source": "AP, CNBC"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f25"
+      ],
+      "narration": "By late October, Brent crude, the global oil benchmark, was trading near one hundred and eighteen dollars a barrel, according to Al Jazeera. When oil costs that much, it doesn't just hit petrol prices. It raises the cost of shipping, farming, plastics and almost everything that has to be made or moved.",
+      "props": {
+        "value": 118,
+        "prefix": "$",
+        "decimals": 0,
+        "label": "Brent crude per barrel, late October 2026",
+        "tone": "down",
+        "note": "Source: Al Jazeera"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f12"
+      ],
+      "narration": "In the euro area, energy prices in November were almost eighteen percent higher than a year earlier, according to figures reported by CNBC.",
+      "props": {
+        "value": 17.9,
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 1,
+        "label": "Euro area energy prices, November, year on year",
+        "tone": "down",
+        "note": "Source: CNBC"
+      }
+    },
+    {
+      "type": "barchart",
+      "facts": [
+        "f12"
+      ],
+      "narration": "And it spread. Euro area inflation started the year at one point seven percent. By November it was three point seven, CNBC reported. That is far above the two percent target.",
+      "props": {
+        "title": "Euro area inflation, 2026",
+        "bars": [
+          {
+            "label": "Target",
+            "value": 2,
+            "display": "2%",
+            "tone": "neutral"
+          },
+          {
+            "label": "Start of 2026",
+            "value": 1.7,
+            "display": "1.7%",
+            "tone": "accent"
+          },
+          {
+            "label": "November",
+            "value": 3.7,
+            "display": "3.7%",
+            "tone": "down"
+          }
+        ],
+        "source": "CNBC"
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [],
+      "narration": "Now, a rate hike doesn't make oil any cheaper. Central banks can't drill wells or reopen shipping lanes. What they fear is the second round. Companies pass higher costs on to customers. Workers, seeing their bills rise, ask for bigger pay rises. And companies raise prices again to cover those wages.",
+      "props": {
+        "title": "The second-round spiral",
+        "items": [
+          "Energy costs jump",
+          "Companies raise prices",
+          "Workers ask for bigger pay rises",
+          "Companies raise prices again"
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [],
+      "narration": "Higher interest rates make borrowing more expensive and cool spending, which makes that spiral harder to get going. The goal is to stop a one-off jump in energy prices from turning into permanent inflation.",
+      "props": {
+        "title": "What a rate hike does",
+        "items": [
+          "Borrowing gets more expensive",
+          "Spending and hiring cool down",
+          "Firms find it harder to raise prices",
+          "A one-off jump stays one-off"
+        ]
+      }
+    },
+    {
+      "type": "chapter",
+      "chapter": "Europe hikes again",
+      "facts": [],
+      "narration": "So what did Europe decide?",
+      "props": {
+        "number": 2,
+        "title": "Europe hikes again"
+      }
+    },
+    {
+      "type": "quote",
+      "facts": [
+        "f10"
+      ],
+      "narration": "In its statement, the European Central Bank said the energy shock that started in March has proved more persistent. In plain language, it is lasting longer than they had hoped, and it is seeping into the wider economy.",
+      "props": {
+        "text": "The energy shock that started in March has proved more persistent",
+        "author": "European Central Bank",
+        "role": "Policy statement, 17 December 2026 (via CNBC)"
+      }
+    },
+    {
+      "type": "headline",
+      "facts": [
+        "f7"
+      ],
+      "narration": "On December seventeenth, the ECB raised all three of its key rates by a quarter point. Its deposit rate is now two point seven five percent.",
+      "props": {
+        "source": "ECB decision",
+        "date": "17 December 2026",
+        "headline": "ECB raises key rates by 25 basis points; deposit rate now 2.75%",
+        "dek": "Main refinancing 2.90%, marginal lending 3.15%, effective 23 December."
+      }
+    },
+    {
+      "type": "barchart",
+      "facts": [
+        "f8",
+        "f7"
+      ],
+      "narration": "That's the third hike this year. The deposit rate went to two point two five percent after the June meeting, two point five after September, and two point seven five now. For savers in the euro area, that means slightly better returns. For anyone with a variable-rate loan, it means higher payments.",
+      "props": {
+        "title": "ECB deposit rate after each 2026 hike",
+        "bars": [
+          {
+            "label": "June",
+            "value": 2.25,
+            "display": "2.25%",
+            "tone": "accent"
+          },
+          {
+            "label": "September",
+            "value": 2.5,
+            "display": "2.50%",
+            "tone": "accent"
+          },
+          {
+            "label": "December",
+            "value": 2.75,
+            "display": "2.75%",
+            "tone": "up"
+          }
+        ],
+        "source": "StockAnalysis, Admiral Markets"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f9"
+      ],
+      "narration": "And this may not be over quickly. The ECB's own staff now expect inflation to average three point one percent this year and next, and not to get back to the two percent target until twenty twenty-nine.",
+      "props": {
+        "value": 3.1,
+        "suffix": "%",
+        "decimals": 1,
+        "label": "ECB staff forecast: average inflation in 2026 and 2027",
+        "tone": "down",
+        "note": "Back to the 2% target only in 2029"
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [
+        "f11",
+        "f23"
+      ],
+      "narration": "There's also a changing of the guard. Christine Lagarde's term as president ends in February, and Pablo Hernández de Cos takes over. Deutsche Bank's chief European economist, Mark Wall, said this is likely the last hike of the cycle. The ECB itself says it is not pre-committing to any particular path.",
+      "props": {
+        "title": "What comes next for the ECB",
+        "items": [
+          "Lagarde's term ends in February",
+          "Pablo Hernández de Cos takes over",
+          "Deutsche Bank: likely the last hike",
+          "ECB: no pre-commitment on rates"
+        ]
+      }
+    },
+    {
+      "type": "chapter",
+      "chapter": "Britain's one-vote hold",
+      "facts": [],
+      "narration": "Across the Channel, the story took a surprise turn.",
+      "props": {
+        "number": 3,
+        "title": "Britain's one-vote hold"
+      }
+    },
+    {
+      "type": "headline",
+      "facts": [
+        "f1",
+        "f2"
+      ],
+      "narration": "The same day, the Bank of England kept its rate at four percent. That surprised a lot of people. Before the meeting, markets had priced in more than an eighty percent chance of a hike, according to CNBC.",
+      "props": {
+        "source": "Bank of England",
+        "date": "17 December 2026",
+        "headline": "Bank of England holds Bank Rate at 4%",
+        "dek": "Markets had expected a rise to 4.25%."
+      }
+    },
+    {
+      "type": "barchart",
+      "facts": [
+        "f1"
+      ],
+      "narration": "And it was close. The vote was five to four. Governor Andrew Bailey and four colleagues voted to hold. The other four members wanted to go to four and a quarter percent. One vote made the difference.",
+      "props": {
+        "title": "Bank of England vote, 17 December",
+        "bars": [
+          {
+            "label": "Hold at 4%",
+            "value": 5,
+            "display": "5 votes",
+            "tone": "neutral"
+          },
+          {
+            "label": "Hike to 4.25%",
+            "value": 4,
+            "display": "4 votes",
+            "tone": "up"
+          }
+        ],
+        "source": "Bank of England"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f5"
+      ],
+      "narration": "So why did the Bank change its mind? According to the Bank itself, since its November forecasts, Brent crude is down twenty-three percent, and wholesale gas is down eighteen percent. Energy was the main reason for the November hike, so when energy prices fell back, the case for another hike got weaker.",
+      "props": {
+        "value": 23,
+        "prefix": "−",
+        "suffix": "%",
+        "decimals": 0,
+        "label": "Brent crude since the Bank's November forecast",
+        "tone": "up",
+        "note": "Wholesale gas down 18%, the Bank says"
+      }
+    },
+    {
+      "type": "barchart",
+      "facts": [
+        "f4"
+      ],
+      "narration": "That changed the outlook. In November, the Bank expected UK inflation to peak around five percent. Now it sees a peak around four percent by the middle of next year. November's actual figure was three point six.",
+      "props": {
+        "title": "UK inflation: expected peak",
+        "bars": [
+          {
+            "label": "Nov forecast",
+            "value": 5,
+            "display": "~5%",
+            "tone": "down"
+          },
+          {
+            "label": "Dec forecast",
+            "value": 4,
+            "display": "~4%",
+            "tone": "accent"
+          },
+          {
+            "label": "Latest (Nov)",
+            "value": 3.6,
+            "display": "3.6%",
+            "tone": "neutral"
+          }
+        ],
+        "source": "Bank of England"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f20"
+      ],
+      "narration": "But households aren't out of the woods yet. According to the Bank, Ofgem's energy price cap is rising about twenty-six percent for January to March, to two thousand one hundred and sixty-six pounds. Wholesale prices take time to reach household bills.",
+      "props": {
+        "value": 2166,
+        "prefix": "£",
+        "decimals": 0,
+        "label": "Ofgem price cap, January to March",
+        "tone": "down",
+        "note": "Up about 26%, the Bank says"
+      }
+    },
+    {
+      "type": "quote",
+      "facts": [
+        "f21"
+      ],
+      "narration": "And the members who wanted to hike haven't gone away. Catherine Mann, one of the four who voted for a rise, said that a further quarter point increase now is the next best option. With the committee split almost down the middle, every new data release matters.",
+      "props": {
+        "text": "A further 25 basis point increase now is the next best option.",
+        "author": "Catherine Mann",
+        "role": "Monetary Policy Committee, Bank of England"
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [
+        "f3",
+        "f6"
+      ],
+      "narration": "The Bank raised rates once already, in November, from three point seven five to four percent, its first rise since twenty twenty-three. Its minutes say another increase as soon as February is possible.",
+      "props": {
+        "title": "Where Britain stands",
+        "items": [
+          "Nov 2026: first hike since 2023, to 4%",
+          "Dec 2026: hold, by one vote",
+          "Minutes: a February rise is possible",
+          "Next decision: 4 February 2027"
+        ]
+      }
+    },
+    {
+      "type": "chapter",
+      "chapter": "Japan's big turn",
+      "facts": [],
+      "narration": "Now to the move that may matter most of all.",
+      "props": {
+        "number": 4,
+        "title": "Japan's big turn"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f13",
+        "f14"
+      ],
+      "narration": "On December eighteenth, the Bank of Japan raised its policy rate to around one and a half percent. That's its highest level since nineteen ninety-five. For a country that spent most of the last thirty years fighting falling prices, that is a remarkable shift.",
+      "props": {
+        "value": 1.5,
+        "suffix": "%",
+        "decimals": 1,
+        "label": "Bank of Japan policy rate",
+        "tone": "up",
+        "note": "Highest since 1995. Vote: 7–2"
+      }
+    },
+    {
+      "type": "linechart",
+      "facts": [
+        "f16",
+        "f15"
+      ],
+      "narration": "For years, Japan actually had negative interest rates. It finally ended them in March twenty twenty-four. Since then, it has raised rates step by step. A quarter percent, then a half, then three quarters. One percent in June, one and a quarter in September, and now one and a half percent.",
+      "props": {
+        "title": "Bank of Japan policy rate after each hike",
+        "suffix": "%",
+        "decimals": 2,
+        "points": [
+          {
+            "label": "Jul 2024",
+            "value": 0.25
+          },
+          {
+            "label": "Jan 2025",
+            "value": 0.5
+          },
+          {
+            "label": "Dec 2025",
+            "value": 0.75
+          },
+          {
+            "label": "Jun 2026",
+            "value": 1.0
+          },
+          {
+            "label": "Sep 2026",
+            "value": 1.25
+          },
+          {
+            "label": "Dec 2026",
+            "value": 1.5
+          }
+        ],
+        "annotations": [
+          {
+            "index": 5,
+            "text": "Highest since 1995"
+          }
+        ],
+        "source": "Bank of Japan, InterestRateDecision.com"
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [
+        "f22"
+      ],
+      "narration": "Why now? The Bank says expensive oil and a weaker yen have pushed up costs. Firms have been raising both wages and prices. And there's a risk that inflation overshoots its two percent target. In other words, Japan finally has the kind of inflation it spent decades wishing for, and now it has to keep it under control.",
+      "props": {
+        "title": "Why Japan says it is hiking",
+        "items": [
+          "High crude oil prices",
+          "A weaker yen raising import costs",
+          "Firms raising wages and prices",
+          "Risk of inflation above 2%"
+        ]
+      }
+    },
+    {
+      "type": "quote",
+      "facts": [
+        "f13"
+      ],
+      "narration": "And Japan isn't finished. In its statement, the Bank says it will continue to raise the policy interest rate. Not everyone agreed with this step: two of the nine board members, Asada Toichiro and Sato Ayano, voted against it.",
+      "props": {
+        "text": "The Bank will continue to raise the policy interest rate",
+        "author": "Bank of Japan",
+        "role": "Statement on monetary policy, 18 December 2026"
+      }
+    },
+    {
+      "type": "bignumber",
+      "facts": [
+        "f17"
+      ],
+      "narration": "Markets weren't convinced the next step would come quickly. During Governor Ueda's press conference, the yen gave back its gains, and the dollar climbed back above one hundred and sixty-one yen, Babypips reported. A weaker yen makes imports, especially energy, more expensive for Japan.",
+      "props": {
+        "value": 161,
+        "decimals": 0,
+        "label": "Yen per US dollar during Ueda's press conference",
+        "tone": "down",
+        "note": "Ueda would not say when the next hike comes"
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [],
+      "narration": "So why does Japan matter so much to the rest of the world? For decades, Japanese interest rates were close to zero. That made the yen a cheap currency to borrow. Investors borrowed in yen and put the money into higher-yielding assets abroad. This is called the carry trade. Every Japanese hike makes that trade a little less attractive, and when investors rush to unwind it, markets far from Tokyo can move very fast.",
+      "props": {
+        "title": "Why Japan matters globally",
+        "items": [
+          "Near-zero rates made the yen cheap to borrow",
+          "Investors used it to buy assets abroad",
+          "Higher Japanese rates squeeze that trade",
+          "When it unwinds, markets can move fast"
+        ]
+      }
+    },
+    {
+      "type": "chapter",
+      "chapter": "What happens next",
+      "facts": [],
+      "narration": "So where does this leave us?",
+      "props": {
+        "number": 5,
+        "title": "What happens next"
+      }
+    },
+    {
+      "type": "barchart",
+      "facts": [
+        "f18",
+        "f1",
+        "f7",
+        "f13"
+      ],
+      "narration": "Here's the scoreboard after December. The United States at four to four and a quarter percent. Britain at four. The euro area's deposit rate at two point seven five. And Japan at one and a half. Different levels, but three of the four moving in the same direction.",
+      "props": {
+        "title": "Policy rates after December's decisions",
+        "bars": [
+          {
+            "label": "United States",
+            "value": 4.25,
+            "display": "4.00–4.25%",
+            "tone": "accent"
+          },
+          {
+            "label": "United Kingdom",
+            "value": 4,
+            "display": "4%",
+            "tone": "neutral"
+          },
+          {
+            "label": "Euro area",
+            "value": 2.75,
+            "display": "2.75%",
+            "tone": "accent"
+          },
+          {
+            "label": "Japan",
+            "value": 1.5,
+            "display": "1.5%",
+            "tone": "up"
+          }
+        ],
+        "source": "Fed, Bank of England, ECB, Bank of Japan"
+      }
+    },
+    {
+      "type": "timeline",
+      "facts": [
+        "f11",
+        "f6",
+        "f9"
+      ],
+      "narration": "So what are the dates to watch? In February, Lagarde hands over the ECB to her successor. On February fourth, the Bank of England decides again, with a hike on the table. And the ECB doesn't see inflation back at its target until twenty twenty-nine. That is a long time to wait.",
+      "props": {
+        "title": "Dates to watch",
+        "events": [
+          {
+            "date": "Feb 2027",
+            "text": "Lagarde hands the ECB to Hernández de Cos"
+          },
+          {
+            "date": "4 Feb 2027",
+            "text": "Bank of England decision; a hike is possible"
+          },
+          {
+            "date": "2029",
+            "text": "ECB sees inflation back at 2%"
+          }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "facts": [
+        "f19"
+      ],
+      "narration": "The biggest unknown is energy. If oil and gas keep falling, this round of hikes may be close to over. If the disruption in the Gulf flares up again, central banks could be forced to go further, even as their economies slow. And watch wages: if pay keeps chasing prices, rates may stay higher for longer.",
+      "props": {
+        "title": "The big unknowns",
+        "items": [
+          "Do oil and gas prices keep falling?",
+          "Does the Gulf disruption ease or flare up?",
+          "Do wages keep chasing prices?",
+          "How far does Japan go?"
+        ]
+      }
+    },
+    {
+      "type": "outro",
+      "facts": [],
+      "narration": "The age of near-zero interest rates isn't coming back any time soon. If you want to understand the next move before it happens, subscribe, and we'll break down every major decision as it lands. None of this is financial advice.",
+      "props": {
+        "title": "Rates are rising again",
+        "cta": "Subscribe for the next decision"
+      }
+    }
+  ]
+}

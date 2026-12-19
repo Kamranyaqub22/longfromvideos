@@ -1,0 +1,418 @@
+{
+  "topic": "December 2026: the Fed, ECB and Bank of Japan raise rates while the Bank of England holds by one vote, driven by the 2026 energy shock",
+  "researchedAt": "2026-12-19",
+  "facts": [
+    {
+      "id": "f1",
+      "claim": "On 17 December 2026 the Bank of England held Bank Rate at 4% by a 5–4 vote; four members (Greene, Lombardelli, Mann, Pill) voted to raise it to 4.25%. Governor Andrew Bailey voted to hold.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "ABC News (AP)",
+          "url": "https://abcnews.com/Business/wireStory/bank-england-expected-raise-interest-rates-decision-set-138997358",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "claim": "Markets had priced in more than an 80% chance of a Bank of England rate hike before the December decision.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f3",
+      "claim": "On 5 November 2026 the Bank of England raised Bank Rate from 3.75% to 4%, its first increase since August 2023.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Associated Press (via Local10)",
+          "url": "https://www.local10.com/news/world/2026/12/17/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "MTA",
+          "url": "https://www.mta.org.uk/resources/monetary-policy-committee-interest-rate-decision-december-2026/",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f4",
+      "claim": "UK CPI inflation was 3.6% in November 2026. The Bank of England now expects inflation to peak at around 4% by the middle of 2027, versus a peak of around 5% expected in November.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Associated Press (via Local10)",
+          "url": "https://www.local10.com/news/world/2026/12/17/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f5",
+      "claim": "The Bank of England says Brent crude spot prices are down 23% and UK wholesale gas down 18% since its November Monetary Policy Report conditioning period.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": "Primary source (BoE minutes)."
+    },
+    {
+      "id": "f6",
+      "claim": "Bank of England minutes say a further increase as soon as February is possible; the next decision is on 4 February 2027.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Associated Press (via Local10)",
+          "url": "https://www.local10.com/news/world/2026/12/17/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f7",
+      "claim": "On 17 December 2026 the ECB raised its three key interest rates by 25 basis points: deposit facility 2.75%, main refinancing 2.90%, marginal lending 3.15%, effective 23 December 2026. It was the third hike of 2026.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Babypips",
+          "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Guangming Online",
+          "url": "https://en.gmw.cn/2026-12/18/content_39161002.htm",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "f8",
+      "claim": "ECB deposit facility rate in 2026: 2.25% after the 11 June decision, 2.50% after the 10 September decision, 2.75% after the 17 December decision.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Admiral Markets",
+          "url": "https://admiralmarkets.com/analytics/traders-blog/ecb-rate-hike-2-75-savings-deposits-loans",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f9",
+      "claim": "ECB staff project inflation averaging 3.1% in 2026 and 2027, returning to the 2% target in 2029.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/ecb-rate-hike-deposit-rate-rises-to-275-in-third-2026-increase-inflation-target-pushed-to-2029",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/ecb-raises-rates-december-2026/",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f10",
+      "claim": "The ECB said: \"The energy shock that started in March has proved more persistent\".",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": "Exact wording as quoted by CNBC."
+    },
+    {
+      "id": "f11",
+      "claim": "Christine Lagarde's term as ECB President ends in February 2027; Pablo Hernández de Cos takes over.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/europe/20261218/3587d959f7034b7a899612d7dd574a77/c.html",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "f12",
+      "claim": "Euro area energy prices were up 17.9% year on year in November 2026 and headline inflation was 3.7%; the bloc started 2026 at 1.7%. The ECB's target is 2%.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f13",
+      "claim": "On 18 December 2026 the Bank of Japan raised its policy rate (uncollateralized overnight call rate) to around 1.5%, by a 7–2 vote, effective 21 December 2026. Dissenters: Asada Toichiro and Sato Ayano. The statement says the Bank will continue to raise the policy interest rate.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Babypips",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "UPI (via NewsBreak)",
+          "url": "https://www.newsbreak.com/upi-news-510013/5078681367165-bank-of-japan-raises-interest-rate-to-31-year-high-of-1-5",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "f14",
+      "claim": "At 1.5%, the Bank of Japan's policy rate is at its highest level since 1995.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "UPI (via NewsBreak)",
+          "url": "https://www.newsbreak.com/upi-news-510013/5078681367165-bank-of-japan-raises-interest-rate-to-31-year-high-of-1-5",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Babypips",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "f15",
+      "claim": "Bank of Japan policy rate after each hike: 0.25% (July 2024), 0.5% (January 2025), 0.75% (December 2025), 1.0% (June 2026), 1.25% (September 2026), 1.5% (December 2026).",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "InterestRateDecision.com",
+          "url": "https://interestratedecision.com/boj/rate-history/"
+        },
+        {
+          "outlet": "Blaze Trends",
+          "url": "https://blazetrends.com/bank-of-japan-raises-interest-rate-to-1-5-in-third-hike-of-2026/",
+          "date": "2026-12-18"
+        },
+        {
+          "outlet": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": "Earlier steps from rate-history sites; latest step from the BoJ statement."
+    },
+    {
+      "id": "f16",
+      "claim": "The Bank of Japan ended negative interest rates in March 2024.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "InterestRateDecision.com",
+          "url": "https://interestratedecision.com/boj/rate-history/"
+        },
+        {
+          "outlet": "NewTrading",
+          "url": "https://www.newtrading.io/japan-interest-rate/"
+        }
+      ]
+    },
+    {
+      "id": "f17",
+      "claim": "During Governor Ueda's press conference the yen gave back its gains and USD/JPY climbed back above 161; Ueda would not say when the next hike would come.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Babypips",
+          "url": "https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "f18",
+      "claim": "On 9 December 2026 the US Federal Reserve raised its target range by 25 basis points to 4.00%–4.25%, its second hike of 2026.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "Advisor Perspectives",
+          "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026",
+          "date": "2026-12-09"
+        },
+        {
+          "outlet": "PCBB",
+          "url": "https://www.pcbb.com/industry-insights/economy/2026-12-09-fomc-december-2026",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "f19",
+      "claim": "Oil and gas prices jumped after the US and Israel launched strikes on Iran on 28 February 2026, and disruption in the Strait of Hormuz has squeezed global energy supplies.",
+      "status": "verified",
+      "sources": [
+        {
+          "outlet": "Associated Press (via Local10)",
+          "url": "https://www.local10.com/news/world/2026/12/17/bank-of-england-keeps-main-interest-rate-at-4-after-a-sharp-retreat-in-energy-prices/",
+          "date": "2026-12-17"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f20",
+      "claim": "Ofgem's energy price cap for January to March is rising by about 26%, to £2,166, the Bank of England notes.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f21",
+      "claim": "Catherine Mann, who voted for a hike, said: \"A further 25 basis point increase now is the next best option.\"",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Bank of England",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "date": "2026-12-17"
+        }
+      ],
+      "notes": "Verbatim from BoE minutes."
+    },
+    {
+      "id": "f22",
+      "claim": "The Bank of Japan says high crude oil prices and the depreciation of the yen have pushed up costs, firms have been shifting toward raising wages and prices, and there is a risk inflation deviates above the 2% target.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Bank of Japan",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": "Primary source (BoJ statement)."
+    },
+    {
+      "id": "f23",
+      "claim": "Deutsche Bank's chief European economist Mark Wall said the December move is likely the last hike under Lagarde and the last of the current cycle.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f24",
+      "claim": "The Federal Reserve signalled it could raise rates two more times in 2027.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "f25",
+      "claim": "Brent crude was trading near $118 a barrel in late October 2026.",
+      "status": "single-source",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026",
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  ]
+}

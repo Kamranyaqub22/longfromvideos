@@ -54,10 +54,28 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
       const tiny = x1 - x0 < 16 && y1 - y0 < 16;
       const at = projection(anchor(h.c));
       // Label sits just above the country (or its marker) instead of covering it.
-      const top = tiny && at ? at[1] - 22 : path.bounds(mainland(h.c))[0][1];
-      const labelAt: [number, number] | null = at ? [at[0], Math.max(34, top - 34)] : null;
-      return { d: path(h.c) ?? "", tone: h.tone, label: h.label, at, labelAt, tiny };
+      const [[, mTop], [, mBottom]] = path.bounds(mainland(h.c));
+      const top = tiny && at ? at[1] - 22 : mTop;
+      const bottom = tiny && at ? at[1] + 22 : mBottom;
+      return { d: path(h.c) ?? "", tone: h.tone, label: h.label, at, labelAt: null as [number, number] | null, tiny, top, bottom };
     });
+    // Highlight labels sit just above their country; if that hits an earlier label
+    // (neighbours like the UK and Germany), try below it, then further out, then sideways.
+    const placed: Box[] = [];
+    for (const h of hlPaths) {
+      if (!h.label || !h.at) continue;
+      const x = h.at[0];
+      const w = labelWidth(h.label);
+      const above = Math.max(34, h.top - 34);
+      const below = Math.min(H - 34, h.bottom + 34);
+      const candidates: [number, number][] = [
+        [x, above], [x, below], [x, Math.max(34, above - 64)], [x, Math.min(H - 34, below + 64)],
+        [x - w / 2 - 20, above], [x + w / 2 + 20, above], [x - w / 2 - 20, below], [x + w / 2 + 20, below],
+      ];
+      const pick = candidates.find(([cx, cy]) => !placed.some((o) => overlaps(o, box(cx, cy, h.label!)))) ?? candidates[0];
+      h.labelAt = pick;
+      placed.push(box(pick[0], pick[1], h.label));
+    }
 
     // Great-circle arcs, sampled; split where the projection wraps around the map edge.
     const rtPaths = rt.map((r) => {
@@ -71,7 +89,6 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
       return { ...r, pts, segs };
     });
     // Route labels: try points along the arc, take the first that doesn't hit another label.
-    const placed = hlPaths.filter((h) => h.label && h.labelAt).map((h) => box(h.labelAt![0], h.labelAt![1], h.label!));
     const rtLabels = rtPaths.map((r) => {
       if (!r.label) return null;
       for (const f of [0.5, 0.35, 0.65, 0.2, 0.8]) {
@@ -136,7 +153,7 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
           return h.label && h.labelAt && frame >= at ? <Label key={i} x={h.labelAt[0]} y={h.labelAt[1]} text={h.label} color={toneColor(h.tone)} /> : null;
         })}
       </svg>
-      <SourceNote>{source ? `${source} · Map: Natural Earth` : "Map: Natural Earth"}</SourceNote>
+      <SourceNote>{source ? `${source} · map data: Natural Earth` : "Natural Earth (map data)"}</SourceNote>
     </>
   );
 };
