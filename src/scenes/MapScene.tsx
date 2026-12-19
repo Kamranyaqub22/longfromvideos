@@ -1,10 +1,9 @@
 import { useMemo } from "react";
 import { geoGraticule10, geoInterpolate, geoNaturalEarth1, geoPath } from "d3-geo";
 import type { Feature, MultiPoint } from "geojson";
-import { interpolate, useCurrentFrame } from "remotion";
+import { Easing, interpolate, useCurrentFrame } from "remotion";
 import type { SceneOf } from "../schema";
-import { useSceneDuration } from "../components/SceneContext";
-import { staggerFrame } from "../components/anim";
+import { useCueFrames } from "../components/SceneContext";
 import { anchor, centreLongitude, countries, getCountry, mainland } from "../lib/geo";
 import { C, body, toneColor } from "../theme";
 import { SourceNote, Title } from "./common";
@@ -18,8 +17,9 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
   const frame = useCurrentFrame();
-  const duration = useSceneDuration();
   const { title, view, highlights, routes, source } = scene.props;
+  // Countries light up and routes draw as the narration names them (even stagger otherwise).
+  const starts = useCueFrames([...highlights.map((h) => h.country), ...routes.map((r) => `${r.from} ${r.to}`)], { share: 0.6, lead: 10, ordered: false, latest: 0.6 });
   const H = title ? 600 : 720;
 
   const geo = useMemo(() => {
@@ -102,7 +102,6 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
     return { base, graticule, sphere, hlPaths, rtPaths, rtLabels };
   }, [highlights, routes, view, H]);
 
-  const n = geo.hlPaths.length + geo.rtPaths.length;
   const mapIn = interpolate(frame, [0, 15], [0, 1], clamp);
 
   return (
@@ -115,11 +114,19 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
           <path key={i} d={d} fill="#1e2840" stroke="#33405e" strokeWidth={0.7} />
         ))}
         {geo.hlPaths.map((h, i) => {
-          const t = interpolate(frame, [staggerFrame(i, n, duration, 0.6, 10), staggerFrame(i, n, duration, 0.6, 10) + 15], [0, 1], clamp);
+          const start = starts[i];
+          const t = interpolate(frame, [start, start + 15], [0, 1], clamp);
           const pulse = 1 + 0.25 * Math.sin((frame / 30) * Math.PI * 2);
+          // One ripple from the country's anchor when it lights up.
+          const ripple = interpolate(frame, [start, start + 30], [0, 1], clamp);
+          // Brief bright flash on reveal, settling to the normal fill.
+          const flash = interpolate(frame, [start, start + 8, start + 22], [0, 1, 0.85], clamp);
           return (
             <g key={i}>
-              <path d={h.d} fill={toneColor(h.tone)} fillOpacity={0.85 * t} stroke={toneColor(h.tone)} strokeWidth={1.5} strokeOpacity={t} />
+              <path d={h.d} fill={toneColor(h.tone)} fillOpacity={flash} stroke={toneColor(h.tone)} strokeWidth={1.5 + 3 * (1 - ripple) * t} strokeOpacity={t} />
+              {h.at && ripple > 0 && ripple < 1 ? (
+                <circle cx={h.at[0]} cy={h.at[1]} r={20 + 90 * ripple} fill="none" stroke={toneColor(h.tone)} strokeWidth={4} opacity={(1 - ripple) * 0.9} />
+              ) : null}
               {h.tiny && h.at ? (
                 <circle cx={h.at[0]} cy={h.at[1]} r={16 * pulse * t} fill={toneColor(h.tone)} fillOpacity={0.35} stroke={toneColor(h.tone)} strokeWidth={4} opacity={t} />
               ) : null}
@@ -127,7 +134,7 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
           );
         })}
         {geo.rtPaths.map((r, i) => {
-          const start = staggerFrame(geo.hlPaths.length + i, n, duration, 0.6, 10);
+          const start = starts[geo.hlPaths.length + i];
           const t = interpolate(frame, [start, start + 40], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 3 });
           const upto = Math.max(1, Math.round(t * (r.pts.length - 1)));
           let left = upto;
@@ -144,13 +151,15 @@ export const MapScene: React.FC<{ scene: SceneOf<"map"> }> = ({ scene }) => {
               })}
               {t > 0 ? <circle cx={r.pts[0][0]} cy={r.pts[0][1]} r={9} fill={C.text} /> : null}
               {t > 0 ? <circle cx={head[0]} cy={head[1]} r={12} fill={color} stroke={C.bg} strokeWidth={3} /> : null}
-              {r.label && geo.rtLabels[i] && t >= 1 ? <Label x={geo.rtLabels[i]![0]} y={geo.rtLabels[i]![1]} text={r.label} color={color} /> : null}
+              {r.label && geo.rtLabels[i] && t >= 1 ? <Label x={geo.rtLabels[i]![0]} y={geo.rtLabels[i]![1]} text={r.label} color={color} pop={interpolate(frame, [start + 40, start + 50], [0, 1], clamp)} /> : null}
             </g>
           );
         })}
         {geo.hlPaths.map((h, i) => {
-          const at = staggerFrame(i, n, duration, 0.6, 10) + 12;
-          return h.label && h.labelAt && frame >= at ? <Label key={i} x={h.labelAt[0]} y={h.labelAt[1]} text={h.label} color={toneColor(h.tone)} /> : null;
+          const at = starts[i] + 10;
+          return h.label && h.labelAt && frame >= at ? (
+            <Label key={i} x={h.labelAt[0]} y={h.labelAt[1]} text={h.label} color={toneColor(h.tone)} pop={interpolate(frame, [at, at + 10], [0, 1], { ...clamp, easing: Easing.out(Easing.back(2)) })} />
+          ) : null;
         })}
       </svg>
       <SourceNote>{source ? `${source} · map data: Natural Earth` : "Natural Earth (map data)"}</SourceNote>
@@ -166,11 +175,11 @@ const box = (x: number, y: number, text: string): Box => {
 };
 const overlaps = (a: Box, b: Box) => a.x0 < b.x1 && b.x0 < a.x1 && a.y0 < b.y1 && b.y0 < a.y1;
 
-const Label: React.FC<{ x: number; y: number; text: string; color: string }> = ({ x, y, text, color }) => {
+const Label: React.FC<{ x: number; y: number; text: string; color: string; pop?: number }> = ({ x, y, text, color, pop = 1 }) => {
   const w = labelWidth(text);
   const cx = Math.min(Math.max(x, w / 2 + 8), W - w / 2 - 8);
   return (
-    <g>
+    <g opacity={Math.min(1, pop)} transform={`translate(${cx} ${y}) scale(${0.6 + 0.4 * pop}) translate(${-cx} ${-y})`}>
       <rect x={cx - w / 2} y={y - 26} width={w} height={52} rx={12} fill={C.bg} stroke={color} strokeWidth={3} />
       <text x={cx} y={y + 10} textAnchor="middle" fill={C.text} fontFamily={body} fontWeight={800} fontSize={30}>
         {text}
