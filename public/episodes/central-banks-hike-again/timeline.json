@@ -1,0 +1,8457 @@
+{
+ "slug": "central-banks-hike-again",
+ "title": "Why the World's Central Banks Are Raising Rates Again",
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationInFrames": 19035,
+ "mock": true,
+ "scriptHash": "8aaa29b2ed355220",
+ "scenes": [
+  {
+   "type": "hook",
+   "narration": "In nine days, three of the world's most powerful central banks raised interest rates. A fourth missed by one vote. The world is hiking again. Why?",
+   "facts": [
+    "f18",
+    "f7",
+    "f13",
+    "f1"
+   ],
+   "chapter": "Intro",
+   "props": {
+    "lines": [
+     "Three rate hikes",
+     "Nine days",
+     "One vote short"
+    ],
+    "accent": "One vote short"
+   },
+   "audio": "",
+   "startFrame": 0,
+   "durationInFrames": 331,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "nine",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "days,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "three",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "of",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "the",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "world's",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "most",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "powerful",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "central",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "banks",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "raised",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "interest",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "rates.",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "A",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "fourth",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "missed",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "by",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "one",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "vote.",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "The",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "world",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "is",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "hiking",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "again.",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "Why?",
+     "start": 10.15,
+     "end": 10.49
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "narration": "It started in Washington. On December ninth, the Federal Reserve raised its rate range to four to four and a quarter percent. Eight days later, the European Central Bank raised again. The Bank of England held, but only just. And the next morning, the Bank of Japan pushed its rate to the highest level in three decades.",
+   "facts": [
+    "f18",
+    "f7",
+    "f1",
+    "f13",
+    "f14"
+   ],
+   "props": {
+    "title": "Nine days in December",
+    "events": [
+     {
+      "date": "9 Dec",
+      "text": "Federal Reserve hikes to 4.00–4.25%"
+     },
+     {
+      "date": "17 Dec",
+      "text": "ECB hikes, deposit rate 2.75%"
+     },
+     {
+      "date": "17 Dec",
+      "text": "Bank of England holds at 4%, vote 5–4"
+     },
+     {
+      "date": "18 Dec",
+      "text": "Bank of Japan hikes to 1.5%"
+     }
+    ]
+   },
+   "audio": "",
+   "startFrame": 331,
+   "durationInFrames": 707,
+   "words": [
+    {
+     "text": "It",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "started",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "in",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "Washington.",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "On",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "December",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "ninth,",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "the",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "Federal",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "Reserve",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "raised",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "its",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "rate",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "range",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "to",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "four",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "to",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "four",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "a",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "quarter",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "percent.",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "Eight",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "days",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "later,",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "European",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "Central",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "Bank",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "raised",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "again.",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "The",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "Bank",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "of",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "England",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "held,",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "but",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "only",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "just.",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "And",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "the",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "next",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "morning,",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "the",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "Bank",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "of",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "Japan",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "pushed",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "its",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "rate",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "to",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "the",
+     "start": 20.55,
+     "end": 20.89
+    },
+    {
+     "text": "highest",
+     "start": 20.95,
+     "end": 21.29
+    },
+    {
+     "text": "level",
+     "start": 21.35,
+     "end": 21.69
+    },
+    {
+     "text": "in",
+     "start": 21.75,
+     "end": 22.09
+    },
+    {
+     "text": "three",
+     "start": 22.15,
+     "end": 22.49
+    },
+    {
+     "text": "decades.",
+     "start": 22.55,
+     "end": 22.89
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "narration": "The Fed's move was its second hike of twenty twenty-six. And it didn't sound finished. According to CNBC, the Fed signalled it could raise rates two more times next year. For a central bank that was cutting not long ago, that is a big change of direction.",
+   "facts": [
+    "f18",
+    "f24"
+   ],
+   "props": {
+    "source": "Federal Reserve",
+    "date": "9 December 2026",
+    "headline": "Fed raises rates a quarter point to 4.00–4.25%, its second hike of 2026",
+    "dek": "CNBC: the Fed signalled two more rises are possible in 2027."
+   },
+   "audio": "",
+   "startFrame": 1038,
+   "durationInFrames": 587,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "Fed's",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "move",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "was",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "its",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "second",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "hike",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "of",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "twenty",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "twenty-six.",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "And",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "it",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "didn't",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "sound",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "finished.",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "According",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "to",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "CNBC,",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "the",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "Fed",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "signalled",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "it",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "could",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "raise",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "rates",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "two",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "more",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "times",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "next",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "year.",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "For",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "a",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "central",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "bank",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "that",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "was",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "cutting",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "not",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "long",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "ago,",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "that",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "is",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "a",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "big",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "change",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "of",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "direction.",
+     "start": 18.55,
+     "end": 18.89
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "narration": "Four central banks, on three continents, all fighting the same problem: prices that are not coming down fast enough. Each of them faced the same shock, but each one reached a slightly different answer. Those differences tell us a lot about where the global economy is heading.",
+   "facts": [
+    "f18",
+    "f7",
+    "f1",
+    "f13"
+   ],
+   "props": {
+    "title": "Four central banks, one week",
+    "view": "world",
+    "highlights": [
+     {
+      "country": "United States",
+      "tone": "up",
+      "label": "Fed: hike"
+     },
+     {
+      "country": "Germany",
+      "tone": "up",
+      "label": "ECB: hike"
+     },
+     {
+      "country": "United Kingdom",
+      "tone": "neutral",
+      "label": "BoE: hold"
+     },
+     {
+      "country": "Japan",
+      "tone": "up",
+      "label": "BoJ: hike"
+     }
+    ],
+    "routes": []
+   },
+   "audio": "",
+   "startFrame": 1625,
+   "durationInFrames": 587,
+   "words": [
+    {
+     "text": "Four",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "central",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "banks,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "on",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "three",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "continents,",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "all",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "fighting",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "the",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "same",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "problem:",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "prices",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "that",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "are",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "not",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "coming",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "down",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "fast",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "enough.",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "Each",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "of",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "them",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "faced",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "the",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "same",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "shock,",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "but",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "each",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "one",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "reached",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "a",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "slightly",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "different",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "answer.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "Those",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "differences",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "tell",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "us",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "a",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "lot",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "about",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "where",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "the",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "global",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "economy",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "is",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "heading.",
+     "start": 18.55,
+     "end": 18.89
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "So what changed, and what does it mean for your mortgage, your savings and the prices you pay? We'll answer four questions. What set off this new wave of hikes? Why did Britain blink at the last minute? Why might Japan's move matter most? And what should you watch next?",
+   "facts": [],
+   "props": {
+    "title": "What we'll answer",
+    "items": [
+     "What set off the new hikes?",
+     "Why did Britain hold by one vote?",
+     "Why is Japan's move so big?",
+     "What happens next?"
+    ]
+   },
+   "audio": "",
+   "startFrame": 2212,
+   "durationInFrames": 623,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "what",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "changed,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "and",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "what",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "does",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "it",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "mean",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "for",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "your",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "mortgage,",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "your",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "savings",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "the",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "prices",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "you",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "pay?",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "We'll",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "answer",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "four",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "questions.",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "What",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "set",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "off",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "this",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "new",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "wave",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "of",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "hikes?",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "Why",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "did",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "Britain",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "blink",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "at",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "last",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "minute?",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "Why",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "might",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "Japan's",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "move",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "matter",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "most?",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "And",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "what",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "should",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "you",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "watch",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "next?",
+     "start": 19.75,
+     "end": 20.09
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "narration": "To understand December, you have to go back to the end of February.",
+   "facts": [],
+   "chapter": "The energy shock",
+   "props": {
+    "number": 1,
+    "title": "The energy shock"
+   },
+   "audio": "",
+   "startFrame": 2835,
+   "durationInFrames": 189,
+   "words": [
+    {
+     "text": "To",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "understand",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "December,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "you",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "have",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "to",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "go",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "back",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "to",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "the",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "end",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "of",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "February.",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "narration": "On the twenty-eighth of February, the United States and Israel launched strikes on Iran. Shipping through the Strait of Hormuz, the narrow channel that a large share of the world's oil and gas passes through, was disrupted. Energy prices jumped almost immediately, and not just in the Middle East, but everywhere.",
+   "facts": [
+    "f19"
+   ],
+   "props": {
+    "title": "Where the shock began",
+    "view": "fit",
+    "highlights": [
+     {
+      "country": "Iran",
+      "tone": "down",
+      "label": "Strikes from 28 Feb"
+     },
+     {
+      "country": "Oman",
+      "tone": "neutral"
+     },
+     {
+      "country": "United Arab Emirates",
+      "tone": "neutral"
+     },
+     {
+      "country": "Saudi Arabia",
+      "tone": "neutral"
+     },
+     {
+      "country": "Qatar",
+      "tone": "neutral"
+     }
+    ],
+    "routes": [],
+    "source": "AP, CNBC"
+   },
+   "audio": "",
+   "startFrame": 3024,
+   "durationInFrames": 635,
+   "words": [
+    {
+     "text": "On",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "the",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "twenty-eighth",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "of",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "February,",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "the",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "United",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "States",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "and",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "Israel",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "launched",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "strikes",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "on",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "Iran.",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "Shipping",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "through",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "the",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "Strait",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "of",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "Hormuz,",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "narrow",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "channel",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "that",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "a",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "large",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "share",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "of",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "the",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "world's",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "oil",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "and",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "gas",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "passes",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "through,",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "was",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "disrupted.",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "Energy",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "prices",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "jumped",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "almost",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "immediately,",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "and",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "not",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "just",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "in",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "the",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "Middle",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "East,",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "but",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "everywhere.",
+     "start": 20.15,
+     "end": 20.49
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "By late October, Brent crude, the global oil benchmark, was trading near one hundred and eighteen dollars a barrel, according to Al Jazeera. When oil costs that much, it doesn't just hit petrol prices. It raises the cost of shipping, farming, plastics and almost everything that has to be made or moved.",
+   "facts": [
+    "f25"
+   ],
+   "props": {
+    "value": 118,
+    "prefix": "$",
+    "decimals": 0,
+    "label": "Brent crude per barrel, late October 2026",
+    "tone": "down",
+    "note": "Source: Al Jazeera"
+   },
+   "audio": "",
+   "startFrame": 3659,
+   "durationInFrames": 647,
+   "words": [
+    {
+     "text": "By",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "late",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "October,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "Brent",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "crude,",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "the",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "global",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "oil",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "benchmark,",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "was",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "trading",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "near",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "one",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "hundred",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "and",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "eighteen",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "dollars",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "a",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "barrel,",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "according",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "to",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "Al",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "Jazeera.",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "When",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "oil",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "costs",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "that",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "much,",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "it",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "doesn't",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "just",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "hit",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "petrol",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "prices.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "It",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "raises",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "the",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "cost",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "of",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "shipping,",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "farming,",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "plastics",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "and",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "almost",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "everything",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "that",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "has",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "to",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "be",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "made",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "or",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "moved.",
+     "start": 20.55,
+     "end": 20.89
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "In the euro area, energy prices in November were almost eighteen percent higher than a year earlier, according to figures reported by CNBC.",
+   "facts": [
+    "f12"
+   ],
+   "props": {
+    "value": 17.9,
+    "prefix": "+",
+    "suffix": "%",
+    "decimals": 1,
+    "label": "Euro area energy prices, November, year on year",
+    "tone": "down",
+    "note": "Source: CNBC"
+   },
+   "audio": "",
+   "startFrame": 4306,
+   "durationInFrames": 299,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "the",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "euro",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "area,",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "energy",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "prices",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "in",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "November",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "were",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "almost",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "eighteen",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "percent",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "higher",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "than",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "a",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "year",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "earlier,",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "according",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "to",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "figures",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "reported",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "by",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "CNBC.",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    }
+   ]
+  },
+  {
+   "type": "barchart",
+   "narration": "And it spread. Euro area inflation started the year at one point seven percent. By November it was three point seven, CNBC reported. That is far above the two percent target.",
+   "facts": [
+    "f12"
+   ],
+   "props": {
+    "title": "Euro area inflation, 2026",
+    "bars": [
+     {
+      "label": "Target",
+      "value": 2,
+      "display": "2%",
+      "tone": "neutral"
+     },
+     {
+      "label": "Start of 2026",
+      "value": 1.7,
+      "display": "1.7%",
+      "tone": "accent"
+     },
+     {
+      "label": "November",
+      "value": 3.7,
+      "display": "3.7%",
+      "tone": "down"
+     }
+    ],
+    "source": "CNBC"
+   },
+   "audio": "",
+   "startFrame": 4605,
+   "durationInFrames": 395,
+   "words": [
+    {
+     "text": "And",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "it",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "spread.",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "Euro",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "area",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "inflation",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "started",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "the",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "year",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "at",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "one",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "point",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "seven",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "percent.",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "By",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "November",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "it",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "was",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "three",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "point",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "seven,",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "CNBC",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "reported.",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "That",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "is",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "far",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "above",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "the",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "two",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "percent",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "target.",
+     "start": 12.15,
+     "end": 12.49
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "Now, a rate hike doesn't make oil any cheaper. Central banks can't drill wells or reopen shipping lanes. What they fear is the second round. Companies pass higher costs on to customers. Workers, seeing their bills rise, ask for bigger pay rises. And companies raise prices again to cover those wages.",
+   "facts": [],
+   "props": {
+    "title": "The second-round spiral",
+    "items": [
+     "Energy costs jump",
+     "Companies raise prices",
+     "Workers ask for bigger pay rises",
+     "Companies raise prices again"
+    ]
+   },
+   "audio": "",
+   "startFrame": 5000,
+   "durationInFrames": 635,
+   "words": [
+    {
+     "text": "Now,",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "a",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "rate",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "hike",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "doesn't",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "make",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "oil",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "any",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "cheaper.",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "Central",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "banks",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "can't",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "drill",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "wells",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "or",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "reopen",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "shipping",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "lanes.",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "What",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "they",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "fear",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "is",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "the",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "second",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "round.",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "Companies",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "pass",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "higher",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "costs",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "on",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "to",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "customers.",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "Workers,",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "seeing",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "their",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "bills",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "rise,",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "ask",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "for",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "bigger",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "pay",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "rises.",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "And",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "companies",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "raise",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "prices",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "again",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "to",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "cover",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "those",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "wages.",
+     "start": 20.15,
+     "end": 20.49
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "Higher interest rates make borrowing more expensive and cool spending, which makes that spiral harder to get going. The goal is to stop a one-off jump in energy prices from turning into permanent inflation.",
+   "facts": [],
+   "props": {
+    "title": "What a rate hike does",
+    "items": [
+     "Borrowing gets more expensive",
+     "Spending and hiring cool down",
+     "Firms find it harder to raise prices",
+     "A one-off jump stays one-off"
+    ]
+   },
+   "audio": "",
+   "startFrame": 5635,
+   "durationInFrames": 431,
+   "words": [
+    {
+     "text": "Higher",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "interest",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "rates",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "make",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "borrowing",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "more",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "expensive",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "and",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "cool",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "spending,",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "which",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "makes",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "that",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "spiral",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "harder",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "to",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "get",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "going.",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "The",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "goal",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "is",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "to",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "stop",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "a",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "one-off",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "jump",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "in",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "energy",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "prices",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "from",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "turning",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "into",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "permanent",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "inflation.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "narration": "So what did Europe decide?",
+   "facts": [],
+   "chapter": "Europe hikes again",
+   "props": {
+    "number": 2,
+    "title": "Europe hikes again"
+   },
+   "audio": "",
+   "startFrame": 6066,
+   "durationInFrames": 93,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "what",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "did",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "Europe",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "decide?",
+     "start": 1.75,
+     "end": 2.09
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "narration": "In its statement, the European Central Bank said the energy shock that started in March has proved more persistent. In plain language, it is lasting longer than they had hoped, and it is seeping into the wider economy.",
+   "facts": [
+    "f10"
+   ],
+   "props": {
+    "text": "The energy shock that started in March has proved more persistent",
+    "author": "European Central Bank",
+    "role": "Policy statement, 17 December 2026 (via CNBC)"
+   },
+   "audio": "",
+   "startFrame": 6159,
+   "durationInFrames": 479,
+   "words": [
+    {
+     "text": "In",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "its",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "statement,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "European",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "Central",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "Bank",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "said",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "the",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "energy",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "shock",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "that",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "started",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "in",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "March",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "has",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "proved",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "more",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "persistent.",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "In",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "plain",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "language,",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "it",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "is",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "lasting",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "longer",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "than",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "they",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "had",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "hoped,",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "and",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "it",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "is",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "seeping",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "into",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "wider",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "economy.",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "narration": "On December seventeenth, the ECB raised all three of its key rates by a quarter point. Its deposit rate is now two point seven five percent.",
+   "facts": [
+    "f7"
+   ],
+   "props": {
+    "source": "ECB decision",
+    "date": "17 December 2026",
+    "headline": "ECB raises key rates by 25 basis points; deposit rate now 2.75%",
+    "dek": "Main refinancing 2.90%, marginal lending 3.15%, effective 23 December."
+   },
+   "audio": "",
+   "startFrame": 6638,
+   "durationInFrames": 335,
+   "words": [
+    {
+     "text": "On",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "December",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "seventeenth,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "ECB",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "raised",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "all",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "three",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "of",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "its",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "key",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "rates",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "by",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "a",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "quarter",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "point.",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "Its",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "deposit",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "rate",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "is",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "now",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "two",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "point",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "seven",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "five",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "percent.",
+     "start": 10.15,
+     "end": 10.49
+    }
+   ]
+  },
+  {
+   "type": "barchart",
+   "narration": "That's the third hike this year. The deposit rate went to two point two five percent after the June meeting, two point five after September, and two point seven five now. For savers in the euro area, that means slightly better returns. For anyone with a variable-rate loan, it means higher payments.",
+   "facts": [
+    "f8",
+    "f7"
+   ],
+   "props": {
+    "title": "ECB deposit rate after each 2026 hike",
+    "bars": [
+     {
+      "label": "June",
+      "value": 2.25,
+      "display": "2.25%",
+      "tone": "accent"
+     },
+     {
+      "label": "September",
+      "value": 2.5,
+      "display": "2.50%",
+      "tone": "accent"
+     },
+     {
+      "label": "December",
+      "value": 2.75,
+      "display": "2.75%",
+      "tone": "up"
+     }
+    ],
+    "source": "StockAnalysis, Admiral Markets"
+   },
+   "audio": "",
+   "startFrame": 6973,
+   "durationInFrames": 647,
+   "words": [
+    {
+     "text": "That's",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "the",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "third",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "hike",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "this",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "year.",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "The",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "deposit",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "rate",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "went",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "to",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "two",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "point",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "two",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "five",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "percent",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "after",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "the",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "June",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "meeting,",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "two",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "point",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "five",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "after",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "September,",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "and",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "two",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "point",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "seven",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "five",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "now.",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "For",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "savers",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "in",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "the",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "euro",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "area,",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "that",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "means",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "slightly",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "better",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "returns.",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "For",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "anyone",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "with",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "a",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "variable-rate",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "loan,",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "it",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "means",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "higher",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "payments.",
+     "start": 20.55,
+     "end": 20.89
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "And this may not be over quickly. The ECB's own staff now expect inflation to average three point one percent this year and next, and not to get back to the two percent target until twenty twenty-nine.",
+   "facts": [
+    "f9"
+   ],
+   "props": {
+    "value": 3.1,
+    "suffix": "%",
+    "decimals": 1,
+    "label": "ECB staff forecast: average inflation in 2026 and 2027",
+    "tone": "down",
+    "note": "Back to the 2% target only in 2029"
+   },
+   "audio": "",
+   "startFrame": 7620,
+   "durationInFrames": 467,
+   "words": [
+    {
+     "text": "And",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "this",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "may",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "not",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "be",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "over",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "quickly.",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "The",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "ECB's",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "own",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "staff",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "now",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "expect",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "inflation",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "to",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "average",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "three",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "point",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "one",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "percent",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "this",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "year",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "and",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "next,",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "and",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "not",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "to",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "get",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "back",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "to",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "two",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "percent",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "target",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "until",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "twenty",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "twenty-nine.",
+     "start": 14.55,
+     "end": 14.89
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "There's also a changing of the guard. Christine Lagarde's term as president ends in February, and Pablo Hernández de Cos takes over. Deutsche Bank's chief European economist, Mark Wall, said this is likely the last hike of the cycle. The ECB itself says it is not pre-committing to any particular path.",
+   "facts": [
+    "f11",
+    "f23"
+   ],
+   "props": {
+    "title": "What comes next for the ECB",
+    "items": [
+     "Lagarde's term ends in February",
+     "Pablo Hernández de Cos takes over",
+     "Deutsche Bank: likely the last hike",
+     "ECB: no pre-commitment on rates"
+    ]
+   },
+   "audio": "",
+   "startFrame": 8087,
+   "durationInFrames": 635,
+   "words": [
+    {
+     "text": "There's",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "also",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "a",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "changing",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "of",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "the",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "guard.",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "Christine",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "Lagarde's",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "term",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "as",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "president",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "ends",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "in",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "February,",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "and",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "Pablo",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "Hernández",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "de",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "Cos",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "takes",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "over.",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "Deutsche",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "Bank's",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "chief",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "European",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "economist,",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "Mark",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "Wall,",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "said",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "this",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "is",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "likely",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "the",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "last",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "hike",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "of",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "the",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "cycle.",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "The",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "ECB",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "itself",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "says",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "it",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "is",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "not",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "pre-committing",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "to",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "any",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "particular",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "path.",
+     "start": 20.15,
+     "end": 20.49
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "narration": "Across the Channel, the story took a surprise turn.",
+   "facts": [],
+   "chapter": "Britain's one-vote hold",
+   "props": {
+    "number": 3,
+    "title": "Britain's one-vote hold"
+   },
+   "audio": "",
+   "startFrame": 8722,
+   "durationInFrames": 141,
+   "words": [
+    {
+     "text": "Across",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "the",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "Channel,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "story",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "took",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "a",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "surprise",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "turn.",
+     "start": 3.35,
+     "end": 3.69
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "narration": "The same day, the Bank of England kept its rate at four percent. That surprised a lot of people. Before the meeting, markets had priced in more than an eighty percent chance of a hike, according to CNBC.",
+   "facts": [
+    "f1",
+    "f2"
+   ],
+   "props": {
+    "source": "Bank of England",
+    "date": "17 December 2026",
+    "headline": "Bank of England holds Bank Rate at 4%",
+    "dek": "Markets had expected a rise to 4.25%."
+   },
+   "audio": "",
+   "startFrame": 8863,
+   "durationInFrames": 479,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "same",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "day,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "Bank",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "of",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "England",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "kept",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "its",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "rate",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "at",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "four",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "percent.",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "That",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "surprised",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "a",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "lot",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "of",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "people.",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "Before",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "meeting,",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "markets",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "had",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "priced",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "in",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "more",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "than",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "an",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "eighty",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "percent",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "chance",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "of",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "a",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "hike,",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "according",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "to",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "CNBC.",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    }
+   ]
+  },
+  {
+   "type": "barchart",
+   "narration": "And it was close. The vote was five to four. Governor Andrew Bailey and four colleagues voted to hold. The other four members wanted to go to four and a quarter percent. One vote made the difference.",
+   "facts": [
+    "f1"
+   ],
+   "props": {
+    "title": "Bank of England vote, 17 December",
+    "bars": [
+     {
+      "label": "Hold at 4%",
+      "value": 5,
+      "display": "5 votes",
+      "tone": "neutral"
+     },
+     {
+      "label": "Hike to 4.25%",
+      "value": 4,
+      "display": "4 votes",
+      "tone": "up"
+     }
+    ],
+    "source": "Bank of England"
+   },
+   "audio": "",
+   "startFrame": 9342,
+   "durationInFrames": 467,
+   "words": [
+    {
+     "text": "And",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "it",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "was",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "close.",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "The",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "vote",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "was",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "five",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "to",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "four.",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "Governor",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "Andrew",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "Bailey",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "four",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "colleagues",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "voted",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "to",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "hold.",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "The",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "other",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "four",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "members",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "wanted",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "to",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "go",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "to",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "four",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "a",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "quarter",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "percent.",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "One",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "vote",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "made",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "difference.",
+     "start": 14.55,
+     "end": 14.89
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "So why did the Bank change its mind? According to the Bank itself, since its November forecasts, Brent crude is down twenty-three percent, and wholesale gas is down eighteen percent. Energy was the main reason for the November hike, so when energy prices fell back, the case for another hike got weaker.",
+   "facts": [
+    "f5"
+   ],
+   "props": {
+    "value": 23,
+    "prefix": "−",
+    "suffix": "%",
+    "decimals": 0,
+    "label": "Brent crude since the Bank's November forecast",
+    "tone": "up",
+    "note": "Wholesale gas down 18%, the Bank says"
+   },
+   "audio": "",
+   "startFrame": 9809,
+   "durationInFrames": 647,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "why",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "did",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "Bank",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "change",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "its",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "mind?",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "According",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "to",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "the",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "Bank",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "itself,",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "since",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "its",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "November",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "forecasts,",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "Brent",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "crude",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "is",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "down",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "twenty-three",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "percent,",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "wholesale",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "gas",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "is",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "down",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "eighteen",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "percent.",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "Energy",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "was",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "the",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "main",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "reason",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "for",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "the",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "November",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "hike,",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "so",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "when",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "energy",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "prices",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "fell",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "back,",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "the",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "case",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "for",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "another",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "hike",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "got",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "weaker.",
+     "start": 20.55,
+     "end": 20.89
+    }
+   ]
+  },
+  {
+   "type": "barchart",
+   "narration": "That changed the outlook. In November, the Bank expected UK inflation to peak around five percent. Now it sees a peak around four percent by the middle of next year. November's actual figure was three point six.",
+   "facts": [
+    "f4"
+   ],
+   "props": {
+    "title": "UK inflation: expected peak",
+    "bars": [
+     {
+      "label": "Nov forecast",
+      "value": 5,
+      "display": "~5%",
+      "tone": "down"
+     },
+     {
+      "label": "Dec forecast",
+      "value": 4,
+      "display": "~4%",
+      "tone": "accent"
+     },
+     {
+      "label": "Latest (Nov)",
+      "value": 3.6,
+      "display": "3.6%",
+      "tone": "neutral"
+     }
+    ],
+    "source": "Bank of England"
+   },
+   "audio": "",
+   "startFrame": 10456,
+   "durationInFrames": 467,
+   "words": [
+    {
+     "text": "That",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "changed",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "the",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "outlook.",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "In",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "November,",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "the",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "Bank",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "expected",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "UK",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "inflation",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "to",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "peak",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "around",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "five",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "percent.",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "Now",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "it",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "sees",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "a",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "peak",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "around",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "four",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "percent",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "by",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "middle",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "of",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "next",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "year.",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "November's",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "actual",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "figure",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "was",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "three",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "point",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "six.",
+     "start": 14.55,
+     "end": 14.89
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "But households aren't out of the woods yet. According to the Bank, Ofgem's energy price cap is rising about twenty-six percent for January to March, to two thousand one hundred and sixty-six pounds. Wholesale prices take time to reach household bills.",
+   "facts": [
+    "f20"
+   ],
+   "props": {
+    "value": 2166,
+    "prefix": "£",
+    "decimals": 0,
+    "label": "Ofgem price cap, January to March",
+    "tone": "down",
+    "note": "Up about 26%, the Bank says"
+   },
+   "audio": "",
+   "startFrame": 10923,
+   "durationInFrames": 515,
+   "words": [
+    {
+     "text": "But",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "households",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "aren't",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "out",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "of",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "the",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "woods",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "yet.",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "According",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "to",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "the",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "Bank,",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "Ofgem's",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "energy",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "price",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "cap",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "is",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "rising",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "about",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "twenty-six",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "percent",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "for",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "January",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "to",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "March,",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "to",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "two",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "thousand",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "one",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "hundred",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "and",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "sixty-six",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "pounds.",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "Wholesale",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "prices",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "take",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "time",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "to",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "reach",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "household",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "bills.",
+     "start": 16.15,
+     "end": 16.49
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "narration": "And the members who wanted to hike haven't gone away. Catherine Mann, one of the four who voted for a rise, said that a further quarter point increase now is the next best option. With the committee split almost down the middle, every new data release matters.",
+   "facts": [
+    "f21"
+   ],
+   "props": {
+    "text": "A further 25 basis point increase now is the next best option.",
+    "author": "Catherine Mann",
+    "role": "Monetary Policy Committee, Bank of England"
+   },
+   "audio": "",
+   "startFrame": 11438,
+   "durationInFrames": 587,
+   "words": [
+    {
+     "text": "And",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "the",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "members",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "who",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "wanted",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "to",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "hike",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "haven't",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "gone",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "away.",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "Catherine",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "Mann,",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "one",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "of",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "the",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "four",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "who",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "voted",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "for",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "a",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "rise,",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "said",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "that",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "a",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "further",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "quarter",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "point",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "increase",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "now",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "is",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "next",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "best",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "option.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "With",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "committee",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "split",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "almost",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "down",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "the",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "middle,",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "every",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "new",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "data",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "release",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "matters.",
+     "start": 18.55,
+     "end": 18.89
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "The Bank raised rates once already, in November, from three point seven five to four percent, its first rise since twenty twenty-three. Its minutes say another increase as soon as February is possible.",
+   "facts": [
+    "f3",
+    "f6"
+   ],
+   "props": {
+    "title": "Where Britain stands",
+    "items": [
+     "Nov 2026: first hike since 2023, to 4%",
+     "Dec 2026: hold, by one vote",
+     "Minutes: a February rise is possible",
+     "Next decision: 4 February 2027"
+    ]
+   },
+   "audio": "",
+   "startFrame": 12025,
+   "durationInFrames": 419,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "Bank",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "raised",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "rates",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "once",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "already,",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "in",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "November,",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "from",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "three",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "point",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "seven",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "five",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "to",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "four",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "percent,",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "its",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "first",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "rise",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "since",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "twenty",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "twenty-three.",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "Its",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "minutes",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "say",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "another",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "increase",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "as",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "soon",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "as",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "February",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "is",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "possible.",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "narration": "Now to the move that may matter most of all.",
+   "facts": [],
+   "chapter": "Japan's big turn",
+   "props": {
+    "number": 4,
+    "title": "Japan's big turn"
+   },
+   "audio": "",
+   "startFrame": 12444,
+   "durationInFrames": 153,
+   "words": [
+    {
+     "text": "Now",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "to",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "the",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "move",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "that",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "may",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "matter",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "most",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "of",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "all.",
+     "start": 3.75,
+     "end": 4.09
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "On December eighteenth, the Bank of Japan raised its policy rate to around one and a half percent. That's its highest level since nineteen ninety-five. For a country that spent most of the last thirty years fighting falling prices, that is a remarkable shift.",
+   "facts": [
+    "f13",
+    "f14"
+   ],
+   "props": {
+    "value": 1.5,
+    "suffix": "%",
+    "decimals": 1,
+    "label": "Bank of Japan policy rate",
+    "tone": "up",
+    "note": "Highest since 1995. Vote: 7–2"
+   },
+   "audio": "",
+   "startFrame": 12597,
+   "durationInFrames": 551,
+   "words": [
+    {
+     "text": "On",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "December",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "eighteenth,",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "Bank",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "of",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "Japan",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "raised",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "its",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "policy",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "rate",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "to",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "around",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "one",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "and",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "a",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "half",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "percent.",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "That's",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "its",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "highest",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "level",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "since",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "nineteen",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "ninety-five.",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "For",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "a",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "country",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "that",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "spent",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "most",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "of",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "the",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "last",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "thirty",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "years",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "fighting",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "falling",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "prices,",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "that",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "is",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "a",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "remarkable",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "shift.",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    }
+   ]
+  },
+  {
+   "type": "linechart",
+   "narration": "For years, Japan actually had negative interest rates. It finally ended them in March twenty twenty-four. Since then, it has raised rates step by step. A quarter percent, then a half, then three quarters. One percent in June, one and a quarter in September, and now one and a half percent.",
+   "facts": [
+    "f16",
+    "f15"
+   ],
+   "props": {
+    "title": "Bank of Japan policy rate after each hike",
+    "suffix": "%",
+    "decimals": 2,
+    "points": [
+     {
+      "label": "Jul 2024",
+      "value": 0.25
+     },
+     {
+      "label": "Jan 2025",
+      "value": 0.5
+     },
+     {
+      "label": "Dec 2025",
+      "value": 0.75
+     },
+     {
+      "label": "Jun 2026",
+      "value": 1
+     },
+     {
+      "label": "Sep 2026",
+      "value": 1.25
+     },
+     {
+      "label": "Dec 2026",
+      "value": 1.5
+     }
+    ],
+    "annotations": [
+     {
+      "index": 5,
+      "text": "Highest since 1995"
+     }
+    ],
+    "source": "Bank of Japan, InterestRateDecision.com"
+   },
+   "audio": "",
+   "startFrame": 13148,
+   "durationInFrames": 635,
+   "words": [
+    {
+     "text": "For",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "years,",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "Japan",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "actually",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "had",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "negative",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "interest",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "rates.",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "It",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "finally",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "ended",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "them",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "in",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "March",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "twenty",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "twenty-four.",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "Since",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "then,",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "it",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "has",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "raised",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "rates",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "step",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "by",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "step.",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "A",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "quarter",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "percent,",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "then",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "a",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "half,",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "then",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "three",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "quarters.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "One",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "percent",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "in",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "June,",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "one",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "and",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "a",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "quarter",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "in",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "September,",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "and",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "now",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "one",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "and",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "a",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "half",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "percent.",
+     "start": 20.15,
+     "end": 20.49
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "Why now? The Bank says expensive oil and a weaker yen have pushed up costs. Firms have been raising both wages and prices. And there's a risk that inflation overshoots its two percent target. In other words, Japan finally has the kind of inflation it spent decades wishing for, and now it has to keep it under control.",
+   "facts": [
+    "f22"
+   ],
+   "props": {
+    "title": "Why Japan says it is hiking",
+    "items": [
+     "High crude oil prices",
+     "A weaker yen raising import costs",
+     "Firms raising wages and prices",
+     "Risk of inflation above 2%"
+    ]
+   },
+   "audio": "",
+   "startFrame": 13783,
+   "durationInFrames": 719,
+   "words": [
+    {
+     "text": "Why",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "now?",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "The",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "Bank",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "says",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "expensive",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "oil",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "and",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "a",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "weaker",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "yen",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "have",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "pushed",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "up",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "costs.",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "Firms",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "have",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "been",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "raising",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "both",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "wages",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "and",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "prices.",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "And",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "there's",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "a",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "risk",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "that",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "inflation",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "overshoots",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "its",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "two",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "percent",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "target.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "In",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "other",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "words,",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "Japan",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "finally",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "has",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "the",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "kind",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "of",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "inflation",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "it",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "spent",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "decades",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "wishing",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "for,",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "and",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "now",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "it",
+     "start": 20.55,
+     "end": 20.89
+    },
+    {
+     "text": "has",
+     "start": 20.95,
+     "end": 21.29
+    },
+    {
+     "text": "to",
+     "start": 21.35,
+     "end": 21.69
+    },
+    {
+     "text": "keep",
+     "start": 21.75,
+     "end": 22.09
+    },
+    {
+     "text": "it",
+     "start": 22.15,
+     "end": 22.49
+    },
+    {
+     "text": "under",
+     "start": 22.55,
+     "end": 22.89
+    },
+    {
+     "text": "control.",
+     "start": 22.95,
+     "end": 23.29
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "narration": "And Japan isn't finished. In its statement, the Bank says it will continue to raise the policy interest rate. Not everyone agreed with this step: two of the nine board members, Asada Toichiro and Sato Ayano, voted against it.",
+   "facts": [
+    "f13"
+   ],
+   "props": {
+    "text": "The Bank will continue to raise the policy interest rate",
+    "author": "Bank of Japan",
+    "role": "Statement on monetary policy, 18 December 2026"
+   },
+   "audio": "",
+   "startFrame": 14502,
+   "durationInFrames": 491,
+   "words": [
+    {
+     "text": "And",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "Japan",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "isn't",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "finished.",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "In",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "its",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "statement,",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "the",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "Bank",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "says",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "it",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "will",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "continue",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "to",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "raise",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "the",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "policy",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "interest",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "rate.",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "Not",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "everyone",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "agreed",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "with",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "this",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "step:",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "two",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "of",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "the",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "nine",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "board",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "members,",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "Asada",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "Toichiro",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "Sato",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "Ayano,",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "voted",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "against",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "it.",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    }
+   ]
+  },
+  {
+   "type": "bignumber",
+   "narration": "Markets weren't convinced the next step would come quickly. During Governor Ueda's press conference, the yen gave back its gains, and the dollar climbed back above one hundred and sixty-one yen, Babypips reported. A weaker yen makes imports, especially energy, more expensive for Japan.",
+   "facts": [
+    "f17"
+   ],
+   "props": {
+    "value": 161,
+    "decimals": 0,
+    "label": "Yen per US dollar during Ueda's press conference",
+    "tone": "down",
+    "note": "Ueda would not say when the next hike comes"
+   },
+   "audio": "",
+   "startFrame": 14993,
+   "durationInFrames": 551,
+   "words": [
+    {
+     "text": "Markets",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "weren't",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "convinced",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "next",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "step",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "would",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "come",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "quickly.",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "During",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "Governor",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "Ueda's",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "press",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "conference,",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "the",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "yen",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "gave",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "back",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "its",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "gains,",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "and",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "the",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "dollar",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "climbed",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "back",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "above",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "one",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "hundred",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "sixty-one",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "yen,",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "Babypips",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "reported.",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "A",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "weaker",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "yen",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "makes",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "imports,",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "especially",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "energy,",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "more",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "expensive",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "for",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "Japan.",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "So why does Japan matter so much to the rest of the world? For decades, Japanese interest rates were close to zero. That made the yen a cheap currency to borrow. Investors borrowed in yen and put the money into higher-yielding assets abroad. This is called the carry trade. Every Japanese hike makes that trade a little less attractive, and when investors rush to unwind it, markets far from Tokyo can move very fast.",
+   "facts": [],
+   "props": {
+    "title": "Why Japan matters globally",
+    "items": [
+     "Near-zero rates made the yen cheap to borrow",
+     "Investors used it to buy assets abroad",
+     "Higher Japanese rates squeeze that trade",
+     "When it unwinds, markets can move fast"
+    ]
+   },
+   "audio": "",
+   "startFrame": 15544,
+   "durationInFrames": 911,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "why",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "does",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "Japan",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "matter",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "so",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "much",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "to",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "the",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "rest",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "of",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "the",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "world?",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "For",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "decades,",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "Japanese",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "interest",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "rates",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "were",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "close",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "to",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "zero.",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "That",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "made",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "the",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "yen",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "a",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "cheap",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "currency",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "to",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "borrow.",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "Investors",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "borrowed",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "in",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "yen",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "and",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "put",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "the",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "money",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "into",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "higher-yielding",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "assets",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "abroad.",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "This",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "is",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "called",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "the",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "carry",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "trade.",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "Every",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "Japanese",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "hike",
+     "start": 20.55,
+     "end": 20.89
+    },
+    {
+     "text": "makes",
+     "start": 20.95,
+     "end": 21.29
+    },
+    {
+     "text": "that",
+     "start": 21.35,
+     "end": 21.69
+    },
+    {
+     "text": "trade",
+     "start": 21.75,
+     "end": 22.09
+    },
+    {
+     "text": "a",
+     "start": 22.15,
+     "end": 22.49
+    },
+    {
+     "text": "little",
+     "start": 22.55,
+     "end": 22.89
+    },
+    {
+     "text": "less",
+     "start": 22.95,
+     "end": 23.29
+    },
+    {
+     "text": "attractive,",
+     "start": 23.35,
+     "end": 23.69
+    },
+    {
+     "text": "and",
+     "start": 23.75,
+     "end": 24.09
+    },
+    {
+     "text": "when",
+     "start": 24.15,
+     "end": 24.49
+    },
+    {
+     "text": "investors",
+     "start": 24.55,
+     "end": 24.89
+    },
+    {
+     "text": "rush",
+     "start": 24.95,
+     "end": 25.29
+    },
+    {
+     "text": "to",
+     "start": 25.35,
+     "end": 25.69
+    },
+    {
+     "text": "unwind",
+     "start": 25.75,
+     "end": 26.09
+    },
+    {
+     "text": "it,",
+     "start": 26.15,
+     "end": 26.49
+    },
+    {
+     "text": "markets",
+     "start": 26.55,
+     "end": 26.89
+    },
+    {
+     "text": "far",
+     "start": 26.95,
+     "end": 27.29
+    },
+    {
+     "text": "from",
+     "start": 27.35,
+     "end": 27.69
+    },
+    {
+     "text": "Tokyo",
+     "start": 27.75,
+     "end": 28.09
+    },
+    {
+     "text": "can",
+     "start": 28.15,
+     "end": 28.49
+    },
+    {
+     "text": "move",
+     "start": 28.55,
+     "end": 28.89
+    },
+    {
+     "text": "very",
+     "start": 28.95,
+     "end": 29.29
+    },
+    {
+     "text": "fast.",
+     "start": 29.35,
+     "end": 29.69
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "narration": "So where does this leave us?",
+   "facts": [],
+   "chapter": "What happens next",
+   "props": {
+    "number": 5,
+    "title": "What happens next"
+   },
+   "audio": "",
+   "startFrame": 16455,
+   "durationInFrames": 105,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "where",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "does",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "this",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "leave",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "us?",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    }
+   ]
+  },
+  {
+   "type": "barchart",
+   "narration": "Here's the scoreboard after December. The United States at four to four and a quarter percent. Britain at four. The euro area's deposit rate at two point seven five. And Japan at one and a half. Different levels, but three of the four moving in the same direction.",
+   "facts": [
+    "f18",
+    "f1",
+    "f7",
+    "f13"
+   ],
+   "props": {
+    "title": "Policy rates after December's decisions",
+    "bars": [
+     {
+      "label": "United States",
+      "value": 4.25,
+      "display": "4.00–4.25%",
+      "tone": "accent"
+     },
+     {
+      "label": "United Kingdom",
+      "value": 4,
+      "display": "4%",
+      "tone": "neutral"
+     },
+     {
+      "label": "Euro area",
+      "value": 2.75,
+      "display": "2.75%",
+      "tone": "accent"
+     },
+     {
+      "label": "Japan",
+      "value": 1.5,
+      "display": "1.5%",
+      "tone": "up"
+     }
+    ],
+    "source": "Fed, Bank of England, ECB, Bank of Japan"
+   },
+   "audio": "",
+   "startFrame": 16560,
+   "durationInFrames": 599,
+   "words": [
+    {
+     "text": "Here's",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "the",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "scoreboard",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "after",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "December.",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "The",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "United",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "States",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "at",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "four",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "to",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "four",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "and",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "a",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "quarter",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "percent.",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "Britain",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "at",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "four.",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "The",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "euro",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "area's",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "deposit",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "rate",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "at",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "two",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "point",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "seven",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "five.",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "And",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "Japan",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "at",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "one",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "and",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "a",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "half.",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "Different",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "levels,",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "but",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "three",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "of",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "the",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "four",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "moving",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "in",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "the",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "same",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "direction.",
+     "start": 18.95,
+     "end": 19.29
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "narration": "So what are the dates to watch? In February, Lagarde hands over the ECB to her successor. On February fourth, the Bank of England decides again, with a hike on the table. And the ECB doesn't see inflation back at its target until twenty twenty-nine. That is a long time to wait.",
+   "facts": [
+    "f11",
+    "f6",
+    "f9"
+   ],
+   "props": {
+    "title": "Dates to watch",
+    "events": [
+     {
+      "date": "Feb 2027",
+      "text": "Lagarde hands the ECB to Hernández de Cos"
+     },
+     {
+      "date": "4 Feb 2027",
+      "text": "Bank of England decision; a hike is possible"
+     },
+     {
+      "date": "2029",
+      "text": "ECB sees inflation back at 2%"
+     }
+    ]
+   },
+   "audio": "",
+   "startFrame": 17159,
+   "durationInFrames": 647,
+   "words": [
+    {
+     "text": "So",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "what",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "are",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "the",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "dates",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "to",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "watch?",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "In",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "February,",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "Lagarde",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "hands",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "over",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "the",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "ECB",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "to",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "her",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "successor.",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "On",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "February",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "fourth,",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "Bank",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "of",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "England",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "decides",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "again,",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "with",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "a",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "hike",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "on",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "the",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "table.",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "And",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "the",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "ECB",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "doesn't",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "see",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "inflation",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "back",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "at",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "its",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "target",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "until",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "twenty",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "twenty-nine.",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "That",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "is",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "a",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "long",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "time",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "to",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "wait.",
+     "start": 20.55,
+     "end": 20.89
+    }
+   ]
+  },
+  {
+   "type": "bullets",
+   "narration": "The biggest unknown is energy. If oil and gas keep falling, this round of hikes may be close to over. If the disruption in the Gulf flares up again, central banks could be forced to go further, even as their economies slow. And watch wages: if pay keeps chasing prices, rates may stay higher for longer.",
+   "facts": [
+    "f19"
+   ],
+   "props": {
+    "title": "The big unknowns",
+    "items": [
+     "Do oil and gas prices keep falling?",
+     "Does the Gulf disruption ease or flare up?",
+     "Do wages keep chasing prices?",
+     "How far does Japan go?"
+    ]
+   },
+   "audio": "",
+   "startFrame": 17806,
+   "durationInFrames": 695,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "biggest",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "unknown",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "is",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "energy.",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "If",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "oil",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "and",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "gas",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "keep",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "falling,",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "this",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "round",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "of",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "hikes",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "may",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "be",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "close",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "to",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "over.",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "If",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "the",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "disruption",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "in",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "the",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "Gulf",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "flares",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "up",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "again,",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "central",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "banks",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "could",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "be",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "forced",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "to",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "go",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "further,",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "even",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "as",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "their",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    },
+    {
+     "text": "economies",
+     "start": 16.15,
+     "end": 16.49
+    },
+    {
+     "text": "slow.",
+     "start": 16.55,
+     "end": 16.89
+    },
+    {
+     "text": "And",
+     "start": 16.95,
+     "end": 17.29
+    },
+    {
+     "text": "watch",
+     "start": 17.349999999999998,
+     "end": 17.689999999999998
+    },
+    {
+     "text": "wages:",
+     "start": 17.75,
+     "end": 18.09
+    },
+    {
+     "text": "if",
+     "start": 18.15,
+     "end": 18.49
+    },
+    {
+     "text": "pay",
+     "start": 18.55,
+     "end": 18.89
+    },
+    {
+     "text": "keeps",
+     "start": 18.95,
+     "end": 19.29
+    },
+    {
+     "text": "chasing",
+     "start": 19.35,
+     "end": 19.69
+    },
+    {
+     "text": "prices,",
+     "start": 19.75,
+     "end": 20.09
+    },
+    {
+     "text": "rates",
+     "start": 20.15,
+     "end": 20.49
+    },
+    {
+     "text": "may",
+     "start": 20.55,
+     "end": 20.89
+    },
+    {
+     "text": "stay",
+     "start": 20.95,
+     "end": 21.29
+    },
+    {
+     "text": "higher",
+     "start": 21.35,
+     "end": 21.69
+    },
+    {
+     "text": "for",
+     "start": 21.75,
+     "end": 22.09
+    },
+    {
+     "text": "longer.",
+     "start": 22.15,
+     "end": 22.49
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "narration": "The age of near-zero interest rates isn't coming back any time soon. If you want to understand the next move before it happens, subscribe, and we'll break down every major decision as it lands. None of this is financial advice.",
+   "facts": [],
+   "props": {
+    "title": "Rates are rising again",
+    "cta": "Subscribe for the next decision"
+   },
+   "audio": "",
+   "startFrame": 18501,
+   "durationInFrames": 534,
+   "words": [
+    {
+     "text": "The",
+     "start": 0.15,
+     "end": 0.49
+    },
+    {
+     "text": "age",
+     "start": 0.55,
+     "end": 0.8900000000000001
+    },
+    {
+     "text": "of",
+     "start": 0.9500000000000001,
+     "end": 1.29
+    },
+    {
+     "text": "near-zero",
+     "start": 1.35,
+     "end": 1.6900000000000002
+    },
+    {
+     "text": "interest",
+     "start": 1.75,
+     "end": 2.09
+    },
+    {
+     "text": "rates",
+     "start": 2.15,
+     "end": 2.4899999999999998
+    },
+    {
+     "text": "isn't",
+     "start": 2.5500000000000003,
+     "end": 2.89
+    },
+    {
+     "text": "coming",
+     "start": 2.95,
+     "end": 3.29
+    },
+    {
+     "text": "back",
+     "start": 3.35,
+     "end": 3.69
+    },
+    {
+     "text": "any",
+     "start": 3.75,
+     "end": 4.09
+    },
+    {
+     "text": "time",
+     "start": 4.15,
+     "end": 4.49
+    },
+    {
+     "text": "soon.",
+     "start": 4.550000000000001,
+     "end": 4.890000000000001
+    },
+    {
+     "text": "If",
+     "start": 4.950000000000001,
+     "end": 5.290000000000001
+    },
+    {
+     "text": "you",
+     "start": 5.3500000000000005,
+     "end": 5.69
+    },
+    {
+     "text": "want",
+     "start": 5.750000000000001,
+     "end": 6.090000000000001
+    },
+    {
+     "text": "to",
+     "start": 6.15,
+     "end": 6.49
+    },
+    {
+     "text": "understand",
+     "start": 6.550000000000001,
+     "end": 6.890000000000001
+    },
+    {
+     "text": "the",
+     "start": 6.950000000000001,
+     "end": 7.290000000000001
+    },
+    {
+     "text": "next",
+     "start": 7.3500000000000005,
+     "end": 7.69
+    },
+    {
+     "text": "move",
+     "start": 7.750000000000001,
+     "end": 8.090000000000002
+    },
+    {
+     "text": "before",
+     "start": 8.15,
+     "end": 8.49
+    },
+    {
+     "text": "it",
+     "start": 8.55,
+     "end": 8.89
+    },
+    {
+     "text": "happens,",
+     "start": 8.950000000000001,
+     "end": 9.290000000000001
+    },
+    {
+     "text": "subscribe,",
+     "start": 9.350000000000001,
+     "end": 9.690000000000001
+    },
+    {
+     "text": "and",
+     "start": 9.750000000000002,
+     "end": 10.090000000000002
+    },
+    {
+     "text": "we'll",
+     "start": 10.15,
+     "end": 10.49
+    },
+    {
+     "text": "break",
+     "start": 10.55,
+     "end": 10.89
+    },
+    {
+     "text": "down",
+     "start": 10.950000000000001,
+     "end": 11.290000000000001
+    },
+    {
+     "text": "every",
+     "start": 11.350000000000001,
+     "end": 11.690000000000001
+    },
+    {
+     "text": "major",
+     "start": 11.750000000000002,
+     "end": 12.090000000000002
+    },
+    {
+     "text": "decision",
+     "start": 12.15,
+     "end": 12.49
+    },
+    {
+     "text": "as",
+     "start": 12.55,
+     "end": 12.89
+    },
+    {
+     "text": "it",
+     "start": 12.950000000000001,
+     "end": 13.290000000000001
+    },
+    {
+     "text": "lands.",
+     "start": 13.350000000000001,
+     "end": 13.690000000000001
+    },
+    {
+     "text": "None",
+     "start": 13.750000000000002,
+     "end": 14.090000000000002
+    },
+    {
+     "text": "of",
+     "start": 14.15,
+     "end": 14.49
+    },
+    {
+     "text": "this",
+     "start": 14.55,
+     "end": 14.89
+    },
+    {
+     "text": "is",
+     "start": 14.950000000000001,
+     "end": 15.290000000000001
+    },
+    {
+     "text": "financial",
+     "start": 15.350000000000001,
+     "end": 15.690000000000001
+    },
+    {
+     "text": "advice.",
+     "start": 15.750000000000002,
+     "end": 16.090000000000003
+    }
+   ]
+  }
+ ]
+}
