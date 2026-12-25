@@ -5,6 +5,7 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "ep": "tsx pipeline/cli.ts",
+    "reel": "tsx pipeline/reel.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "verify": "npm run typecheck && npm test && tsx pipeline/cli.ts build pipeline-fixture --mock --allow-mock",

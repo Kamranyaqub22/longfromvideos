@@ -1,0 +1,12 @@
+{
+  "brand": "We Repair Mac Call Out",
+  "caption": "MacBook won't turn on? Try these 3 checks before you pay for a repair.\n\n1. Try another charger, cable and socket, and leave it for 30 minutes.\n2. Hold the power button for 10 seconds, let go, then press it once.\n3. Shine a torch at the screen. A faint picture suggests a screen fault, not a dead Mac.\n\nSpilled something on it? Switch it off and don't charge it.\n\nStill dead? Message We Repair Mac Call Out and we'll come to you.\n\n#macbookrepair #macrepair #macbook #techtips",
+  "scenes": [
+    { "visual": "dead", "seconds": 3.5, "title": ["MacBook", "won't turn on?"], "text": "Try these 3 checks before you pay for a repair.", "tone": "down" },
+    { "visual": "charger", "seconds": 6, "kicker": "CHECK 1 OF 3", "title": ["Swap the", "charger"], "text": "Try another cable, plug and socket. Then leave it for 30 minutes.", "tone": "up" },
+    { "visual": "powerkey", "seconds": 6.5, "kicker": "CHECK 2 OF 3", "title": ["Force it", "to restart"], "text": "Hold the power button for 10 seconds. Let go, then press it once.", "tone": "accent" },
+    { "visual": "torch", "seconds": 7, "kicker": "CHECK 3 OF 3", "title": ["Shine a torch", "at the screen"], "text": "Faint picture? The Mac is on. It's probably a screen fault.", "tone": "neutral" },
+    { "visual": "spill", "seconds": 5.5, "kicker": "IMPORTANT", "title": ["Spilled a drink?", "Don't charge it"], "text": "Switch it off and unplug it. Power can make the damage worse.", "tone": "down" },
+    { "visual": "fixed", "seconds": 5, "kicker": "STILL DEAD?", "title": ["We come", "to you"], "text": "Message We Repair Mac Call Out.", "tone": "up" }
+  ]
+}

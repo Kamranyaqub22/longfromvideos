@@ -77,6 +77,14 @@ should be "Intro"; YouTube needs 3+ chapters, each ≥10 s).
 Write narration for the ear: spell out awkward symbols ("percent", "billion"), short sentences, numbers
 rounded the way a person would say them (on screen can be exact).
 
+## Repair reels (vertical, animated, for Facebook Reels and YouTube Shorts)
+
+`npm run reel -- <slug>` turns `reels/<slug>.json` into `out/reels/<slug>/` (video.mp4, cover.png, caption.txt, stills).
+`--stills` renders only one still per scene: look at them before the full render. Free: no voice, and the music is
+synthesised by `pipeline/lib/music.ts`. Separate from the episode pipeline (no research.json or lint), so check repair
+advice yourself. Scene drawings are in `src/reels/Visuals.tsx`: add one there and to `ReelVisual` in `src/reels/schema.ts`.
+No Apple logo and no implied Apple authorisation.
+
 ## Adding a new scene template
 
 1. Add the zod schema to `src/schema.ts` (with text-length limits) and to the `Scene` union.

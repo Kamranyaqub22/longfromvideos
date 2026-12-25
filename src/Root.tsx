@@ -1,6 +1,9 @@
 import { CalculateMetadataFunction, Composition, Still, staticFile } from "remotion";
 import { Episode, EpisodeProps } from "./Episode";
 import { Thumbnail } from "./Thumbnail";
+import reelSample from "../reels/macbook-wont-turn-on.json";
+import { Reel, reelMetadata } from "./reels/Reel";
+import { REEL_FPS, REEL_HEIGHT, REEL_WIDTH, ReelScript } from "./reels/schema";
 import { FPS, HEIGHT, WIDTH, type ThumbnailProps, type Timeline } from "./schema";
 
 /** The pipeline passes the timeline as input props; Studio falls back to fetching it by slug. */
@@ -29,6 +32,16 @@ export const Root: React.FC = () => (
       durationInFrames={FPS}
       defaultProps={{ slug: "pipeline-fixture", timeline: null } as EpisodeProps}
       calculateMetadata={calculateMetadata}
+    />
+    <Composition
+      id="Reel"
+      component={Reel}
+      width={REEL_WIDTH}
+      height={REEL_HEIGHT}
+      fps={REEL_FPS}
+      durationInFrames={REEL_FPS}
+      defaultProps={{ script: ReelScript.parse(reelSample), music: null }}
+      calculateMetadata={reelMetadata}
     />
     <Still id="Thumbnail" component={Thumbnail} width={1280} height={720} defaultProps={thumbDefaults} />
   </>
