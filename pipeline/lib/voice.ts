@@ -8,7 +8,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { EnvHttpProxyAgent, fetch } from "undici";
-import type { Script, Voice, Word } from "../../src/schema";
+import type { Voice, Word } from "../../src/schema";
 import { PipelineError } from "./issues";
 import { WORDS_PER_SECOND } from "./lint";
 import { paths } from "./paths";
@@ -81,10 +81,14 @@ export async function remainingCredits(): Promise<number> {
   return s.character_limit - s.character_count;
 }
 
+/** Anything with narrated scenes: an episode script or a reel. */
+export type Narrated = { voice: Voice; scenes: { narration: string }[] };
+/** Where cached audio lives: `publicRel` is the path under public/. */
+export type AudioHome = { audioDir: string; publicRel: string };
+
 export type VoicePlan = { cached: number; toGenerate: number; characters: number };
 
-export function planVoice(slug: string, script: Script): VoicePlan {
-  const p = paths(slug);
+export function planVoice(slug: string, script: Narrated, p: AudioHome = paths(slug)): VoicePlan {
   let cached = 0, toGenerate = 0, characters = 0;
   for (const s of script.scenes) {
     if (existsSync(path.join(p.audioDir, `${cacheKey(s.narration, script.voice)}.json`))) cached++;
@@ -94,12 +98,11 @@ export function planVoice(slug: string, script: Script): VoicePlan {
 }
 
 /** Generate (or load from cache) the voice-over for every scene. */
-export async function voiceEpisode(slug: string, script: Script, opts: { mock: boolean; spend: boolean }): Promise<Voiced[]> {
+export async function voiceEpisode(slug: string, script: Narrated, opts: { mock: boolean; spend: boolean }, p: AudioHome = paths(slug)): Promise<Voiced[]> {
   if (opts.mock) return script.scenes.map((s) => mockWords(s.narration));
 
-  const p = paths(slug);
   mkdirSync(p.audioDir, { recursive: true });
-  const plan = planVoice(slug, script);
+  const plan = planVoice(slug, script, p);
   console.log(`voice: ${plan.cached} scene(s) cached, ${plan.toGenerate} to generate (${plan.characters} characters)`);
   if (plan.toGenerate > 0) {
     const left = await remainingCredits();

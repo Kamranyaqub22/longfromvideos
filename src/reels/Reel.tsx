@@ -2,7 +2,7 @@ import { Audio } from "@remotion/media";
 import { AbsoluteFill, Easing, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { C, body, display, toneColor } from "../theme";
 import { Visual } from "./Visuals";
-import { reelFrames, sceneFrames, type ReelProps, type ReelScene } from "./schema";
+import { VOICE_LEAD, reelFrames, sceneFrames, type ReelProps, type ReelScene } from "./schema";
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const ease = { ...clamp, easing: Easing.bezier(0.16, 1, 0.3, 1) };
@@ -50,19 +50,22 @@ const Progress: React.FC<{ total: number }> = ({ total }) => {
   return <div style={{ position: "absolute", top: 0, left: 0, height: 12, width: `${(100 * frame) / total}%`, background: C.accent }} />;
 };
 
-export const Reel: React.FC<ReelProps> = ({ script, music }) => {
-  const { durationInFrames } = useVideoConfig();
+export const Reel: React.FC<ReelProps> = ({ script, music, voice }) => {
+  const { fps, durationInFrames } = useVideoConfig();
   let from = 0;
   return (
     <AbsoluteFill style={{ background: `radial-gradient(circle at 50% 52%, #22304f 0%, ${C.bg2} 45%, ${C.bg} 100%)` }}>
       {script.scenes.map((s, i) => {
         const start = from;
         from += sceneFrames(s);
-        return <Sequence key={i} from={start} durationInFrames={sceneFrames(s)}><Scene scene={s} first={i === 0} /></Sequence>;
+        return <Sequence key={i} from={start} durationInFrames={sceneFrames(s)}>
+            <Scene scene={s} first={i === 0} />
+            {voice[i] ? <Sequence from={Math.round(VOICE_LEAD * fps)} layout="none"><Audio src={staticFile(voice[i])} /></Sequence> : null}
+          </Sequence>;
       })}
       <div style={{ position: "absolute", top: 160, left: 70, fontFamily: body, fontWeight: 800, fontSize: 32, color: C.dim }}>{script.brand}</div>
       <Progress total={durationInFrames} />
-      {music ? <Audio src={staticFile(music)} volume={0.8} /> : null}
+      {music ? <Audio src={staticFile(music)} volume={voice.some(Boolean) ? 0.16 : 0.8} /> : null}
     </AbsoluteFill>
   );
 };

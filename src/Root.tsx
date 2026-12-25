@@ -40,7 +40,7 @@ export const Root: React.FC = () => (
       height={REEL_HEIGHT}
       fps={REEL_FPS}
       durationInFrames={REEL_FPS}
-      defaultProps={{ script: ReelScript.parse(reelSample), music: null }}
+      defaultProps={{ script: ReelScript.parse(reelSample), music: null, voice: [] }}
       calculateMetadata={reelMetadata}
     />
     <Still id="Thumbnail" component={Thumbnail} width={1280} height={720} defaultProps={thumbDefaults} />

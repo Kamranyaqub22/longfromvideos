@@ -9,4 +9,4 @@ client_secret*.json
 *token*.json
 
 # Generated reel music
-public/reels/
+public/reels/*/music.wav
